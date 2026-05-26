@@ -1,0 +1,670 @@
+      segment ssibef3
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cc      Title:        User program before CMS task                    cc
+cc      Engineer:         splVecsi                                cc
+cc      System:           si                                 cc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+c heat exchangers modelled with negative heatsources
+c X0TQ45W001 heat exchanger - 4000 kW
+!          siqpp60_4 = -4000e3
+c X0TQ45W002 heat exchanger - 4000 kW
+!          siqpp61_4 = -4000e3
+       if(sitvol_3(3).le.303.5) then
+       sicw1t3q_3=1.e6
+       else
+       sicw1t3q_3=0.
+       end if
+       if(sitvol_3(2).le.303.5) then
+       sicw2t2q_3=1.e6
+       else
+       sicw2t2q_3=0.
+       end if
+       if(sitvol_3(7).le.303.5) then
+       sicw3t7q_3=1.e6
+       else
+       sicw3t7q_3=0.
+       end if
+       if(sitvol_3(8).le.303.5) then
+       sicw5t8q_3=1.e6
+       else
+       sicw5t8q_3=0.
+       end if
+       if(sitvol_3(10).le.303.5) then
+       sicw6t10q_3=1.e6
+       else
+       sicw6t10q_3=0.
+       end if
+       if(sitvol_3(1).le.303.5) then
+       sicw7t1q_3=1.e6
+       else
+       sicw7t1q_3=0.
+       end if
+
+       !TH10B001
+       if (silvolne_1(1).lt.0.47) then
+       yxx0th10l511par=.true.
+       else
+       yxx0th10l511par=.false.
+       end if    
+
+       if (silvolne_1(1).lt.3.15) then
+       yxx0th10l510par=.true.
+       else
+       yxx0th10l510par=.false.
+       end if 
+
+       if (silvolne_1(1).gt.3.25) then
+       yxx0th10l507par=.true.
+       else
+       yxx0th10l507par=.false.
+       end if 
+
+       if (silvolne_1(1).gt.3.2) then
+       yxx0th10l506par=.true.
+       else
+       yxx0th10l506par=.false.
+       end if 
+
+       if (silvolne_1(1).gt.3.2) then
+       yxx0th10l505par=.true.
+       else
+       yxx0th10l505par=.false.
+       end if
+
+       if (silvolne_1(1).lt.3.15) then
+       yxx0th10l504par=.true.
+       else
+       yxx0th10l504par=.false.
+       end if 
+
+       if (silvolne_1(1).gt.0.47) then
+       yxx0th10l501par=.true.
+       else
+       yxx0th10l501par=.false.
+       end if
+
+       if (silvolne_1(1).lt.0.5) then
+       yxx0th10l421par=.true.
+       else
+       yxx0th10l421par=.false.
+       end if
+
+       if (silvolne_1(1).lt.0.5) then
+       yxx0th10l422par=.true.
+       else
+       yxx0th10l422par=.false.
+       end if
+
+       if (silvolne_1(1).lt.0.5) then
+       yxx0th10l423par=.true.
+       else
+       yxx0th10l423par=.false.
+       end if
+       
+       !TH20B001
+
+       if (silvolne_1(2).lt.0.47) then
+       yxx0th20l511par=.true.
+       else
+       yxx0th20l511par=.false.
+       end if    
+
+       if (silvolne_1(2).lt.3.15) then
+       yxx0th20l510par=.true.
+       else
+       yxx0th20l510par=.false.
+       end if 
+
+       if (silvolne_1(2).gt.3.25) then
+       yxx0th20l507par=.true.
+       else
+       yxx0th20l507par=.false.
+       end if 
+
+       if (silvolne_1(2).gt.3.2) then
+       yxx0th20l506par=.true.
+       else
+       yxx0th20l506par=.false.
+       end if 
+
+       if (silvolne_1(2).gt.3.2) then
+       yxx0th20l505par=.true.
+       else
+       yxx0th20l505par=.false.
+       end if
+
+       if (silvolne_1(2).lt.3.15) then
+       yxx0th20l504par=.true.
+       else
+       yxx0th20l504par=.false.
+       end if 
+
+       if (silvolne_1(2).gt.0.47) then
+       yxx0th20l501par=.true.
+       else
+       yxx0th20l501par=.false.
+       end if
+
+       if (silvolne_1(2).lt.0.5) then
+       yxx0th20l451par=.true.
+       else
+       yxx0th20l451par=.false.
+       end if
+
+       if (silvolne_1(2).lt.0.5) then
+       yxx0th20l452par=.true.
+       else
+       yxx0th20l452par=.false.
+       end if
+
+       if (silvolne_1(2).lt.0.5) then
+       yxx0th20l453par=.true.
+       else
+       yxx0th20l453par=.false.
+       end if
+
+       !TH30B001
+
+       if (silvolne_1(3).lt.0.47) then
+       yxx0th30l511par=.true.
+       else
+       yxx0th30l511par=.false.
+       end if    
+
+       if (silvolne_1(3).lt.3.15) then
+       yxx0th30l510par=.true.
+       else
+       yxx0th30l510par=.false.
+       end if 
+
+       if (silvolne_1(3).gt.3.25) then
+       yxx0th30l507par=.true.
+       else
+       yxx0th30l507par=.false.
+       end if 
+
+       if (silvolne_1(3).gt.3.2) then
+       yxx0th30l506par=.true.
+       else
+       yxx0th30l506par=.false.
+       end if 
+
+       if (silvolne_1(3).gt.3.2) then
+       yxx0th30l505par=.true.
+       else
+       yxx0th30l505par=.false.
+       end if
+
+       if (silvolne_1(3).lt.3.15) then
+       yxx0th30l504par=.true.
+       else
+       yxx0th30l504par=.false.
+       end if 
+
+       if (silvolne_1(3).gt.0.47) then
+       yxx0th30l501par=.true.
+       else
+       yxx0th30l501par=.false.
+       end if
+
+       if (silvolne_1(3).lt.0.5) then
+       yxx0th30l481par=.true.
+       else
+       yxx0th30l481par=.false.
+       end if
+
+       if (silvolne_1(3).lt.0.5) then
+       yxx0th30l482par=.true.
+       else
+       yxx0th30l482par=.false.
+       end if
+
+       if (silvolne_1(3).lt.0.5) then
+       yxx0th30l483par=.true.
+       else
+       yxx0th30l483par=.false.
+       end if
+
+       if (sippnt_1(36).gt.15.e5) then
+       yxx0th11p501par=.true.
+       else
+       yxx0th11p501par=.false.
+       end if
+
+       if (sippnt_1(39).gt.15.e5) then
+       yxx0th11p502par=.true.
+       else
+       yxx0th11p502par=.false.
+       end if
+
+       if (sippnt_1(82).gt.15.e5) then
+       yxx0th21p501par=.true.
+       else
+       yxx0th21p501par=.false.
+       end if
+
+       if (sippnt_1(85).gt.15.e5) then
+       yxx0th21p502par=.true.
+       else
+       yxx0th21p502par=.false.
+       end if
+
+       if (sippnt_1(36).gt.15.e5) then
+       yxx0th11p501par=.true.
+       else
+       yxx0th11p501par=.false.
+       end if
+
+       if (sippnt_1(39).gt.15.e5) then
+       yxx0th11p502par=.true.
+       else
+       yxx0th11p502par=.false.
+       end if
+
+       if (sippnt_1(127).gt.15.e5) then
+       yxx0th31p501par=.true.
+       else
+       yxx0th31p501par=.false.
+       end if
+
+       if (sippnt_1(130).gt.15.e5) then
+       yxx0th31p502par=.true.
+       else
+       yxx0th31p502par=.false.
+       end if
+
+! TJ
+      !TJ10B001
+
+       if (silvolne_3(2).lt.0.5) then
+       yxx0tj10l421par=.true.
+       else
+       yxx0tj10l421par=.false.
+       end if
+
+       if (silvolne_3(2).lt.0.5) then
+       yxx0tj10l422par=.true.
+       else
+       yxx0tj10l422par=.false.
+       end if
+
+       if (silvolne_3(2).lt.0.5) then
+       yxx0tj10l423par=.true.
+       else
+       yxx0tj10l423par=.false.
+       end if
+
+       if (silvolne_3(2).gt.0.47) then
+       yxx0tj10l501par=.true.
+       else
+       yxx0tj10l501par=.false.
+       end if
+
+       if (silvolne_3(2).lt.3.0) then
+       yxx0tj10l504par=.true.
+       else
+       yxx0tj10l504par=.false.
+       end if   
+
+       if (silvolne_3(2).gt.3.05) then
+       yxx0tj10l506par=.true.
+       else
+       yxx0tj10l506par=.false.
+       end if 
+
+       if (silvolne_3(2).gt.3.1) then
+       yxx0tj10l507par=.true.
+       else
+       yxx0tj10l507par=.false.
+       end if 
+
+       if (silvolne_3(2).lt.3.0) then
+       yxx0tj10l510par=.true.
+       else
+       yxx0tj10l510par=.false.
+       end if
+
+       if (silvolne_3(2).gt.3.1) then
+       yxx0tj10l511par=.true.
+       else
+       yxx0tj10l511par=.false.
+       end if
+
+       !TJ20B001
+
+       if (silvolne_3(8).lt.0.5) then
+       yxx0tj20l451par=.true.
+       else
+       yxx0tj20l451par=.false.
+       end if
+
+       if (silvolne_3(8).lt.0.5) then
+       yxx0tj20l452par=.true.
+       else
+       yxx0tj20l452par=.false.
+       end if
+
+       if (silvolne_3(8).lt.0.5) then
+       yxx0tj20l453par=.true.
+       else
+       yxx0tj20l453par=.false.
+       end if
+
+       if (silvolne_3(8).gt.0.47) then
+       yxx0tj20l501par=.true.
+       else
+       yxx0tj20l501par=.false.
+       end if
+
+       if (silvolne_3(8).lt.3.0) then
+       yxx0tj20l504par=.true.
+       else
+       yxx0tj20l504par=.false.
+       end if   
+
+       if (silvolne_3(8).gt.3.05) then
+       yxx0tj20l506par=.true.
+       else
+       yxx0tj20l506par=.false.
+       end if 
+
+       if (silvolne_3(8).gt.3.1) then
+       yxx0tj20l507par=.true.
+       else
+       yxx0tj20l507par=.false.
+       end if 
+
+       if (silvolne_3(8).lt.3.0) then
+       yxx0tj20l510par=.true.
+       else
+       yxx0tj20l510par=.false.
+       end if
+
+       if (silvolne_3(8).gt.3.1) then
+       yxx0tj20l511par=.true.
+       else
+       yxx0tj20l511par=.false.
+       end if
+
+       !TJ30B001
+
+       if (silvolne_3(1).lt.0.5) then
+       yxx0tj30l481par=.true.
+       else
+       yxx0tj30l481par=.false.
+       end if
+
+       if (silvolne_3(1).lt.0.5) then
+       yxx0tj30l482par=.true.
+       else
+       yxx0tj30l482par=.false.
+       end if
+
+       if (silvolne_3(1).lt.0.5) then
+       yxx0tj30l483par=.true.
+       else
+       yxx0tj30l483par=.false.
+       end if
+
+       if (silvolne_3(1).gt.0.47) then
+       yxx0tj30l501par=.true.
+       else
+       yxx0tj30l501par=.false.
+       end if
+
+       if (silvolne_3(1).lt.3.0) then
+       yxx0tj30l504par=.true.
+       else
+       yxx0tj30l504par=.false.
+       end if   
+
+       if (silvolne_3(1).gt.3.05) then
+       yxx0tj30l506par=.true.
+       else
+       yxx0tj30l506par=.false.
+       end if 
+
+       if (silvolne_3(1).gt.3.1) then
+       yxx0tj30l507par=.true.
+       else
+       yxx0tj30l507par=.false.
+       end if 
+
+       if (silvolne_3(1).lt.3.0) then
+       yxx0tj30l510par=.true.
+       else
+       yxx0tj30l510par=.false.
+       end if
+
+       if (silvolne_3(1).gt.3.1) then
+       yxx0tj30l511par=.true.
+       else
+       yxx0tj30l511par=.false.
+       end if
+
+       if (sippnt_3(25).gt.10.e5) then
+       yxx0tj13p501par=.true.
+       else
+       yxx0tj13p501par=.false.
+       end if
+
+       if (sippnt_3(26).gt.15.e5) then
+       yxx0tj13p502par=.true.
+       else
+       yxx0tj13p502par=.false.
+       end if
+
+       if (sippnt_3(93).gt.10.e5) then
+       yxx0tj23p501par=.true.
+       else
+       yxx0tj23p501par=.false.
+       end if
+
+       if (sippnt_3(95).gt.15.e5) then
+       yxx0tj23p502par=.true.
+       else
+       yxx0tj23p502par=.false.
+       end if
+
+       if (sippnt_3(140).gt.10.e5) then
+       yxx0tj33p501par=.true.
+       else
+       yxx0tj33p501par=.false.
+       end if
+
+       if (sippnt_3(141).gt.15.e5) then
+       yxx0tj33p502par=.true.
+       else
+       yxx0tj33p502par=.false.
+       end if
+
+!TQ
+      !TQ10B001
+
+       if (silvolne_3(3).lt.0.3) then
+       yxx0tq10l421par=.true.
+       else
+       yxx0tq10l421par=.false.
+       end if
+
+       if (silvolne_3(3).lt.0.3) then
+       yxx0tq10l422par=.true.
+       else
+       yxx0tq10l422par=.false.
+       end if
+
+       if (silvolne_3(3).lt.0.3) then
+       yxx0tq10l423par=.true.
+       else
+       yxx0tq10l423par=.false.
+       end if
+
+       if (silvolne_3(3).lt.0.27) then
+       yxx0tq10l501par=.true.
+       else
+       yxx0tq10l501par=.false.
+       end if
+
+       if (silvolne_3(3).lt.2.1) then
+       yxx0tq10l504par=.true.
+       else
+       yxx0tq10l504par=.false.
+       end if
+
+       if (silvolne_3(3).gt.2.45) then
+       yxx0tq10l507par=.true.
+       else
+       yxx0tq10l507par=.false.
+       end if
+
+       !TQ20B001
+
+       if (silvolne_3(7).lt.0.3) then
+       yxx0tq20l451par=.true.
+       else
+       yxx0tq20l451par=.false.
+       end if
+
+       if (silvolne_3(7).lt.0.3) then
+       yxx0tq20l452par=.true.
+       else
+       yxx0tq20l452par=.false.
+       end if
+
+       if (silvolne_3(7).lt.0.3) then
+       yxx0tq20l453par=.true.
+       else
+       yxx0tq20l453par=.false.
+       end if
+
+       if (silvolne_3(7).lt.0.27) then
+       yxx0tq20l501par=.true.
+       else
+       yxx0tq20l501par=.false.
+       end if
+
+       if (silvolne_3(7).lt.2.1) then
+       yxx0tq20l504par=.true.
+       else
+       yxx0tq20l504par=.false.
+       end if
+
+       if (silvolne_3(7).gt.2.45) then
+       yxx0tq20l507par=.true.
+       else
+       yxx0tq20l507par=.false.
+       end if
+
+      !TQ30B001
+
+       if (silvolne_3(10).lt.0.3) then
+       yxx0tq30l481par=.true.
+       else
+       yxx0tq30l481par=.false.
+       end if
+
+       if (silvolne_3(10).lt.0.3) then
+       yxx0tq30l482par=.true.
+       else
+       yxx0tq30l482par=.false.
+       end if
+
+       if (silvolne_3(10).lt.0.3) then
+       yxx0tq30l483par=.true.
+       else
+       yxx0tq30l483par=.false.
+       end if
+
+       if (silvolne_3(10).lt.0.27) then
+       yxx0tq30l501par=.true.
+       else
+       yxx0tq30l501par=.false.
+       end if
+
+       if (silvolne_3(10).lt.2.1) then
+       yxx0tq30l504par=.true.
+       else
+       yxx0tq30l504par=.false.
+       end if
+
+       if (silvolne_3(10).gt.2.45) then
+       yxx0tq30l507par=.true.
+       else
+       yxx0tq30l507par=.false.
+       end if
+
+       if (chlvolne_1(4).lt.0.365) then
+       yxx0tj11l601par=.true.
+       else
+       yxx0tj11l601par=.false.
+       end if
+
+       if (chlvolne_1(4).lt.0.365) then
+       yxx0tj21l603par=.true.
+       else
+       yxx0tj21l603par=.false.
+       end if
+
+       if (chlvolne_1(4).lt.0.365) then
+       yxx0tj31l605par=.true.
+       else
+       yxx0tj31l605par=.false.
+       end if
+
+
+       if (chlvolne_1(4).gt.0.565) then
+       yxx0tj11l602par=.true.
+       else
+       yxx0tj11l602par=.false.
+       end if
+
+       if (chlvolne_1(4).gt.0.565) then
+       yxx0tj21l604par=.true.
+       else
+       yxx0tj21l604par=.false.
+       end if
+
+       if (chlvolne_1(4).gt.0.565) then
+       yxx0tj31l606par=.true.
+       else
+       yxx0tj31l606par=.false.
+       end if
+
+       if (sippnt_4(12).lt.4.e5) then
+       yxx0td15p501par=.true.
+       else
+       yxx0td15p501par=.false.
+       end if
+
+      if (sifpntpnt1_3(223).gt.1.) then
+      siqpp223_3=-sifpntpnt1_3(223)*sicplpnt_3(191)*dmax1(dmax1(0.0, dmin1(15.0, sitfipnt_3(196) - 293.)), dmin1(35.,sitfipnt_3(191)-313.0))
+      else
+      siqpp223_3=0.0
+      end if
+
+      if (sifpntpnt1_3(222).gt.1.) then
+      siqpp222_3=0.0 !-sifpntpnt1_3(222)*sicplpnt_3(192)*dmax1(20.0,abs(sitfipnt_3(191)-308.))
+      else
+      siqpp222_3=0.0
+      end if
+
+      if (silvolne_3(2) .gt. 3.05) then
+      yxx0tj10l505par=.true.
+      else
+      yxx0tj10l505par=.false.
+      end if
+
+      if (silvolne_3(8) .gt. 3.05) then
+      yxx0tj20l505par=.true.
+      else
+      yxx0tj20l505par=.false.
+      end if
+
+      if (silvolne_3(12) .gt. 3.05) then
+      yxx0tj30l505par=.true.
+      else
+      yxx0tj30l505par=.false.
+      end if
+
+      return
+      end
