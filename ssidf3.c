@@ -153,26 +153,27 @@ static void ysfppc(int,int,double *,double *,double *,
  cc  Equation : 10015       Links of type : node - bc: 26
  cc  Equation : 10016       Links of type : node - bc: 27
  cc  Equation : 10017       Links of type : node - bc: 28
- cc  Equation : 10018       Links of type : node - bc: 47
- cc  Equation : 10019       Links of type : node - bc: 48
- cc  Equation : 10020       Links of type : node - bc: 50
- cc  Equation : 10021       Links of type : node - bc: 53
- cc  Equation : 10022       Links of type : node - bc: 57
- cc  Equation : 10023       Links of type : node - bc: 58
- cc  Equation : 10024       Links of type : node - bc: 59
- cc  Equation : 10025       Links of type : node - bc: 60
- cc  Equation : 10026       Links of type : node - bc: 61
- cc  Equation : 10027       Links of type : node - bc: 62
- cc  Equation : 10028       Links of type : node - bc: 63
- cc  Equation : 10029          Links of type : tank - bc: 1
- cc  Equation : 10030          Links of type : tank - bc: 2
- cc  Equation : 10031          Links of type : tank - bc: 3
- cc  Equation : 10032          Links of type : tank - bc: 4
- cc  Equation : 10033          Links of type : tank - bc: 5
- cc  Equation : 10034          Links of type : tank - bc: 6
- cc  Equation : 10035          Links of type : tank - bc: 10
- cc  Equation : 10036          Links of type : tank - bc: 11
- cc  Equation : 10037          Links of type : tank - bc: 12
+ cc  Equation : 10018       Links of type : node - bc: 35
+ cc  Equation : 10019       Links of type : node - bc: 47
+ cc  Equation : 10020       Links of type : node - bc: 48
+ cc  Equation : 10021       Links of type : node - bc: 50
+ cc  Equation : 10022       Links of type : node - bc: 53
+ cc  Equation : 10023       Links of type : node - bc: 57
+ cc  Equation : 10024       Links of type : node - bc: 58
+ cc  Equation : 10025       Links of type : node - bc: 59
+ cc  Equation : 10026       Links of type : node - bc: 60
+ cc  Equation : 10027       Links of type : node - bc: 61
+ cc  Equation : 10028       Links of type : node - bc: 62
+ cc  Equation : 10029       Links of type : node - bc: 63
+ cc  Equation : 10030          Links of type : tank - bc: 1
+ cc  Equation : 10031          Links of type : tank - bc: 2
+ cc  Equation : 10032          Links of type : tank - bc: 3
+ cc  Equation : 10033          Links of type : tank - bc: 4
+ cc  Equation : 10034          Links of type : tank - bc: 5
+ cc  Equation : 10035          Links of type : tank - bc: 6
+ cc  Equation : 10036          Links of type : tank - bc: 10
+ cc  Equation : 10037          Links of type : tank - bc: 11
+ cc  Equation : 10038          Links of type : tank - bc: 12
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  int i;
  double f_1,f_2,f_3,f_4;
@@ -193,8 +194,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfipnt_3(151)=y1mtmp[369];
  sidfipnt_3(152)=y1mtmp[370];
  sidfipnt_3(153)=y1mtmp[371];
- sidfipnt_3(155)=y1mtmp[373];
- sidfipnt_3(156)=y1mtmp[374];
+ sidfipnt_3(154)=y1mtmp[372];
  sidfipnt_3(158)=y1mtmp[376];
  sidfipnt_3(159)=y1mtmp[377];
  sidfipnt_3(161)=y1mtmp[379];
@@ -1315,14 +1315,14 @@ static void ysfppc(int,int,double *,double *,double *,
    &sipflowpp_3(1,1),&sizpp_3(177),&sidtt_3);
  /**************************************************************************/
  ysfppc(236,177,&sipflowppv_3(1,1),&sifpp1_3(1,1),&sifpp2_3(1,1),&sidfpp1_3(1,1),
-   &sidfpp2_3(1,1),&sidfpp1_fi_3(1,1),&sidfpp2_fi_3(1,1),&y1mtmp[153],&y1mtmp[154],&y1mtmp[372],
-   &y1mtmp[373],&sidvgpnt_3(154),&sidvgpnt_3(155),&sidlpnt_3(154),&sidlpnt_3(155),
+   &sidfpp2_3(1,1),&sidfpp1_fi_3(1,1),&sidfpp2_fi_3(1,1),&y1mtmp[10],&y1mtmp[154],&y1mtmp[229],
+   &y1mtmp[373],&sidvgpnt_3(11),&sidvgpnt_3(155),&sidlpnt_3(11),&sidlpnt_3(155),
    &sifipp1_3(178),&sifipp2_3(178),&sifpntpnt1_3(178),&sifpntpnt2_3(178),
    &sipflowpp_3(1,1),&sizpp_3(178),&sidtt_3);
  /**************************************************************************/
  ysfppc(236,178,&sipflowppv_3(1,1),&sifpp1_3(1,1),&sifpp2_3(1,1),&sidfpp1_3(1,1),
-   &sidfpp2_3(1,1),&sidfpp1_fi_3(1,1),&sidfpp2_fi_3(1,1),&y1mtmp[153],&y1mtmp[155],&y1mtmp[372],
-   &y1mtmp[374],&sidvgpnt_3(154),&sidvgpnt_3(156),&sidlpnt_3(154),&sidlpnt_3(156),
+   &sidfpp2_3(1,1),&sidfpp1_fi_3(1,1),&sidfpp2_fi_3(1,1),&y1mtmp[10],&y1mtmp[155],&y1mtmp[229],
+   &y1mtmp[374],&sidvgpnt_3(11),&sidvgpnt_3(156),&sidlpnt_3(11),&sidlpnt_3(156),
    &sifipp1_3(179),&sifipp2_3(179),&sifpntpnt1_3(179),&sifpntpnt2_3(179),
    &sipflowpp_3(1,1),&sizpp_3(179),&sidtt_3);
  /**************************************************************************/
@@ -1976,84 +1976,91 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidvgpnt_3(94),&sidvgbc_3(34),&sidlpnt_3(94),&sidlbc_3(34),&sifipbc_3(28),
    &sifibc_3(34),&sifpntbc_3(28),&sifbcpnt_3(28),&sipflowpb_3(1,1),&sizpbc_3(28),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10018  Line node - bc: 47, node: 177, bc: 53
+ cc  Equation : 10018  Line node - bc: 35, node: 156, bc: 41
+ cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
+ ysfppc(63,34,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
+   &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[155],&kf0,&y1mtmp[374],&kf0,
+   &sidvgpnt_3(156),&sidvgbc_3(41),&sidlpnt_3(156),&sidlbc_3(41),&sifipbc_3(35),
+   &sifibc_3(41),&sifpntbc_3(35),&sifbcpnt_3(35),&sipflowpb_3(1,1),&sizpbc_3(35),&sidtt_3);
+ /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+ cc  Equation : 10019  Line node - bc: 47, node: 177, bc: 53
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,46,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[176],&kf0,&y1mtmp[395],&kf0,
    &sidvgpnt_3(177),&sidvgbc_3(53),&sidlpnt_3(177),&sidlbc_3(53),&sifipbc_3(47),
    &sifibc_3(53),&sifpntbc_3(47),&sifbcpnt_3(47),&sipflowpb_3(1,1),&sizpbc_3(47),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10019  Line node - bc: 48, node: 180, bc: 55
+ cc  Equation : 10020  Line node - bc: 48, node: 180, bc: 55
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,47,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[179],&kf0,&y1mtmp[398],&kf0,
    &sidvgpnt_3(180),&sidvgbc_3(55),&sidlpnt_3(180),&sidlbc_3(55),&sifipbc_3(48),
    &sifibc_3(55),&sifpntbc_3(48),&sifbcpnt_3(48),&sipflowpb_3(1,1),&sizpbc_3(48),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10020  Line node - bc: 50, node: 179, bc: 54
+ cc  Equation : 10021  Line node - bc: 50, node: 179, bc: 54
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,49,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[178],&kf0,&y1mtmp[397],&kf0,
    &sidvgpnt_3(179),&sidvgbc_3(54),&sidlpnt_3(179),&sidlbc_3(54),&sifipbc_3(50),
    &sifibc_3(54),&sifpntbc_3(50),&sifbcpnt_3(50),&sipflowpb_3(1,1),&sizpbc_3(50),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10021  Line node - bc: 53, node: 194, bc: 59
+ cc  Equation : 10022  Line node - bc: 53, node: 194, bc: 59
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,52,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[193],&kf0,&y1mtmp[412],&kf0,
    &sidvgpnt_3(194),&sidvgbc_3(59),&sidlpnt_3(194),&sidlbc_3(59),&sifipbc_3(53),
    &sifibc_3(59),&sifpntbc_3(53),&sifbcpnt_3(53),&sipflowpb_3(1,1),&sizpbc_3(53),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10022  Line node - bc: 57, node: 205, bc: 69
+ cc  Equation : 10023  Line node - bc: 57, node: 205, bc: 69
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,56,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[204],&kf0,&y1mtmp[423],&kf0,
    &sidvgpnt_3(205),&sidvgbc_3(69),&sidlpnt_3(205),&sidlbc_3(69),&sifipbc_3(57),
    &sifibc_3(69),&sifpntbc_3(57),&sifbcpnt_3(57),&sipflowpb_3(1,1),&sizpbc_3(57),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10023  Line node - bc: 58, node: 206, bc: 70
+ cc  Equation : 10024  Line node - bc: 58, node: 206, bc: 70
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,57,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[205],&kf0,&y1mtmp[424],&kf0,
    &sidvgpnt_3(206),&sidvgbc_3(70),&sidlpnt_3(206),&sidlbc_3(70),&sifipbc_3(58),
    &sifibc_3(70),&sifpntbc_3(58),&sifbcpnt_3(58),&sipflowpb_3(1,1),&sizpbc_3(58),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10024  Line node - bc: 59, node: 207, bc: 71
+ cc  Equation : 10025  Line node - bc: 59, node: 207, bc: 71
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,58,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[206],&kf0,&y1mtmp[425],&kf0,
    &sidvgpnt_3(207),&sidvgbc_3(71),&sidlpnt_3(207),&sidlbc_3(71),&sifipbc_3(59),
    &sifibc_3(71),&sifpntbc_3(59),&sifbcpnt_3(59),&sipflowpb_3(1,1),&sizpbc_3(59),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10025  Line node - bc: 60, node: 201, bc: 72
+ cc  Equation : 10026  Line node - bc: 60, node: 201, bc: 72
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,59,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[200],&kf0,&y1mtmp[419],&kf0,
    &sidvgpnt_3(201),&sidvgbc_3(72),&sidlpnt_3(201),&sidlbc_3(72),&sifipbc_3(60),
    &sifibc_3(72),&sifpntbc_3(60),&sifbcpnt_3(60),&sipflowpb_3(1,1),&sizpbc_3(60),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10026  Line node - bc: 61, node: 202, bc: 75
+ cc  Equation : 10027  Line node - bc: 61, node: 202, bc: 75
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,60,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[201],&kf0,&y1mtmp[420],&kf0,
    &sidvgpnt_3(202),&sidvgbc_3(75),&sidlpnt_3(202),&sidlbc_3(75),&sifipbc_3(61),
    &sifibc_3(75),&sifpntbc_3(61),&sifbcpnt_3(61),&sipflowpb_3(1,1),&sizpbc_3(61),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10027  Line node - bc: 62, node: 203, bc: 73
+ cc  Equation : 10028  Line node - bc: 62, node: 203, bc: 73
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,61,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[202],&kf0,&y1mtmp[421],&kf0,
    &sidvgpnt_3(203),&sidvgbc_3(73),&sidlpnt_3(203),&sidlbc_3(73),&sifipbc_3(62),
    &sifibc_3(73),&sifpntbc_3(62),&sifbcpnt_3(62),&sipflowpb_3(1,1),&sizpbc_3(62),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10028  Line node - bc: 63, node: 204, bc: 74
+ cc  Equation : 10029  Line node - bc: 63, node: 204, bc: 74
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(63,62,&sipflowpbv_3(1,1),&sifpbc_3(1,1),&sifbcp_3(1,1),&sidfpbc_3(1,1),
    &sidfbcp_3(1,1),&sidfpbc_fi_3(1,1),&sidfbcp_fi_3(1,1),&y1mtmp[203],&kf0,&y1mtmp[422],&kf0,
    &sidvgpnt_3(204),&sidvgbc_3(74),&sidlpnt_3(204),&sidlbc_3(74),&sifipbc_3(63),
    &sifibc_3(74),&sifpntbc_3(63),&sifbcpnt_3(63),&sipflowpb_3(1,1),&sizpbc_3(63),&sidtt_3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10029       Line tank - boundary number: 1
+ cc  Equation: 10030       Line tank - boundary number: 1
  cc    tank number: 2 boundary number: 26
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[427]*sidtt_3;
@@ -2063,7 +2070,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(2),&sidlvolne_3(2),&sifibc_3(26),&sifivbc_3(1),&sifvolbc_3(1),
    &sifbcvol_3(1),&sifvolbcliq_3(1));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10030       Line tank - boundary number: 2
+ cc  Equation: 10031       Line tank - boundary number: 2
  cc    tank number: 8 boundary number: 27
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[433]*sidtt_3;
@@ -2073,7 +2080,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(8),&sidlvolne_3(8),&sifibc_3(27),&sifivbc_3(2),&sifvolbc_3(2),
    &sifbcvol_3(2),&sifvolbcliq_3(2));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10031       Line tank - boundary number: 3
+ cc  Equation: 10032       Line tank - boundary number: 3
  cc    tank number: 1 boundary number: 28
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[426]*sidtt_3;
@@ -2083,7 +2090,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(1),&sidlvolne_3(1),&sifibc_3(28),&sifivbc_3(3),&sifvolbc_3(3),
    &sifbcvol_3(3),&sifvolbcliq_3(3));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10032       Line tank - boundary number: 4
+ cc  Equation: 10033       Line tank - boundary number: 4
  cc    tank number: 3 boundary number: 29
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[428]*sidtt_3;
@@ -2093,7 +2100,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(3),&sidlvolne_3(3),&sifibc_3(29),&sifivbc_3(4),&sifvolbc_3(4),
    &sifbcvol_3(4),&sifvolbcliq_3(4));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10033       Line tank - boundary number: 5
+ cc  Equation: 10034       Line tank - boundary number: 5
  cc    tank number: 7 boundary number: 30
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[432]*sidtt_3;
@@ -2103,7 +2110,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(7),&sidlvolne_3(7),&sifibc_3(30),&sifivbc_3(5),&sifvolbc_3(5),
    &sifbcvol_3(5),&sifvolbcliq_3(5));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10034       Line tank - boundary number: 6
+ cc  Equation: 10035       Line tank - boundary number: 6
  cc    tank number: 10 boundary number: 31
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[435]*sidtt_3;
@@ -2113,7 +2120,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(10),&sidlvolne_3(10),&sifibc_3(31),&sifivbc_3(6),&sifvolbc_3(6),
    &sifbcvol_3(6),&sifvolbcliq_3(6));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10035       Line tank - boundary number: 10
+ cc  Equation: 10036       Line tank - boundary number: 10
  cc    tank number: 12 boundary number: 66
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[437]*sidtt_3;
@@ -2123,7 +2130,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(12),&sidlvolne_3(12),&sifibc_3(66),&sifivbc_3(10),&sifvolbc_3(10),
    &sifbcvol_3(10),&sifvolbcliq_3(10));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10036       Line tank - boundary number: 11
+ cc  Equation: 10037       Line tank - boundary number: 11
  cc    tank number: 12 boundary number: 67
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[437]*sidtt_3;
@@ -2133,7 +2140,7 @@ static void ysfppc(int,int,double *,double *,double *,
    &sidlvol_3(12),&sidlvolne_3(12),&sifibc_3(67),&sifivbc_3(11),&sifvolbc_3(11),
    &sifbcvol_3(11),&sifvolbcliq_3(11));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation: 10037       Line tank - boundary number: 12
+ cc  Equation: 10038       Line tank - boundary number: 12
  cc    tank number: 12 boundary number: 68
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  f_1=-y1mtmp[437]*sidtt_3;

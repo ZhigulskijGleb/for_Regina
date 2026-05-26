@@ -318,16 +318,15 @@
  cc  Equation : 10201   Boundary condition number: 1
  cc  Equation : 10202   Boundary condition number: 2
  cc  Equation : 10203   Boundary condition number: 3
- cc  Equation : 10204   Boundary condition number: 4
- cc  Equation : 10205   Boundary condition number: 5
- cc  Equation : 10206   Boundary condition number: 7
- cc  Equation : 10207   Boundary condition number: 8
- cc  Equation : 10208   Boundary condition number: 10
- cc  Equation : 10209   Boundary condition number: 11
- cc  Equation : 10210   Boundary condition number: 12
- cc  Equation : 10211   Boundary condition number: 13
- cc  Equation : 10212   Boundary condition number: 16
- cc  Equation : 10213   Boundary condition number: 17
+ cc  Equation : 10204   Boundary condition number: 5
+ cc  Equation : 10205   Boundary condition number: 7
+ cc  Equation : 10206   Boundary condition number: 8
+ cc  Equation : 10207   Boundary condition number: 10
+ cc  Equation : 10208   Boundary condition number: 11
+ cc  Equation : 10209   Boundary condition number: 12
+ cc  Equation : 10210   Boundary condition number: 13
+ cc  Equation : 10211   Boundary condition number: 16
+ cc  Equation : 10212   Boundary condition number: 17
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  int ij,ii,ik,i;
  static double kf0=0.0,kf1=1.0,kf2=2.0,kfp05=0.05;
@@ -423,28 +422,28 @@
  cc  Equation: 10012 Parameters on line p-p 12
  cc    First node: 29      Second node: 13
  cc    Line diameter: 0.050, admittance: 1.000 
- cc    Line diameter enter: 0.100 exit: 0.300
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10013 Parameters on line p-p 13
  cc    First node: 13      Second node: 14
- cc    Line diameter: 0.300, admittance: 1.000 
- cc    Line diameter enter: 0.300 exit: 0.300
+ cc    Line diameter: 0.100, admittance: 1.000 
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10014 Parameters on line p-p 14
  cc    First node: 12      Second node: 14
  cc    Line diameter: 0.100, admittance: 1.000 
- cc    Line diameter enter: 0.100 exit: 0.300
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10015 Parameters on line p-p 15
  cc    First node: 14      Second node: 15
  cc    Line diameter: 0.050, admittance: 1.000 
- cc    Line diameter enter: 0.300 exit: 0.100
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -636,9 +635,9 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10042 Parameters on line p-p 42
- cc    First node: 44      Second node: 39
- cc    Line diameter: 0.010, admittance: 1.000 
- cc    Line diameter enter: 0.010 exit: 0.300
+ cc    First node: 44      Second node: 9
+ cc    Line diameter: 0.100, admittance: 1.000 
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -664,9 +663,9 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10046 Parameters on line p-p 46
- cc    First node: 48      Second node: 43
- cc    Line diameter: 0.010, admittance: 1.000 
- cc    Line diameter enter: 0.300 exit: 0.010
+ cc    First node: 9      Second node: 12
+ cc    Line diameter: 0.003, admittance: 1.000 
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -692,9 +691,9 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10050 Parameters on line p-p 50
- cc    First node: 44      Second node: 43
- cc    Line diameter: 0.010, admittance: 1.000 
- cc    Line diameter enter: 0.010 exit: 0.010
+ cc    First node: 8      Second node: 12
+ cc    Line diameter: 0.003, admittance: 1.000 
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -720,9 +719,9 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10054 Parameters on line p-p 54
- cc    First node: 44      Second node: 43
- cc    Line diameter: 0.010, admittance: 1.000 
- cc    Line diameter enter: 0.010 exit: 0.010
+ cc    First node: 44      Second node: 8
+ cc    Line diameter: 0.100, admittance: 1.000 
+ cc    Line diameter enter: 0.100 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -961,24 +960,24 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10088   Parameters on line p-bc(node)  : 3   
- cc                   node number: 8  boundary number: 3 
+ cc                   node number: 44  boundary number: 3 
  cc    Line diameter: 0.100, admittance: 1.000 
  cc    Line diameter enter: 0.010
- cc    Alien task: si_3  link: 35 node: 156
+ cc    Alien task: si_3  link: 34 node: 154
  cc    Current line is active through node                       
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10089   Parameters on line p-bc(node)  : 4   
- cc                   node number: 9  boundary number: 4 
+ cc  Equation : 10089   Parameters on line p-bc        : 4   
+ cc                   node number: 39  boundary number: 4 
  cc    Line diameter: 0.100, admittance: 1.000 
  cc    Line diameter enter: 0.010
- cc    Alien task: si_3  link: 34 node: 155
- cc    Current line is active through node                       
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
+ simsalien_4(1)+=-sifbcp_4(4,1)-sifpbc_4(4,1);
+ simsalien_4(2)+=-sifbcp_4(4,2)-sifpbc_4(4,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10090   Parameters on line p-bc(node)  : 5   
  cc                   node number: 15  boundary number: 5 
- cc    Line diameter: 0.100, admittance: 1.000 
+ cc    Line diameter: 0.100, admittance: 0.000 
  cc    Line diameter enter: 0.010
  cc    Alien task: si_2  link: 17 node: 113
  cc    Current line is active through node                       
@@ -1320,25 +1319,23 @@
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10135  Heat flux to ambient from node: 8 type 0
  cc    Height: 0.100
- cc    Volume: 0.118  level: -6.500
+ cc    Volume: 0.100  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 8 
- fpp#7 8->10
- fpb(p_a)#3 8->3 */
+ fpp#7 8->10  fpp#50 8->12  fpp#54 44->8 */
  siqwoutpnt_4(8)=sikalfpnt_4(8,2)*sispnt_4(8)*(sitmpnt_4(8)-sitambpnt_4(8));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10136  Heat flux to ambient from node: 9 type 0
  cc    Height: 0.100
- cc    Volume: 0.118  level: -6.500
+ cc    Volume: 0.100  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 9 
- fpp#10 9->11
- fpb(p_a)#4 9->4 */
+ fpp#10 9->11  fpp#42 44->9  fpp#46 9->12 */
  siqwoutpnt_4(9)=sikalfpnt_4(9,2)*sispnt_4(9)*(sitmpnt_4(9)-sitambpnt_4(9));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10137  Heat flux to ambient from node: 10 type 0
  cc    Height: 0.100
- cc    Volume: 0.079  level: -6.500
+ cc    Volume: 0.150  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 10 
  fpp#7 8->10  fpp#8 10->12 */
@@ -1346,7 +1343,7 @@
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10138  Heat flux to ambient from node: 11 type 0
  cc    Height: 0.100
- cc    Volume: 0.079  level: -6.500
+ cc    Volume: 0.150  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 11 
  fpp#10 9->11  fpp#11 11->12 */
@@ -1354,23 +1351,23 @@
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10139  Heat flux to ambient from node: 12 type 0
  cc    Height: 0.100
- cc    Volume: 0.118  level: -6.500
+ cc    Volume: 0.200  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 12 
- fpp#8 10->12  fpp#11 11->12  fpp#14 12->14 */
+ fpp#8 10->12  fpp#11 11->12  fpp#14 12->14  fpp#46 9->12  fpp#50 8->12 */
  siqwoutpnt_4(12)=sikalfpnt_4(12,2)*sispnt_4(12)*(sitmpnt_4(12)-sitambpnt_4(12));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10140  Heat flux to ambient from node: 13 type 0
- cc    Height: 0.300
- cc    Volume: 0.363  level: 0.000
+ cc    Height: 0.100
+ cc    Volume: 0.049  level: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 13 
  fpp#12 29->13  fpp#13 13->14 */
  siqwoutpnt_4(13)=sikalfpnt_4(13,2)*sispnt_4(13)*(sitmpnt_4(13)-sitambpnt_4(13));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10141  Heat flux to ambient from node: 14 type 0
- cc    Height: 0.300
- cc    Volume: 0.403  level: 0.000
+ cc    Height: 0.100
+ cc    Volume: 0.200  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 14 
  fpp#13 13->14  fpp#14 12->14  fpp#15 14->15 */
@@ -1582,11 +1579,11 @@
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10166  Heat flux to ambient from node: 39 type 0
  cc    Height: 0.300
- cc    Volume: 1.060  level: 0.000
+ cc    Volume: 1.139  level: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 39 
- fpp#42 44->39  fpp#63 39->48
- fpb(n)#22 39->22 */
+ fpp#63 39->48
+ fpb(n)#4 39->4  fpb(n)#22 39->22 */
  siqwoutpnt_4(39)=sikalfpnt_4(39,2)*sispnt_4(39)*(sitmpnt_4(39)-sitambpnt_4(39));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10167  Heat flux to ambient from node: 40 type 0
@@ -1618,15 +1615,16 @@
  cc    Volume: 0.000  level: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 43 
- fpp#46 48->43  fpp#50 44->43  fpp#51 43->42  fpp#54 44->43  fpp#55 43->42 */
+ fpp#51 43->42  fpp#55 43->42 */
  siqwoutpnt_4(43)=sikalfpnt_4(43,2)*sispnt_4(43)*(sitmpnt_4(43)-sitambpnt_4(43));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10171  Heat flux to ambient from node: 44 type 0
- cc    Height: 0.010
- cc    Volume: 0.000  level: 0.000
+ cc    Height: 0.100
+ cc    Volume: 0.200  level: -2.800
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 44 
- fpp#42 44->39  fpp#50 44->43  fpp#54 44->43 */
+ fpp#42 44->9  fpp#54 44->8
+ fpb(p_a)#3 44->3 */
  siqwoutpnt_4(44)=sikalfpnt_4(44,2)*sispnt_4(44)*(sitmpnt_4(44)-sitambpnt_4(44));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10172  Heat flux to ambient from node: 45 type 0
@@ -1660,7 +1658,7 @@
  cc    Volume: 0.354  level: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 48 
- fpp#43 48->47  fpp#46 48->43  fpp#63 39->48
+ fpp#43 48->47  fpp#63 39->48
  fpb(n)#19 48->20 */
  siqwoutpnt_4(48)=sikalfpnt_4(48,2)*sispnt_4(48)*(sitmpnt_4(48)-sitambpnt_4(48));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -1914,32 +1912,19 @@
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10203   Boundary condition number: 3
- cc  Alien task: si_3   Boundary is node number: 156
+ cc  Alien task: si_3   Boundary is node number: 154
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sipbc_4(3)=sippnt_3(156);
- sixbc_4(3)=sixpnt_3(156);
- sitbc_4(3)=sitfipnt_3(156);
- for(ii=1;ii<=3;ii++) sicgasbc_4(3,ii)=sicgaspnt_3(156,ii);
- sicsgasbc_4(3)=sicsgaspnt_3(156);
+ sipbc_4(3)=sippnt_3(154);
+ sixbc_4(3)=sixpnt_3(154);
+ sitbc_4(3)=sitfipnt_3(154);
+ for(ii=1;ii<=3;ii++) sicgasbc_4(3,ii)=sicgaspnt_3(154,ii);
+ sicsgasbc_4(3)=sicsgaspnt_3(154);
  for(ii=1;ii<=6;ii++) {
-  sicxvgbc_4(3,ii)=sicxvgpnt_3(156,ii);
-  sicxlbc_4(3,ii)=sicxlpnt_3(156,ii);
+  sicxvgbc_4(3,ii)=sicxvgpnt_3(154,ii);
+  sicxlbc_4(3,ii)=sicxlpnt_3(154,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10204   Boundary condition number: 4
- cc  Alien task: si_3   Boundary is node number: 155
- cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sipbc_4(4)=sippnt_3(155);
- sixbc_4(4)=sixpnt_3(155);
- sitbc_4(4)=sitfipnt_3(155);
- for(ii=1;ii<=3;ii++) sicgasbc_4(4,ii)=sicgaspnt_3(155,ii);
- sicsgasbc_4(4)=sicsgaspnt_3(155);
- for(ii=1;ii<=6;ii++) {
-  sicxvgbc_4(4,ii)=sicxvgpnt_3(155,ii);
-  sicxlbc_4(4,ii)=sicxlpnt_3(155,ii);
- }
- /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10205   Boundary condition number: 5
+ cc  Equation : 10204   Boundary condition number: 5
  cc  Alien task: si_2   Boundary is node number: 113
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(5)=sippnt_2(113);
@@ -1952,7 +1937,7 @@
   sicxlbc_4(5,ii)=sicxlpnt_2(113,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10206   Boundary condition number: 7
+ cc  Equation : 10205   Boundary condition number: 7
  cc  Alien task: cv_5   Boundary is tank number: 1
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(7)=cvpvol_5(1);
@@ -1965,7 +1950,7 @@
   sicxlbc_4(7,ii)=cvcxlvol_5(1,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10207   Boundary condition number: 8
+ cc  Equation : 10206   Boundary condition number: 8
  cc  Alien task: ch_1   Boundary is node number: 84
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(8)=chppnt_1(84);
@@ -1978,7 +1963,7 @@
   sicxlbc_4(8,ii)=chcxlpnt_1(84,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10208   Boundary condition number: 10
+ cc  Equation : 10207   Boundary condition number: 10
  cc  Alien task: si_3   Boundary is node number: 159
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(10)=sippnt_3(159);
@@ -1991,7 +1976,7 @@
   sicxlbc_4(10,ii)=sicxlpnt_3(159,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10209   Boundary condition number: 11
+ cc  Equation : 10208   Boundary condition number: 11
  cc  Alien task: si_3   Boundary is node number: 164
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(11)=sippnt_3(164);
@@ -2004,7 +1989,7 @@
   sicxlbc_4(11,ii)=sicxlpnt_3(164,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10210   Boundary condition number: 12
+ cc  Equation : 10209   Boundary condition number: 12
  cc  Alien task: si_3   Boundary is node number: 162
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(12)=sippnt_3(162);
@@ -2017,7 +2002,7 @@
   sicxlbc_4(12,ii)=sicxlpnt_3(162,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10211   Boundary condition number: 13
+ cc  Equation : 10210   Boundary condition number: 13
  cc  Alien task: si_3   Boundary is node number: 183
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(13)=sippnt_3(183);
@@ -2030,7 +2015,7 @@
   sicxlbc_4(13,ii)=sicxlpnt_3(183,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10212   Boundary condition number: 16
+ cc  Equation : 10211   Boundary condition number: 16
  cc  Alien task: sa_2   Boundary is node number: 16
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(16)=sappnt_2(16);
@@ -2043,7 +2028,7 @@
   sicxlbc_4(16,ii)=sacxlpnt_2(16,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10213   Boundary condition number: 17
+ cc  Equation : 10212   Boundary condition number: 17
  cc  Alien task: cv_5   Boundary is tank number: 2
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_4(17)=cvpvol_5(2);
@@ -2060,32 +2045,31 @@
  // 3 Node# 3 may be not simulated
  // 4 Node# 4 may be not simulated
  // 5 Node# 7 may be not simulated
- // 6 Node# 8 may be not simulated
- // 7 Node# 9 may be not simulated
- // 8 Node# 10 may be not simulated
- // 9 Node# 11 may be not simulated
- // 10 Node# 13 may be not simulated
- // 11 Node# 16 may be not simulated
- // 12 Node# 18 may be not simulated
- // 13 Node# 19 may be not simulated
- // 14 Node# 20 may be not simulated
- // 15 Node# 22 may be not simulated
- // 16 Node# 23 may be not simulated
- // 17 Node# 24 may be not simulated
- // 18 Node# 27 may be not simulated
- // 19 Node# 28 may be not simulated
- // 20 Node# 30 may be not simulated
- // 21 Node# 31 may be not simulated
- // 22 Node# 32 may be not simulated
- // 23 Node# 33 may be not simulated
- // 24 Node# 35 may be not simulated
- // 25 Node# 37 may be not simulated
- // 26 Node# 38 may be not simulated
- // 27 Node# 49 may be not simulated
- // 28 Node# 50 may be not simulated
- // 29 Node# 51 may be not simulated
- // 30 Node# 52 may be not simulated
- // 31 Node# 53 may be not simulated
- // 32 Node# 54 may be not simulated
- // 33 Node# 70 may be not simulated
+ // 6 Node# 10 may be not simulated
+ // 7 Node# 11 may be not simulated
+ // 8 Node# 13 may be not simulated
+ // 9 Node# 16 may be not simulated
+ // 10 Node# 18 may be not simulated
+ // 11 Node# 19 may be not simulated
+ // 12 Node# 20 may be not simulated
+ // 13 Node# 22 may be not simulated
+ // 14 Node# 23 may be not simulated
+ // 15 Node# 24 may be not simulated
+ // 16 Node# 27 may be not simulated
+ // 17 Node# 28 may be not simulated
+ // 18 Node# 30 may be not simulated
+ // 19 Node# 31 may be not simulated
+ // 20 Node# 32 may be not simulated
+ // 21 Node# 33 may be not simulated
+ // 22 Node# 35 may be not simulated
+ // 23 Node# 37 may be not simulated
+ // 24 Node# 38 may be not simulated
+ // 25 Node# 43 may be not simulated
+ // 26 Node# 49 may be not simulated
+ // 27 Node# 50 may be not simulated
+ // 28 Node# 51 may be not simulated
+ // 29 Node# 52 may be not simulated
+ // 30 Node# 53 may be not simulated
+ // 31 Node# 54 may be not simulated
+ // 32 Node# 70 may be not simulated
 }

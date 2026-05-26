@@ -12,8 +12,8 @@
  int i;
  /********* Preparation task si_4 ************************/
  for(i=142;i<144;i++) t_y1[i]+=t_y1[2+i];
- for(i=954;i<968;i++) t_tt[i]+=t_tt[i+14];
+ for(i=962;i<976;i++) t_tt[i]+=t_tt[i+14];
 
  for(i=0;i<72;i++) t_y1[i]+=t_y1[72+i];
- for(i=0;i<484;i++) t_tt[i]+=t_tt[i+484];
+ for(i=0;i<488;i++) t_tt[i]+=t_tt[i+488];
 }

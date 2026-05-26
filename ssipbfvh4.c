@@ -76,8 +76,8 @@
  ii=(int)(f_1/cvztank_5(2)*(float)12)+1;
  sitmpnt_4(38)=(sikmcpnt_4(38)*sitmpnt_4(38)+sidtt_4*cvtmvol2_5(ii)*f_2)/
     (sikmcpnt_4(38)+sidtt_4*f_2);
- agmhl8[115]+=-(sifbcp_4(15,3)+sifbcp_4(15,2))*sidtt_4;
- agmg8[115]+=-sifbcp_4(15,1)*sidtt_4;
+ agmhl8[121]+=-(sifbcp_4(15,3)+sifbcp_4(15,2))*sidtt_4;
+ agmg8[121]+=-sifbcp_4(15,1)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc Equation : 10002 Line 16, node 16, alien: line# 8, tank# 1, task cv_5
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -101,6 +101,6 @@
  ii=(int)(f_1/cvztank_5(1)*(float)12)+1;
  sitmpnt_4(16)=(sikmcpnt_4(16)*sitmpnt_4(16)+sidtt_4*cvtmvol1_5(ii)*f_2)/
     (sikmcpnt_4(16)+sidtt_4*f_2);
- agmhl8[45]+=-(sifbcp_4(16,3)+sifbcp_4(16,2))*sidtt_4;
- agmg8[45]+=-sifbcp_4(16,1)*sidtt_4;
+ agmhl8[51]+=-(sifbcp_4(16,3)+sifbcp_4(16,2))*sidtt_4;
+ agmg8[51]+=-sifbcp_4(16,1)*sidtt_4;
 }

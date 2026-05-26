@@ -118,7 +118,7 @@ static void ysparfngc(double *,double *,double *,double *,double *,
    &sifipbc_4(15),&cvfivbc_5(7),&sizpbc_4(15),&sispbc_4(15),&cvdlvolne_5(2),&cvlvolne_5(2),&cvzvbcne_5(7),
    &f_1,&cvvbhp_5(7),&sislippt_4,&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),&sifbcp_4(1,1),&sidfpbc_4(1,1),
    &sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sifipnt_4(38),&cvfivgvol_5(2),&kf1,&kf1);
- ysypbv5c(14,28,231,715,37,109,229,713,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbv5c(14,28,243,731,37,109,241,729,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc Equation : 10002 Line# 16, node 16, bc 7; alien line# 8, tank 1, task cv_5
@@ -145,7 +145,7 @@ static void ysparfngc(double *,double *,double *,double *,double *,
    &sifipbc_4(16),&cvfivbc_5(8),&sizpbc_4(16),&sispbc_4(16),&cvdlvolne_5(1),&cvlvolne_5(1),&cvzvbcne_5(8),
    &f_1,&cvvbhp_5(8),&sislippt_4,&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),&sifbcp_4(1,1),&sidfpbc_4(1,1),
    &sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sifipnt_4(16),&cvfivgvol_5(1),&kf1,&kf1);
- ysypbv5c(15,28,92,576,15,87,90,574,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbv5c(15,28,104,592,15,87,102,590,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4);
 }
 //****************************************************

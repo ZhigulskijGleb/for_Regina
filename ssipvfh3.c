@@ -120,13 +120,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(3)*(float)12)+1;
  sitmpnt_3(71)=(sikmcpnt_3(71)*sitmpnt_3(71)+sidtt_3*sitmvol3_3(ii)*f_2)/
     (sikmcpnt_3(71)+sidtt_3*f_2);
- agmg8[246]-=sifvp_3(1,1)*sidtt_3;
- agmg8[247]+=sifvp_3(1,1)*sidtt_3;
+ agmg8[248]-=sifvp_3(1,1)*sidtt_3;
+ agmg8[249]+=sifvp_3(1,1)*sidtt_3;
  agmg8[713]+=(sifpv_3(1,3)*f_50+sifpv_3(1,1))*sidtt_3;
  agmg8[711]-=(sifpv_3(1,3)+sifpv_3(1,1))*sidtt_3;
- agmhl8[256]-=(sifvp_3(1,2)+sifvp_3(1,3))*sidtt_3;
- agmhl8[257]+=sifvp_3(1,2)*sidtt_3;
- agmhl8[258]+=sifvp_3(1,3)*sidtt_3;
+ agmhl8[258]-=(sifvp_3(1,2)+sifvp_3(1,3))*sidtt_3;
+ agmhl8[259]+=sifvp_3(1,2)*sidtt_3;
+ agmhl8[260]+=sifvp_3(1,3)*sidtt_3;
  agmhl8[743]-=sifpv_3(1,2)*sikdisppv_3(1)*sidtt_3;
  agmhl8[745]+=sifpv_3(1,2)*sikdisppv_3(1)*sidtt_3;
  agmhl8[805]-=(sifpv_3(1,4)+sifpv_3(1,2)*(kf1-sikdisppv_3(1)))*sidtt_3;
@@ -193,13 +193,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(2)*(float)12)+1;
  sitmpnt_3(64)=(sikmcpnt_3(64)*sitmpnt_3(64)+sidtt_3*sitmvol2_3(ii)*f_2)/
     (sikmcpnt_3(64)+sidtt_3*f_2);
- agmg8[224]-=sifvp_3(2,1)*sidtt_3;
- agmg8[225]+=sifvp_3(2,1)*sidtt_3;
+ agmg8[226]-=sifvp_3(2,1)*sidtt_3;
+ agmg8[227]+=sifvp_3(2,1)*sidtt_3;
  agmg8[710]+=(sifpv_3(2,3)*f_50+sifpv_3(2,1))*sidtt_3;
  agmg8[708]-=(sifpv_3(2,3)+sifpv_3(2,1))*sidtt_3;
- agmhl8[233]-=(sifvp_3(2,2)+sifvp_3(2,3))*sidtt_3;
- agmhl8[234]+=sifvp_3(2,2)*sidtt_3;
- agmhl8[235]+=sifvp_3(2,3)*sidtt_3;
+ agmhl8[235]-=(sifvp_3(2,2)+sifvp_3(2,3))*sidtt_3;
+ agmhl8[236]+=sifvp_3(2,2)*sidtt_3;
+ agmhl8[237]+=sifvp_3(2,3)*sidtt_3;
  agmhl8[739]-=sifpv_3(2,2)*sikdisppv_3(2)*sidtt_3;
  agmhl8[741]+=sifpv_3(2,2)*sikdisppv_3(2)*sidtt_3;
  agmhl8[801]-=(sifpv_3(2,4)+sifpv_3(2,2)*(kf1-sikdisppv_3(2)))*sidtt_3;
@@ -339,13 +339,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(7)*(float)12)+1;
  sitmpnt_3(48)=(sikmcpnt_3(48)*sitmpnt_3(48)+sidtt_3*sitmvol7_3(ii)*f_2)/
     (sikmcpnt_3(48)+sidtt_3*f_2);
- agmg8[171]-=sifvp_3(4,1)*sidtt_3;
- agmg8[172]+=sifvp_3(4,1)*sidtt_3;
+ agmg8[173]-=sifvp_3(4,1)*sidtt_3;
+ agmg8[174]+=sifvp_3(4,1)*sidtt_3;
  agmg8[728]+=(sifpv_3(4,3)*f_50+sifpv_3(4,1))*sidtt_3;
  agmg8[727]-=(sifpv_3(4,3)+sifpv_3(4,1))*sidtt_3;
- agmhl8[179]-=(sifvp_3(4,2)+sifvp_3(4,3))*sidtt_3;
- agmhl8[180]+=sifvp_3(4,2)*sidtt_3;
- agmhl8[181]+=sifvp_3(4,3)*sidtt_3;
+ agmhl8[181]-=(sifvp_3(4,2)+sifvp_3(4,3))*sidtt_3;
+ agmhl8[182]+=sifvp_3(4,2)*sidtt_3;
+ agmhl8[183]+=sifvp_3(4,3)*sidtt_3;
  agmhl8[765]-=sifpv_3(4,2)*sikdisppv_3(4)*sidtt_3;
  agmhl8[766]+=sifpv_3(4,2)*sikdisppv_3(4)*sidtt_3;
  agmhl8[827]-=(sifpv_3(4,4)+sifpv_3(4,2)*(kf1-sikdisppv_3(4)))*sidtt_3;
@@ -412,13 +412,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(3)*(float)12)+1;
  sitmpnt_3(72)=(sikmcpnt_3(72)*sitmpnt_3(72)+sidtt_3*sitmvol3_3(ii)*f_2)/
     (sikmcpnt_3(72)+sidtt_3*f_2);
- agmg8[248]-=sifvp_3(5,1)*sidtt_3;
- agmg8[249]+=sifvp_3(5,1)*sidtt_3;
+ agmg8[250]-=sifvp_3(5,1)*sidtt_3;
+ agmg8[251]+=sifvp_3(5,1)*sidtt_3;
  agmg8[713]+=(sifpv_3(5,3)*f_50+sifpv_3(5,1))*sidtt_3;
  agmg8[712]-=(sifpv_3(5,3)+sifpv_3(5,1))*sidtt_3;
- agmhl8[259]-=(sifvp_3(5,2)+sifvp_3(5,3))*sidtt_3;
- agmhl8[260]+=sifvp_3(5,2)*sidtt_3;
- agmhl8[261]+=sifvp_3(5,3)*sidtt_3;
+ agmhl8[261]-=(sifvp_3(5,2)+sifvp_3(5,3))*sidtt_3;
+ agmhl8[262]+=sifvp_3(5,2)*sidtt_3;
+ agmhl8[263]+=sifvp_3(5,3)*sidtt_3;
  agmhl8[744]-=sifpv_3(5,2)*sikdisppv_3(5)*sidtt_3;
  agmhl8[745]+=sifpv_3(5,2)*sikdisppv_3(5)*sidtt_3;
  agmhl8[806]-=(sifpv_3(5,4)+sifpv_3(5,2)*(kf1-sikdisppv_3(5)))*sidtt_3;
@@ -485,13 +485,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(7)*(float)12)+1;
  sitmpnt_3(46)=(sikmcpnt_3(46)*sitmpnt_3(46)+sidtt_3*sitmvol7_3(ii)*f_2)/
     (sikmcpnt_3(46)+sidtt_3*f_2);
- agmg8[166]-=sifvp_3(6,1)*sidtt_3;
- agmg8[167]+=sifvp_3(6,1)*sidtt_3;
+ agmg8[168]-=sifvp_3(6,1)*sidtt_3;
+ agmg8[169]+=sifvp_3(6,1)*sidtt_3;
  agmg8[728]+=(sifpv_3(6,3)*f_50+sifpv_3(6,1))*sidtt_3;
  agmg8[726]-=(sifpv_3(6,3)+sifpv_3(6,1))*sidtt_3;
- agmhl8[173]-=(sifvp_3(6,2)+sifvp_3(6,3))*sidtt_3;
- agmhl8[174]+=sifvp_3(6,2)*sidtt_3;
- agmhl8[175]+=sifvp_3(6,3)*sidtt_3;
+ agmhl8[175]-=(sifvp_3(6,2)+sifvp_3(6,3))*sidtt_3;
+ agmhl8[176]+=sifvp_3(6,2)*sidtt_3;
+ agmhl8[177]+=sifvp_3(6,3)*sidtt_3;
  agmhl8[764]-=sifpv_3(6,2)*sikdisppv_3(6)*sidtt_3;
  agmhl8[766]+=sifpv_3(6,2)*sikdisppv_3(6)*sidtt_3;
  agmhl8[826]-=(sifpv_3(6,4)+sifpv_3(6,2)*(kf1-sikdisppv_3(6)))*sidtt_3;
@@ -558,13 +558,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(8)*(float)12)+1;
  sitmpnt_3(77)=(sikmcpnt_3(77)*sitmpnt_3(77)+sidtt_3*sitmvol8_3(ii)*f_2)/
     (sikmcpnt_3(77)+sidtt_3*f_2);
- agmg8[268]-=sifvp_3(7,1)*sidtt_3;
- agmg8[269]+=sifvp_3(7,1)*sidtt_3;
+ agmg8[270]-=sifvp_3(7,1)*sidtt_3;
+ agmg8[271]+=sifvp_3(7,1)*sidtt_3;
  agmg8[732]+=(sifpv_3(7,3)*f_50+sifpv_3(7,1))*sidtt_3;
  agmg8[729]-=(sifpv_3(7,3)+sifpv_3(7,1))*sidtt_3;
- agmhl8[280]-=(sifvp_3(7,2)+sifvp_3(7,3))*sidtt_3;
- agmhl8[281]+=sifvp_3(7,2)*sidtt_3;
- agmhl8[283]+=sifvp_3(7,3)*sidtt_3;
+ agmhl8[282]-=(sifvp_3(7,2)+sifvp_3(7,3))*sidtt_3;
+ agmhl8[283]+=sifvp_3(7,2)*sidtt_3;
+ agmhl8[285]+=sifvp_3(7,3)*sidtt_3;
  agmhl8[768]-=sifpv_3(7,2)*sikdisppv_3(7)*sidtt_3;
  agmhl8[771]+=sifpv_3(7,2)*sikdisppv_3(7)*sidtt_3;
  agmhl8[830]-=(sifpv_3(7,4)+sifpv_3(7,2)*(kf1-sikdisppv_3(7)))*sidtt_3;
@@ -631,13 +631,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(6)*(float)12)+1;
  sitmpnt_3(12)=(sikmcpnt_3(12)*sitmpnt_3(12)+sidtt_3*sitmvol6_3(ii)*f_2)/
     (sikmcpnt_3(12)+sidtt_3*f_2);
- agmg8[44]-=sifvp_3(8,1)*sidtt_3;
- agmg8[46]+=sifvp_3(8,1)*sidtt_3;
+ agmg8[46]-=sifvp_3(8,1)*sidtt_3;
+ agmg8[48]+=sifvp_3(8,1)*sidtt_3;
  agmg8[725]+=(sifpv_3(8,3)*f_50+sifpv_3(8,1))*sidtt_3;
  agmg8[723]-=(sifpv_3(8,3)+sifpv_3(8,1))*sidtt_3;
- agmhl8[49]-=(sifvp_3(8,2)+sifvp_3(8,3))*sidtt_3;
- agmhl8[51]+=sifvp_3(8,2)*sidtt_3;
- agmhl8[52]+=sifvp_3(8,3)*sidtt_3;
+ agmhl8[51]-=(sifvp_3(8,2)+sifvp_3(8,3))*sidtt_3;
+ agmhl8[53]+=sifvp_3(8,2)*sidtt_3;
+ agmhl8[54]+=sifvp_3(8,3)*sidtt_3;
  agmhl8[759]-=sifpv_3(8,2)*sikdisppv_3(8)*sidtt_3;
  agmhl8[761]+=sifpv_3(8,2)*sikdisppv_3(8)*sidtt_3;
  agmhl8[821]-=(sifpv_3(8,4)+sifpv_3(8,2)*(kf1-sikdisppv_3(8)))*sidtt_3;
@@ -704,13 +704,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(5)*(float)12)+1;
  sitmpnt_3(44)=(sikmcpnt_3(44)*sitmpnt_3(44)+sidtt_3*sitmvol5_3(ii)*f_2)/
     (sikmcpnt_3(44)+sidtt_3*f_2);
- agmg8[160]-=sifvp_3(9,1)*sidtt_3;
- agmg8[161]+=sifvp_3(9,1)*sidtt_3;
+ agmg8[162]-=sifvp_3(9,1)*sidtt_3;
+ agmg8[163]+=sifvp_3(9,1)*sidtt_3;
  agmg8[719]+=(sifpv_3(9,3)*f_50+sifpv_3(9,1))*sidtt_3;
  agmg8[718]-=(sifpv_3(9,3)+sifpv_3(9,1))*sidtt_3;
- agmhl8[166]-=(sifvp_3(9,2)+sifvp_3(9,3))*sidtt_3;
- agmhl8[167]+=sifvp_3(9,2)*sidtt_3;
- agmhl8[168]+=sifvp_3(9,3)*sidtt_3;
+ agmhl8[168]-=(sifvp_3(9,2)+sifvp_3(9,3))*sidtt_3;
+ agmhl8[169]+=sifvp_3(9,2)*sidtt_3;
+ agmhl8[170]+=sifvp_3(9,3)*sidtt_3;
  agmhl8[752]-=sifpv_3(9,2)*sikdisppv_3(9)*sidtt_3;
  agmhl8[753]+=sifpv_3(9,2)*sikdisppv_3(9)*sidtt_3;
  agmhl8[814]-=(sifpv_3(9,4)+sifpv_3(9,2)*(kf1-sikdisppv_3(9)))*sidtt_3;
@@ -851,12 +851,12 @@ static void yshout12c(int,int,int,double *,double *,double *,
  sitmpnt_3(11)=(sikmcpnt_3(11)*sitmpnt_3(11)+sidtt_3*sitmvol5_3(ii)*f_2)/
     (sikmcpnt_3(11)+sidtt_3*f_2);
  agmg8[39]-=sifvp_3(11,1)*sidtt_3;
- agmg8[41]+=sifvp_3(11,1)*sidtt_3;
+ agmg8[43]+=sifvp_3(11,1)*sidtt_3;
  agmg8[719]+=(sifpv_3(11,3)*f_50+sifpv_3(11,1))*sidtt_3;
  agmg8[717]-=(sifpv_3(11,3)+sifpv_3(11,1))*sidtt_3;
  agmhl8[43]-=(sifvp_3(11,2)+sifvp_3(11,3))*sidtt_3;
- agmhl8[45]+=sifvp_3(11,2)*sidtt_3;
- agmhl8[46]+=sifvp_3(11,3)*sidtt_3;
+ agmhl8[47]+=sifvp_3(11,2)*sidtt_3;
+ agmhl8[48]+=sifvp_3(11,3)*sidtt_3;
  agmhl8[751]-=sifpv_3(11,2)*sikdisppv_3(11)*sidtt_3;
  agmhl8[753]+=sifpv_3(11,2)*sikdisppv_3(11)*sidtt_3;
  agmhl8[813]-=(sifpv_3(11,4)+sifpv_3(11,2)*(kf1-sikdisppv_3(11)))*sidtt_3;
@@ -1069,13 +1069,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(8)*(float)12)+1;
  sitmpnt_3(84)=(sikmcpnt_3(84)*sitmpnt_3(84)+sidtt_3*sitmvol8_3(ii)*f_2)/
     (sikmcpnt_3(84)+sidtt_3*f_2);
- agmg8[292]-=sifvp_3(14,1)*sidtt_3;
- agmg8[295]+=sifvp_3(14,1)*sidtt_3;
+ agmg8[294]-=sifvp_3(14,1)*sidtt_3;
+ agmg8[297]+=sifvp_3(14,1)*sidtt_3;
  agmg8[732]+=(sifpv_3(14,3)*f_50+sifpv_3(14,1))*sidtt_3;
  agmg8[730]-=(sifpv_3(14,3)+sifpv_3(14,1))*sidtt_3;
- agmhl8[306]-=(sifvp_3(14,2)+sifvp_3(14,3))*sidtt_3;
- agmhl8[309]+=sifvp_3(14,2)*sidtt_3;
- agmhl8[311]+=sifvp_3(14,3)*sidtt_3;
+ agmhl8[308]-=(sifvp_3(14,2)+sifvp_3(14,3))*sidtt_3;
+ agmhl8[311]+=sifvp_3(14,2)*sidtt_3;
+ agmhl8[313]+=sifvp_3(14,3)*sidtt_3;
  agmhl8[769]-=sifpv_3(14,2)*sikdisppv_3(14)*sidtt_3;
  agmhl8[771]+=sifpv_3(14,2)*sikdisppv_3(14)*sidtt_3;
  agmhl8[831]-=(sifpv_3(14,4)+sifpv_3(14,2)*(kf1-sikdisppv_3(14)))*sidtt_3;
@@ -1142,13 +1142,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(9)*(float)12)+1;
  sitmpnt_3(77)=(sikmcpnt_3(77)*sitmpnt_3(77)+sidtt_3*sitmvol9_3(ii)*f_2)/
     (sikmcpnt_3(77)+sidtt_3*f_2);
- agmg8[268]-=sifvp_3(15,1)*sidtt_3;
- agmg8[270]+=sifvp_3(15,1)*sidtt_3;
+ agmg8[270]-=sifvp_3(15,1)*sidtt_3;
+ agmg8[272]+=sifvp_3(15,1)*sidtt_3;
  agmg8[735]+=(sifpv_3(15,3)*f_50+sifpv_3(15,1))*sidtt_3;
  agmg8[733]-=(sifpv_3(15,3)+sifpv_3(15,1))*sidtt_3;
- agmhl8[280]-=(sifvp_3(15,2)+sifvp_3(15,3))*sidtt_3;
- agmhl8[282]+=sifvp_3(15,2)*sidtt_3;
- agmhl8[284]+=sifvp_3(15,3)*sidtt_3;
+ agmhl8[282]-=(sifvp_3(15,2)+sifvp_3(15,3))*sidtt_3;
+ agmhl8[284]+=sifvp_3(15,2)*sidtt_3;
+ agmhl8[286]+=sifvp_3(15,3)*sidtt_3;
  agmhl8[773]-=sifpv_3(15,2)*sikdisppv_3(15)*sidtt_3;
  agmhl8[775]+=sifpv_3(15,2)*sikdisppv_3(15)*sidtt_3;
  agmhl8[835]-=(sifpv_3(15,4)+sifpv_3(15,2)*(kf1-sikdisppv_3(15)))*sidtt_3;
@@ -1215,13 +1215,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(9)*(float)12)+1;
  sitmpnt_3(84)=(sikmcpnt_3(84)*sitmpnt_3(84)+sidtt_3*sitmvol9_3(ii)*f_2)/
     (sikmcpnt_3(84)+sidtt_3*f_2);
- agmg8[292]-=sifvp_3(16,1)*sidtt_3;
- agmg8[296]+=sifvp_3(16,1)*sidtt_3;
+ agmg8[294]-=sifvp_3(16,1)*sidtt_3;
+ agmg8[298]+=sifvp_3(16,1)*sidtt_3;
  agmg8[735]+=(sifpv_3(16,3)*f_50+sifpv_3(16,1))*sidtt_3;
  agmg8[734]-=(sifpv_3(16,3)+sifpv_3(16,1))*sidtt_3;
- agmhl8[306]-=(sifvp_3(16,2)+sifvp_3(16,3))*sidtt_3;
- agmhl8[310]+=sifvp_3(16,2)*sidtt_3;
- agmhl8[312]+=sifvp_3(16,3)*sidtt_3;
+ agmhl8[308]-=(sifvp_3(16,2)+sifvp_3(16,3))*sidtt_3;
+ agmhl8[312]+=sifvp_3(16,2)*sidtt_3;
+ agmhl8[314]+=sifvp_3(16,3)*sidtt_3;
  agmhl8[774]-=sifpv_3(16,2)*sikdisppv_3(16)*sidtt_3;
  agmhl8[775]+=sifpv_3(16,2)*sikdisppv_3(16)*sidtt_3;
  agmhl8[836]-=(sifpv_3(16,4)+sifpv_3(16,2)*(kf1-sikdisppv_3(16)))*sidtt_3;
@@ -1288,13 +1288,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(10)*(float)12)+1;
  sitmpnt_3(114)=(sikmcpnt_3(114)*sitmpnt_3(114)+sidtt_3*sitmvol10_3(ii)*f_2)/
     (sikmcpnt_3(114)+sidtt_3*f_2);
- agmg8[397]-=sifvp_3(17,1)*sidtt_3;
- agmg8[398]+=sifvp_3(17,1)*sidtt_3;
+ agmg8[399]-=sifvp_3(17,1)*sidtt_3;
+ agmg8[400]+=sifvp_3(17,1)*sidtt_3;
  agmg8[738]+=(sifpv_3(17,3)*f_50+sifpv_3(17,1))*sidtt_3;
  agmg8[737]-=(sifpv_3(17,3)+sifpv_3(17,1))*sidtt_3;
- agmhl8[414]-=(sifvp_3(17,2)+sifvp_3(17,3))*sidtt_3;
- agmhl8[415]+=sifvp_3(17,2)*sidtt_3;
- agmhl8[416]+=sifvp_3(17,3)*sidtt_3;
+ agmhl8[416]-=(sifvp_3(17,2)+sifvp_3(17,3))*sidtt_3;
+ agmhl8[417]+=sifvp_3(17,2)*sidtt_3;
+ agmhl8[418]+=sifvp_3(17,3)*sidtt_3;
  agmhl8[778]-=sifpv_3(17,2)*sikdisppv_3(17)*sidtt_3;
  agmhl8[779]+=sifpv_3(17,2)*sikdisppv_3(17)*sidtt_3;
  agmhl8[840]-=(sifpv_3(17,4)+sifpv_3(17,2)*(kf1-sikdisppv_3(17)))*sidtt_3;
@@ -1361,13 +1361,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(10)*(float)12)+1;
  sitmpnt_3(113)=(sikmcpnt_3(113)*sitmpnt_3(113)+sidtt_3*sitmvol10_3(ii)*f_2)/
     (sikmcpnt_3(113)+sidtt_3*f_2);
- agmg8[395]-=sifvp_3(18,1)*sidtt_3;
- agmg8[396]+=sifvp_3(18,1)*sidtt_3;
+ agmg8[397]-=sifvp_3(18,1)*sidtt_3;
+ agmg8[398]+=sifvp_3(18,1)*sidtt_3;
  agmg8[738]+=(sifpv_3(18,3)*f_50+sifpv_3(18,1))*sidtt_3;
  agmg8[736]-=(sifpv_3(18,3)+sifpv_3(18,1))*sidtt_3;
- agmhl8[411]-=(sifvp_3(18,2)+sifvp_3(18,3))*sidtt_3;
- agmhl8[412]+=sifvp_3(18,2)*sidtt_3;
- agmhl8[413]+=sifvp_3(18,3)*sidtt_3;
+ agmhl8[413]-=(sifvp_3(18,2)+sifvp_3(18,3))*sidtt_3;
+ agmhl8[414]+=sifvp_3(18,2)*sidtt_3;
+ agmhl8[415]+=sifvp_3(18,3)*sidtt_3;
  agmhl8[777]-=sifpv_3(18,2)*sikdisppv_3(18)*sidtt_3;
  agmhl8[779]+=sifpv_3(18,2)*sikdisppv_3(18)*sidtt_3;
  agmhl8[839]-=(sifpv_3(18,4)+sifpv_3(18,2)*(kf1-sikdisppv_3(18)))*sidtt_3;
@@ -1434,13 +1434,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(1)*(float)12)+1;
  sitmpnt_3(126)=(sikmcpnt_3(126)*sitmpnt_3(126)+sidtt_3*sitmvol1_3(ii)*f_2)/
     (sikmcpnt_3(126)+sidtt_3*f_2);
- agmg8[437]-=sifvp_3(19,1)*sidtt_3;
- agmg8[438]+=sifvp_3(19,1)*sidtt_3;
+ agmg8[439]-=sifvp_3(19,1)*sidtt_3;
+ agmg8[440]+=sifvp_3(19,1)*sidtt_3;
  agmg8[706]+=(sifpv_3(19,3)*f_50+sifpv_3(19,1))*sidtt_3;
  agmg8[703]-=(sifpv_3(19,3)+sifpv_3(19,1))*sidtt_3;
- agmhl8[455]-=(sifvp_3(19,2)+sifvp_3(19,3))*sidtt_3;
- agmhl8[456]+=sifvp_3(19,2)*sidtt_3;
- agmhl8[457]+=sifvp_3(19,3)*sidtt_3;
+ agmhl8[457]-=(sifvp_3(19,2)+sifvp_3(19,3))*sidtt_3;
+ agmhl8[458]+=sifvp_3(19,2)*sidtt_3;
+ agmhl8[459]+=sifvp_3(19,3)*sidtt_3;
  agmhl8[733]-=sifpv_3(19,2)*sikdisppv_3(19)*sidtt_3;
  agmhl8[736]+=sifpv_3(19,2)*sikdisppv_3(19)*sidtt_3;
  agmhl8[795]-=(sifpv_3(19,4)+sifpv_3(19,2)*(kf1-sikdisppv_3(19)))*sidtt_3;
@@ -1507,13 +1507,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  ii=(int)(f_1/siztank_3(1)*(float)12)+1;
  sitmpnt_3(131)=(sikmcpnt_3(131)*sitmpnt_3(131)+sidtt_3*sitmvol1_3(ii)*f_2)/
     (sikmcpnt_3(131)+sidtt_3*f_2);
- agmg8[455]-=sifvp_3(20,1)*sidtt_3;
- agmg8[458]+=sifvp_3(20,1)*sidtt_3;
+ agmg8[457]-=sifvp_3(20,1)*sidtt_3;
+ agmg8[460]+=sifvp_3(20,1)*sidtt_3;
  agmg8[706]+=(sifpv_3(20,3)*f_50+sifpv_3(20,1))*sidtt_3;
  agmg8[704]-=(sifpv_3(20,3)+sifpv_3(20,1))*sidtt_3;
- agmhl8[474]-=(sifvp_3(20,2)+sifvp_3(20,3))*sidtt_3;
- agmhl8[477]+=sifvp_3(20,2)*sidtt_3;
- agmhl8[478]+=sifvp_3(20,3)*sidtt_3;
+ agmhl8[476]-=(sifvp_3(20,2)+sifvp_3(20,3))*sidtt_3;
+ agmhl8[479]+=sifvp_3(20,2)*sidtt_3;
+ agmhl8[480]+=sifvp_3(20,3)*sidtt_3;
  agmhl8[734]-=sifpv_3(20,2)*sikdisppv_3(20)*sidtt_3;
  agmhl8[736]+=sifpv_3(20,2)*sikdisppv_3(20)*sidtt_3;
  agmhl8[796]-=(sifpv_3(20,4)+sifpv_3(20,2)*(kf1-sikdisppv_3(20)))*sidtt_3;

@@ -58,20 +58,21 @@
 /*  Equation : 10018  Physical properties in bc number: 32 */
 /*  Equation : 10019  Physical properties in bc number: 33 */
 /*  Equation : 10020  Physical properties in bc number: 34 */
-/*  Equation : 10021  Physical properties in bc number: 53 */
-/*  Equation : 10022  Physical properties in bc number: 54 */
-/*  Equation : 10023  Physical properties in bc number: 55 */
-/*  Equation : 10024  Physical properties in bc number: 59 */
-/*  Equation : 10025  Physical properties in bc number: 66 */
-/*  Equation : 10026  Physical properties in bc number: 67 */
-/*  Equation : 10027  Physical properties in bc number: 68 */
-/*  Equation : 10028  Physical properties in bc number: 69 */
-/*  Equation : 10029  Physical properties in bc number: 70 */
-/*  Equation : 10030  Physical properties in bc number: 71 */
-/*  Equation : 10031  Physical properties in bc number: 72 */
-/*  Equation : 10032  Physical properties in bc number: 73 */
-/*  Equation : 10033  Physical properties in bc number: 74 */
-/*  Equation : 10034  Physical properties in bc number: 75 */
+/*  Equation : 10021  Physical properties in bc number: 41 */
+/*  Equation : 10022  Physical properties in bc number: 53 */
+/*  Equation : 10023  Physical properties in bc number: 54 */
+/*  Equation : 10024  Physical properties in bc number: 55 */
+/*  Equation : 10025  Physical properties in bc number: 59 */
+/*  Equation : 10026  Physical properties in bc number: 66 */
+/*  Equation : 10027  Physical properties in bc number: 67 */
+/*  Equation : 10028  Physical properties in bc number: 68 */
+/*  Equation : 10029  Physical properties in bc number: 69 */
+/*  Equation : 10030  Physical properties in bc number: 70 */
+/*  Equation : 10031  Physical properties in bc number: 71 */
+/*  Equation : 10032  Physical properties in bc number: 72 */
+/*  Equation : 10033  Physical properties in bc number: 73 */
+/*  Equation : 10034  Physical properties in bc number: 74 */
+/*  Equation : 10035  Physical properties in bc number: 75 */
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  int ll_p,ii;
  static double eps=1.e-8,kf0=0.0,kf1=1.0,kfp368=0.368,kfp253=0.253;
@@ -900,7 +901,48 @@
  sicsxlbc_3(34)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(34)+=sicxlbc_3(34,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10021 Physical properties in bc number: 53
+ cc  Equation : 10021 Physical properties in bc number: 41
+ cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
+ sixbc_3(41)=fmax(kf0,fmin(kf1,sixbc_3(41)));
+ ysirt41c(&sipbc_3(41),&chkps[0],knsv,&ll_p,&xx_p);
+ f_3=yswas4c(&chkts[0],ll_p,&xx_p);
+ if(sixbc_3(41)<=kf0) {
+  for(ii=1;ii<=3;ii++) sicgasbc_3(41,ii)=kf0;
+  sitbc_3(41)=fmin(sitbc_3(41),f_3);
+ }
+ f_78=kf0;
+ for(ii=1;ii<=3;ii++) f_78+=sicgasbc_3(41,ii);
+ f_2=kf0;sicsgasbc_3(41)=kf0;
+ for(ii=1;ii<=3;ii++) {
+  sicgasbc_3(41,ii)=fmin(sicgasbc_3(41,ii),sicgasbc_3(41,ii)/(f_78+eps));
+  sicsgasbc_3(41)+=sicgasbc_3(41,ii);
+  f_2+=sicgasbc_3(41,ii)*rgas[ii-1];
+ } 
+ f_2+=sirvbc_3(41)*(kf1-sicsgasbc_3(41));
+ sipvbc_3(41)=sipbc_3(41)*sirvbc_3(41)*(kf1-sicsgasbc_3(41))/f_2;
+ yssvlmh10c(&sitbc_3(41),&sidlbc_3(41),&sihlbc_3(41),&f_11,&f_3);
+ yssvv8c(&sitbc_3(41),&sipvbc_3(41),&sihvbc_3(41),&sicpvbc_3(41),&f_28,&sirvbc_3(41),
+   &ts,&f_41,&f_42,&f_6,&f_8,&f_7);
+ if((sixbc_3(41)>kf0)&&(sixbc_3(41)<kf1)) sitbc_3(41)=ts;
+ f_3=kf0;f_10=kf0;f_43=kf0;
+ for(ii=1;ii<=3;ii++) {
+  sipgasbc_3(41,ii)=sipbc_3(41)*rgas[ii-1]*sicgasbc_3(41,ii)/f_2;
+  yssv20gc(&sipgasbc_3(41,ii),&sitbc_3(41),&f_1,&sicpgasbc_3(41,ii),
+   &sihgasbc_3(41,ii),igas[ii-1]);
+  f_3+=sicgasbc_3(41,ii)*sicpgasbc_3(41,ii);
+  f_10+=f_1;
+  f_43+=sicgasbc_3(41,ii)*sihgasbc_3(41,ii);
+ }
+ f_7=sicpvbc_3(41)*(kf1-sicsgasbc_3(41))+f_3;
+ sidvgbc_3(41)=f_28+f_10;
+ sidbc_3(41)=kf1/((kf1-sixbc_3(41))/sidlbc_3(41)+sixbc_3(41)/sidvgbc_3(41));
+ sifibc_3(41)=fmax(kf0,fmin(kf1,sixbc_3(41)*sidbc_3(41)/sidvgbc_3(41)));
+ sihvgbc_3(41)=f_43+sihvbc_3(41)*(kf1-sicsgasbc_3(41));
+ siwsoundbc_3(41,2)=sipbc_3(41)*sidvgbc_3(41)*(kfp368+kfp253*f_2/(f_7-f_2));
+ sicsxlbc_3(41)=kf0;
+ for(ii=1;ii<=6;ii++) sicsxlbc_3(41)+=sicxlbc_3(41,ii);
+ /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+ cc  Equation : 10022 Physical properties in bc number: 53
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(53)=fmax(kf0,fmin(kf1,sixbc_3(53)));
  ysirt41c(&sipbc_3(53),&chkps[0],knsv,&ll_p,&xx_p);
@@ -941,7 +983,7 @@
  sicsxlbc_3(53)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(53)+=sicxlbc_3(53,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10022 Physical properties in bc number: 54
+ cc  Equation : 10023 Physical properties in bc number: 54
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(54)=fmax(kf0,fmin(kf1,sixbc_3(54)));
  ysirt41c(&sipbc_3(54),&chkps[0],knsv,&ll_p,&xx_p);
@@ -982,7 +1024,7 @@
  sicsxlbc_3(54)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(54)+=sicxlbc_3(54,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10023 Physical properties in bc number: 55
+ cc  Equation : 10024 Physical properties in bc number: 55
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(55)=fmax(kf0,fmin(kf1,sixbc_3(55)));
  ysirt41c(&sipbc_3(55),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1023,7 +1065,7 @@
  sicsxlbc_3(55)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(55)+=sicxlbc_3(55,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10024 Physical properties in bc number: 59
+ cc  Equation : 10025 Physical properties in bc number: 59
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(59)=fmax(kf0,fmin(kf1,sixbc_3(59)));
  ysirt41c(&sipbc_3(59),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1064,7 +1106,7 @@
  sicsxlbc_3(59)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(59)+=sicxlbc_3(59,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10025 Physical properties in bc number: 66
+ cc  Equation : 10026 Physical properties in bc number: 66
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(66)=fmax(kf0,fmin(kf1,sixbc_3(66)));
  ysirt41c(&sipbc_3(66),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1105,7 +1147,7 @@
  sicsxlbc_3(66)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(66)+=sicxlbc_3(66,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10026 Physical properties in bc number: 67
+ cc  Equation : 10027 Physical properties in bc number: 67
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(67)=fmax(kf0,fmin(kf1,sixbc_3(67)));
  ysirt41c(&sipbc_3(67),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1146,7 +1188,7 @@
  sicsxlbc_3(67)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(67)+=sicxlbc_3(67,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10027 Physical properties in bc number: 68
+ cc  Equation : 10028 Physical properties in bc number: 68
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(68)=fmax(kf0,fmin(kf1,sixbc_3(68)));
  ysirt41c(&sipbc_3(68),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1187,7 +1229,7 @@
  sicsxlbc_3(68)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(68)+=sicxlbc_3(68,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10028 Physical properties in bc number: 69
+ cc  Equation : 10029 Physical properties in bc number: 69
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(69)=fmax(kf0,fmin(kf1,sixbc_3(69)));
  ysirt41c(&sipbc_3(69),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1228,7 +1270,7 @@
  sicsxlbc_3(69)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(69)+=sicxlbc_3(69,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10029 Physical properties in bc number: 70
+ cc  Equation : 10030 Physical properties in bc number: 70
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(70)=fmax(kf0,fmin(kf1,sixbc_3(70)));
  ysirt41c(&sipbc_3(70),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1269,7 +1311,7 @@
  sicsxlbc_3(70)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(70)+=sicxlbc_3(70,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10030 Physical properties in bc number: 71
+ cc  Equation : 10031 Physical properties in bc number: 71
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(71)=fmax(kf0,fmin(kf1,sixbc_3(71)));
  ysirt41c(&sipbc_3(71),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1310,7 +1352,7 @@
  sicsxlbc_3(71)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(71)+=sicxlbc_3(71,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10031 Physical properties in bc number: 72
+ cc  Equation : 10032 Physical properties in bc number: 72
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(72)=fmax(kf0,fmin(kf1,sixbc_3(72)));
  ysirt41c(&sipbc_3(72),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1351,7 +1393,7 @@
  sicsxlbc_3(72)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(72)+=sicxlbc_3(72,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10032 Physical properties in bc number: 73
+ cc  Equation : 10033 Physical properties in bc number: 73
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(73)=fmax(kf0,fmin(kf1,sixbc_3(73)));
  ysirt41c(&sipbc_3(73),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1392,7 +1434,7 @@
  sicsxlbc_3(73)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(73)+=sicxlbc_3(73,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10033 Physical properties in bc number: 74
+ cc  Equation : 10034 Physical properties in bc number: 74
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(74)=fmax(kf0,fmin(kf1,sixbc_3(74)));
  ysirt41c(&sipbc_3(74),&chkps[0],knsv,&ll_p,&xx_p);
@@ -1433,7 +1475,7 @@
  sicsxlbc_3(74)=kf0;
  for(ii=1;ii<=6;ii++) sicsxlbc_3(74)+=sicxlbc_3(74,ii);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10034 Physical properties in bc number: 75
+ cc  Equation : 10035 Physical properties in bc number: 75
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sixbc_3(75)=fmax(kf0,fmin(kf1,sixbc_3(75)));
  ysirt41c(&sipbc_3(75),&chkps[0],knsv,&ll_p,&xx_p);

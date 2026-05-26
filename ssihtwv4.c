@@ -65,8 +65,8 @@ static void ystmhv0c(double *,double *,double *,
   ystmhv0c(&sislvol1_4(ii),&sikmcvol_4(1),&sikalfvol_4(1,1),&sikalfvol_4(1,2),
    &sitambvol_4(1),&sikalfvol_4(1,3),&sidtt_4,&sitmvol1_4(ii),&f_3,&f_2,
    &silvolne_4(1),&sitfivol_4(1),&sitvgvol_4(1),&sitlvol_4(1),&sitlvolne_4(1),
-   &sifivgvol_4(1),&y1mhvg8[70],&y1mhl8[70],&y1mhl8[72],&agmhvg8[241],&agmhl8[247],
-   &agmhl8[263],&sicpvgvol_4(1),&sicplvol_4(1),&sicplvolne_4(1),&f_30);
+   &sifivgvol_4(1),&y1mhvg8[70],&y1mhl8[70],&y1mhl8[72],&agmhvg8[243],&agmhl8[249],
+   &agmhl8[265],&sicpvgvol_4(1),&sicplvol_4(1),&sicplvolne_4(1),&f_30);
   f_3+=f_2;
   sitmvolup_4(1)+=f_2*(kf1-f_30+eps)*sitmvol1_4(ii);
   nup+=f_2*(kf1-f_30+eps);
@@ -86,8 +86,8 @@ static void ystmhv0c(double *,double *,double *,
   ystmhv0c(&sislvol2_4(ii),&sikmcvol_4(2),&sikalfvol_4(2,1),&sikalfvol_4(2,2),
    &sitambvol_4(2),&sikalfvol_4(2,3),&sidtt_4,&sitmvol2_4(ii),&f_3,&f_2,
    &silvolne_4(2),&sitfivol_4(2),&sitvgvol_4(2),&sitlvol_4(2),&sitlvolne_4(2),
-   &sifivgvol_4(2),&y1mhvg8[71],&y1mhl8[71],&y1mhl8[73],&agmhvg8[247],&agmhl8[255],
-   &agmhl8[271],&sicpvgvol_4(2),&sicplvol_4(2),&sicplvolne_4(2),&f_30);
+   &sifivgvol_4(2),&y1mhvg8[71],&y1mhl8[71],&y1mhl8[73],&agmhvg8[249],&agmhl8[257],
+   &agmhl8[273],&sicpvgvol_4(2),&sicplvol_4(2),&sicplvolne_4(2),&f_30);
   f_3+=f_2;
   sitmvolup_4(2)+=f_2*(kf1-f_30+eps)*sitmvol2_4(ii);
   nup+=f_2*(kf1-f_30+eps);

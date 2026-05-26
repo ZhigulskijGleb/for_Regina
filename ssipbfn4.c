@@ -67,26 +67,48 @@ static void ysparfngc(double *,double *,double *,double *,double *,
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc                   TABLE OF EQUATIONS                                 cc
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10001       Line node - boundary number: 6
- cc  Equation : 10002       Line node - boundary number: 8
- cc  Equation : 10003       Line node - boundary number: 13
- cc  Equation : 10004       Line node - boundary number: 17
- cc  Equation : 10005       Line node - boundary number: 18
- cc  Equation : 10006       Line node - boundary number: 19
- cc  Equation : 10007       Line node - boundary number: 20
- cc  Equation : 10008       Line node - boundary number: 21
- cc  Equation : 10009       Line node - boundary number: 22
- cc  Equation : 10010       Line node - boundary number: 23
- cc  Equation : 10011       Line node - boundary number: 24
- cc  Equation : 10012       Line node - boundary number: 25
- cc  Equation : 10013       Line node - boundary number: 26
- cc  Equation : 10014       Line node - boundary number: 27
- cc  Equation : 10015       Line node - boundary number: 28
+ cc  Equation : 10001       Line node - boundary number: 4
+ cc  Equation : 10002       Line node - boundary number: 6
+ cc  Equation : 10003       Line node - boundary number: 8
+ cc  Equation : 10004       Line node - boundary number: 13
+ cc  Equation : 10005       Line node - boundary number: 17
+ cc  Equation : 10006       Line node - boundary number: 18
+ cc  Equation : 10007       Line node - boundary number: 19
+ cc  Equation : 10008       Line node - boundary number: 20
+ cc  Equation : 10009       Line node - boundary number: 21
+ cc  Equation : 10010       Line node - boundary number: 22
+ cc  Equation : 10011       Line node - boundary number: 23
+ cc  Equation : 10012       Line node - boundary number: 24
+ cc  Equation : 10013       Line node - boundary number: 25
+ cc  Equation : 10014       Line node - boundary number: 26
+ cc  Equation : 10015       Line node - boundary number: 27
+ cc  Equation : 10016       Line node - boundary number: 28
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  double f_1,f_2,f_3,f_54,f_39,f_38,f_69,f_70,f_71,f_61,f_pp;
  static double kf0=0.0,kf1=1.0;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10001   Line: 6; node: 15; boundary: 6
+ cc  Equation : 10001   Line: 4; node: 39; boundary: 4
+ cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
+ sispbc_4(4)=chkpi4*sidipbc_4(4)*sidipbc_4(4);
+ sipflowpb_4(4,2)=sipbc_4(4)+sidbc_4(4)*chkg*sikdpbc_4(4);
+ sipflowpbv_4(4,2)=sipbc_4(4);
+ sizpbc_4(4)=sizpnt_4(39)+siypbc_4(4)-sizbc_4(4);
+ yspflowp1c(&sippnt_4(39),&sifipnt_4(39),&sixfpnt_4(39),&sidlpnt_4(39),&sidvgpnt_4(39),&siznode_4(39),
+  &siypbc_4(4),&sikdpbc_4(4),&sifipbc_4(4),&sidpbc_4(4),&sipflowpb_4(4,1),&sipflowpbv_4(4,1));
+ f_54=sivlvpbc_4(4)*sivlvpbc_4(4)*siksipbc_4(4)*siksipbc_4(4);
+ ysppfngc(3,28,&sipflowpbv_4(1,1),&f_54,&sipflowpb_4(1,1),&siwsoundpnt_4(39,2),&siwsoundbc_4(4,2),
+  &sidvgpnt_4(39),&sidvgbc_4(4),&sidlpnt_4(39),&sidlbc_4(4),&sidpbc_4(4),&sidbc_4(4),
+  &sifipbc_4(4),&sifibc_4(4),&sizpbc_4(4),&sispbc_4(4),&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),
+  &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
+  &f_1,&sidpbpl_4(4),&kf1,&kf1);
+ y1m8[38]-=sifpbc_4(4,1)+sifbcp_4(4,1);
+ y1m8[110]-=sifpbc_4(4,2)+sifbcp_4(4,2);
+ agm8[244]+=sidfpbc_4(4,1)+sidfbcp_4(4,1);
+ agm8[732]+=sidfpbc_4(4,2)+sidfbcp_4(4,2);
+ agm8[246]+=sidfpbc_fi_4(4,1)*sidtt_4;
+ agm8[734]-=sidfpbc_fi_4(4,2)*sidtt_4;
+ /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+ cc  Equation : 10002   Line: 6; node: 15; boundary: 6
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(6)=chkpi4*sidipbc_4(6)*sidipbc_4(6);
  sipflowpb_4(6,2)=sipbc_4(6)+sidbc_4(6)*chkg*sikdpbc_4(6);
@@ -102,12 +124,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(6),&kf1,&kf1);
  y1m8[14]-=sifpbc_4(6,1)+sifbcp_4(6,1);
  y1m8[86]-=sifpbc_4(6,2)+sifbcp_4(6,2);
- agm8[86]+=sidfpbc_4(6,1)+sidfbcp_4(6,1);
- agm8[570]+=sidfpbc_4(6,2)+sidfbcp_4(6,2);
- agm8[89]+=sidfpbc_fi_4(6,1)*sidtt_4;
- agm8[573]-=sidfpbc_fi_4(6,2)*sidtt_4;
+ agm8[98]+=sidfpbc_4(6,1)+sidfbcp_4(6,1);
+ agm8[586]+=sidfpbc_4(6,2)+sidfbcp_4(6,2);
+ agm8[101]+=sidfpbc_fi_4(6,1)*sidtt_4;
+ agm8[589]-=sidfpbc_fi_4(6,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10002   Line: 8; node: 28; boundary: 9
+ cc  Equation : 10003   Line: 8; node: 28; boundary: 9
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(8)=chkpi4*sidipbc_4(8)*sidipbc_4(8);
  sipflowpb_4(8,2)=sipbc_4(9)+sidbc_4(9)*chkg*sikdpbc_4(8);
@@ -123,12 +145,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(8),&kf1,&kf1);
  y1m8[27]-=sifpbc_4(8,1)+sifbcp_4(8,1);
  y1m8[99]-=sifpbc_4(8,2)+sifbcp_4(8,2);
- agm8[169]+=sidfpbc_4(8,1)+sidfbcp_4(8,1);
- agm8[653]+=sidfpbc_4(8,2)+sidfbcp_4(8,2);
- agm8[171]+=sidfpbc_fi_4(8,1)*sidtt_4;
- agm8[655]-=sidfpbc_fi_4(8,2)*sidtt_4;
+ agm8[181]+=sidfpbc_4(8,1)+sidfbcp_4(8,1);
+ agm8[669]+=sidfpbc_4(8,2)+sidfbcp_4(8,2);
+ agm8[183]+=sidfpbc_fi_4(8,1)*sidtt_4;
+ agm8[671]-=sidfpbc_fi_4(8,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10003   Line: 13; node: 5; boundary: 14
+ cc  Equation : 10004   Line: 13; node: 5; boundary: 14
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(13)=chkpi4*sidipbc_4(13)*sidipbc_4(13);
  sipflowpb_4(13,2)=sipbc_4(14)+sidbc_4(14)*chkg*sikdpbc_4(13);
@@ -145,11 +167,11 @@ static void ysparfngc(double *,double *,double *,double *,double *,
  y1m8[4]-=sifpbc_4(13,1)+sifbcp_4(13,1);
  y1m8[76]-=sifpbc_4(13,2)+sifbcp_4(13,2);
  agm8[22]+=sidfpbc_4(13,1)+sidfbcp_4(13,1);
- agm8[506]+=sidfpbc_4(13,2)+sidfbcp_4(13,2);
+ agm8[510]+=sidfpbc_4(13,2)+sidfbcp_4(13,2);
  agm8[27]+=sidfpbc_fi_4(13,1)*sidtt_4;
- agm8[511]-=sidfpbc_fi_4(13,2)*sidtt_4;
+ agm8[515]-=sidfpbc_fi_4(13,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10004   Line: 17; node: 37; boundary: 15
+ cc  Equation : 10005   Line: 17; node: 37; boundary: 15
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(17)=chkpi4*sidipbc_4(17)*sidipbc_4(17);
  sipflowpb_4(17,2)=sipbc_4(15)+sidbc_4(15)*chkg*sikdpbc_4(17);
@@ -165,12 +187,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(17),&kf1,&kf1);
  y1m8[36]-=sifpbc_4(17,1)+sifbcp_4(17,1);
  y1m8[108]-=sifpbc_4(17,2)+sifbcp_4(17,2);
- agm8[225]+=sidfpbc_4(17,1)+sidfbcp_4(17,1);
- agm8[709]+=sidfpbc_4(17,2)+sidfbcp_4(17,2);
- agm8[227]+=sidfpbc_fi_4(17,1)*sidtt_4;
- agm8[711]-=sidfpbc_fi_4(17,2)*sidtt_4;
+ agm8[237]+=sidfpbc_4(17,1)+sidfbcp_4(17,1);
+ agm8[725]+=sidfpbc_4(17,2)+sidfbcp_4(17,2);
+ agm8[239]+=sidfpbc_fi_4(17,1)*sidtt_4;
+ agm8[727]-=sidfpbc_fi_4(17,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10005   Line: 18; node: 54; boundary: 18
+ cc  Equation : 10006   Line: 18; node: 54; boundary: 18
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(18)=chkpi4*sidipbc_4(18)*sidipbc_4(18);
  sipflowpb_4(18,2)=sipbc_4(18)+sidbc_4(18)*chkg*sikdpbc_4(18);
@@ -186,12 +208,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(18),&kf1,&kf1);
  y1m8[53]-=sifpbc_4(18,1)+sifbcp_4(18,1);
  y1m8[125]-=sifpbc_4(18,2)+sifbcp_4(18,2);
- agm8[337]+=sidfpbc_4(18,1)+sidfbcp_4(18,1);
- agm8[821]+=sidfpbc_4(18,2)+sidfbcp_4(18,2);
- agm8[339]+=sidfpbc_fi_4(18,1)*sidtt_4;
- agm8[823]-=sidfpbc_fi_4(18,2)*sidtt_4;
+ agm8[341]+=sidfpbc_4(18,1)+sidfbcp_4(18,1);
+ agm8[829]+=sidfpbc_4(18,2)+sidfbcp_4(18,2);
+ agm8[343]+=sidfpbc_fi_4(18,1)*sidtt_4;
+ agm8[831]-=sidfpbc_fi_4(18,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10006   Line: 19; node: 48; boundary: 20
+ cc  Equation : 10007   Line: 19; node: 48; boundary: 20
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(19)=chkpi4*sidipbc_4(19)*sidipbc_4(19);
  sipflowpb_4(19,2)=sipbc_4(20)+sidbc_4(20)*chkg*sikdpbc_4(19);
@@ -207,12 +229,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(19),&kf1,&kf1);
  y1m8[47]-=sifpbc_4(19,1)+sifbcp_4(19,1);
  y1m8[119]-=sifpbc_4(19,2)+sifbcp_4(19,2);
- agm8[301]+=sidfpbc_4(19,1)+sidfbcp_4(19,1);
- agm8[785]+=sidfpbc_4(19,2)+sidfbcp_4(19,2);
- agm8[305]+=sidfpbc_fi_4(19,1)*sidtt_4;
- agm8[789]-=sidfpbc_fi_4(19,2)*sidtt_4;
+ agm8[306]+=sidfpbc_4(19,1)+sidfbcp_4(19,1);
+ agm8[794]+=sidfpbc_4(19,2)+sidfbcp_4(19,2);
+ agm8[309]+=sidfpbc_fi_4(19,1)*sidtt_4;
+ agm8[797]-=sidfpbc_fi_4(19,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10007   Line: 20; node: 47; boundary: 19
+ cc  Equation : 10008   Line: 20; node: 47; boundary: 19
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(20)=chkpi4*sidipbc_4(20)*sidipbc_4(20);
  sipflowpb_4(20,2)=sipbc_4(19)+sidbc_4(19)*chkg*sikdpbc_4(20);
@@ -228,12 +250,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(20),&kf1,&kf1);
  y1m8[46]-=sifpbc_4(20,1)+sifbcp_4(20,1);
  y1m8[118]-=sifpbc_4(20,2)+sifbcp_4(20,2);
- agm8[292]+=sidfpbc_4(20,1)+sidfbcp_4(20,1);
- agm8[776]+=sidfpbc_4(20,2)+sidfbcp_4(20,2);
- agm8[296]+=sidfpbc_fi_4(20,1)*sidtt_4;
- agm8[780]-=sidfpbc_fi_4(20,2)*sidtt_4;
+ agm8[298]+=sidfpbc_4(20,1)+sidfbcp_4(20,1);
+ agm8[786]+=sidfpbc_4(20,2)+sidfbcp_4(20,2);
+ agm8[302]+=sidfpbc_fi_4(20,1)*sidtt_4;
+ agm8[790]-=sidfpbc_fi_4(20,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10008   Line: 21; node: 46; boundary: 21
+ cc  Equation : 10009   Line: 21; node: 46; boundary: 21
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(21)=chkpi4*sidipbc_4(21)*sidipbc_4(21);
  sipflowpb_4(21,2)=sipbc_4(21)+sidbc_4(21)*chkg*sikdpbc_4(21);
@@ -249,12 +271,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(21),&kf1,&kf1);
  y1m8[45]-=sifpbc_4(21,1)+sifbcp_4(21,1);
  y1m8[117]-=sifpbc_4(21,2)+sifbcp_4(21,2);
- agm8[284]+=sidfpbc_4(21,1)+sidfbcp_4(21,1);
- agm8[768]+=sidfpbc_4(21,2)+sidfbcp_4(21,2);
- agm8[288]+=sidfpbc_fi_4(21,1)*sidtt_4;
- agm8[772]-=sidfpbc_fi_4(21,2)*sidtt_4;
+ agm8[290]+=sidfpbc_4(21,1)+sidfbcp_4(21,1);
+ agm8[778]+=sidfpbc_4(21,2)+sidfbcp_4(21,2);
+ agm8[294]+=sidfpbc_fi_4(21,1)*sidtt_4;
+ agm8[782]-=sidfpbc_fi_4(21,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10009   Line: 22; node: 39; boundary: 22
+ cc  Equation : 10010   Line: 22; node: 39; boundary: 22
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(22)=chkpi4*sidipbc_4(22)*sidipbc_4(22);
  sipflowpb_4(22,2)=sipbc_4(22)+sidbc_4(22)*chkg*sikdpbc_4(22);
@@ -270,12 +292,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(22),&kf1,&kf1);
  y1m8[38]-=sifpbc_4(22,1)+sifbcp_4(22,1);
  y1m8[110]-=sifpbc_4(22,2)+sifbcp_4(22,2);
- agm8[232]+=sidfpbc_4(22,1)+sidfbcp_4(22,1);
- agm8[716]+=sidfpbc_4(22,2)+sidfbcp_4(22,2);
- agm8[235]+=sidfpbc_fi_4(22,1)*sidtt_4;
- agm8[719]-=sidfpbc_fi_4(22,2)*sidtt_4;
+ agm8[244]+=sidfpbc_4(22,1)+sidfbcp_4(22,1);
+ agm8[732]+=sidfpbc_4(22,2)+sidfbcp_4(22,2);
+ agm8[246]+=sidfpbc_fi_4(22,1)*sidtt_4;
+ agm8[734]-=sidfpbc_fi_4(22,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10010   Line: 23; node: 70; boundary: 23
+ cc  Equation : 10011   Line: 23; node: 70; boundary: 23
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(23)=chkpi4*sidipbc_4(23)*sidipbc_4(23);
  sipflowpb_4(23,2)=sipbc_4(23)+sidbc_4(23)*chkg*sikdpbc_4(23);
@@ -291,12 +313,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(23),&kf1,&kf1);
  y1m8[69]-=sifpbc_4(23,1)+sifbcp_4(23,1);
  y1m8[141]-=sifpbc_4(23,2)+sifbcp_4(23,2);
- agm8[467]+=sidfpbc_4(23,1)+sidfbcp_4(23,1);
- agm8[951]+=sidfpbc_4(23,2)+sidfbcp_4(23,2);
- agm8[469]+=sidfpbc_fi_4(23,1)*sidtt_4;
- agm8[953]-=sidfpbc_fi_4(23,2)*sidtt_4;
+ agm8[471]+=sidfpbc_4(23,1)+sidfbcp_4(23,1);
+ agm8[959]+=sidfpbc_4(23,2)+sidfbcp_4(23,2);
+ agm8[473]+=sidfpbc_fi_4(23,1)*sidtt_4;
+ agm8[961]-=sidfpbc_fi_4(23,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10011   Line: 24; node: 64; boundary: 29
+ cc  Equation : 10012   Line: 24; node: 64; boundary: 29
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(24)=chkpi4*sidipbc_4(24)*sidipbc_4(24);
  sipflowpb_4(24,2)=sipbc_4(29)+sidbc_4(29)*chkg*sikdpbc_4(24);
@@ -312,12 +334,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(24),&kf1,&kf1);
  y1m8[63]-=sifpbc_4(24,1)+sifbcp_4(24,1);
  y1m8[135]-=sifpbc_4(24,2)+sifbcp_4(24,2);
- agm8[419]+=sidfpbc_4(24,1)+sidfbcp_4(24,1);
- agm8[903]+=sidfpbc_4(24,2)+sidfbcp_4(24,2);
- agm8[423]+=sidfpbc_fi_4(24,1)*sidtt_4;
- agm8[907]-=sidfpbc_fi_4(24,2)*sidtt_4;
+ agm8[423]+=sidfpbc_4(24,1)+sidfbcp_4(24,1);
+ agm8[911]+=sidfpbc_4(24,2)+sidfbcp_4(24,2);
+ agm8[427]+=sidfpbc_fi_4(24,1)*sidtt_4;
+ agm8[915]-=sidfpbc_fi_4(24,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10012   Line: 25; node: 63; boundary: 28
+ cc  Equation : 10013   Line: 25; node: 63; boundary: 28
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(25)=chkpi4*sidipbc_4(25)*sidipbc_4(25);
  sipflowpb_4(25,2)=sipbc_4(28)+sidbc_4(28)*chkg*sikdpbc_4(25);
@@ -333,12 +355,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(25),&kf1,&kf1);
  y1m8[62]-=sifpbc_4(25,1)+sifbcp_4(25,1);
  y1m8[134]-=sifpbc_4(25,2)+sifbcp_4(25,2);
- agm8[410]+=sidfpbc_4(25,1)+sidfbcp_4(25,1);
- agm8[894]+=sidfpbc_4(25,2)+sidfbcp_4(25,2);
- agm8[414]+=sidfpbc_fi_4(25,1)*sidtt_4;
- agm8[898]-=sidfpbc_fi_4(25,2)*sidtt_4;
+ agm8[414]+=sidfpbc_4(25,1)+sidfbcp_4(25,1);
+ agm8[902]+=sidfpbc_4(25,2)+sidfbcp_4(25,2);
+ agm8[418]+=sidfpbc_fi_4(25,1)*sidtt_4;
+ agm8[906]-=sidfpbc_fi_4(25,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10013   Line: 26; node: 62; boundary: 30
+ cc  Equation : 10014   Line: 26; node: 62; boundary: 30
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(26)=chkpi4*sidipbc_4(26)*sidipbc_4(26);
  sipflowpb_4(26,2)=sipbc_4(30)+sidbc_4(30)*chkg*sikdpbc_4(26);
@@ -354,12 +376,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(26),&kf1,&kf1);
  y1m8[61]-=sifpbc_4(26,1)+sifbcp_4(26,1);
  y1m8[133]-=sifpbc_4(26,2)+sifbcp_4(26,2);
- agm8[402]+=sidfpbc_4(26,1)+sidfbcp_4(26,1);
- agm8[886]+=sidfpbc_4(26,2)+sidfbcp_4(26,2);
- agm8[406]+=sidfpbc_fi_4(26,1)*sidtt_4;
- agm8[890]-=sidfpbc_fi_4(26,2)*sidtt_4;
+ agm8[406]+=sidfpbc_4(26,1)+sidfbcp_4(26,1);
+ agm8[894]+=sidfpbc_4(26,2)+sidfbcp_4(26,2);
+ agm8[410]+=sidfpbc_fi_4(26,1)*sidtt_4;
+ agm8[898]-=sidfpbc_fi_4(26,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10014   Line: 27; node: 55; boundary: 31
+ cc  Equation : 10015   Line: 27; node: 55; boundary: 31
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(27)=chkpi4*sidipbc_4(27)*sidipbc_4(27);
  sipflowpb_4(27,2)=sipbc_4(31)+sidbc_4(31)*chkg*sikdpbc_4(27);
@@ -375,12 +397,12 @@ static void ysparfngc(double *,double *,double *,double *,double *,
   &f_1,&sidpbpl_4(27),&kf1,&kf1);
  y1m8[54]-=sifpbc_4(27,1)+sifbcp_4(27,1);
  y1m8[126]-=sifpbc_4(27,2)+sifbcp_4(27,2);
- agm8[340]+=sidfpbc_4(27,1)+sidfbcp_4(27,1);
- agm8[824]+=sidfpbc_4(27,2)+sidfbcp_4(27,2);
- agm8[343]+=sidfpbc_fi_4(27,1)*sidtt_4;
- agm8[827]-=sidfpbc_fi_4(27,2)*sidtt_4;
+ agm8[344]+=sidfpbc_4(27,1)+sidfbcp_4(27,1);
+ agm8[832]+=sidfpbc_4(27,2)+sidfbcp_4(27,2);
+ agm8[347]+=sidfpbc_fi_4(27,1)*sidtt_4;
+ agm8[835]-=sidfpbc_fi_4(27,2)*sidtt_4;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10015   Line: 28; node: 6; boundary: 32
+ cc  Equation : 10016   Line: 28; node: 6; boundary: 32
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(28)=chkpi4*sidipbc_4(28)*sidipbc_4(28);
  sipflowpb_4(28,2)=sipbc_4(32)+sidbc_4(32)*chkg*sikdpbc_4(28);
@@ -397,9 +419,9 @@ static void ysparfngc(double *,double *,double *,double *,double *,
  y1m8[5]-=sifpbc_4(28,1)+sifbcp_4(28,1);
  y1m8[77]-=sifpbc_4(28,2)+sifbcp_4(28,2);
  agm8[30]+=sidfpbc_4(28,1)+sidfbcp_4(28,1);
- agm8[514]+=sidfpbc_4(28,2)+sidfbcp_4(28,2);
+ agm8[518]+=sidfpbc_4(28,2)+sidfbcp_4(28,2);
  agm8[33]+=sidfpbc_fi_4(28,1)*sidtt_4;
- agm8[517]-=sidfpbc_fi_4(28,2)*sidtt_4;
+ agm8[521]-=sidfpbc_fi_4(28,2)*sidtt_4;
 }
 //****************************************************
 static void ysppfngc(int j,int npp,double *pflowv,double *ksipp,double *pflow,

@@ -122,16 +122,15 @@ static void ysfppc(int,int,double *,double *,double *,
  cc  Equation : 10001       Links type node - bc# 1
  cc  Equation : 10002       Links type node - bc# 2
  cc  Equation : 10003       Links type node - bc# 3
- cc  Equation : 10004       Links type node - bc# 4
- cc  Equation : 10005       Links type node - bc# 5
- cc  Equation : 10006       Links type node - bc# 7
- cc  Equation : 10007       Links type node - bc# 9
- cc  Equation : 10008       Links type node - bc# 10
- cc  Equation : 10009       Links type node - bc# 11
- cc  Equation : 10010       Links type node - bc# 12
- cc  Equation : 10011       Links type node - bc# 14
- cc  Equation : 10012       Links type node - bc# 15
- cc  Equation : 10013       Links type node - bc# 16
+ cc  Equation : 10004       Links type node - bc# 5
+ cc  Equation : 10005       Links type node - bc# 7
+ cc  Equation : 10006       Links type node - bc# 9
+ cc  Equation : 10007       Links type node - bc# 10
+ cc  Equation : 10008       Links type node - bc# 11
+ cc  Equation : 10009       Links type node - bc# 12
+ cc  Equation : 10010       Links type node - bc# 14
+ cc  Equation : 10011       Links type node - bc# 15
+ cc  Equation : 10012       Links type node - bc# 16
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  int i;
  static double kf0=0.0,kfp01=0.01;
@@ -177,47 +176,27 @@ static void ysfppc(int,int,double *,double *,double *,
  sadfpbc_fi_2(9,1)=sidfbcp_fi_4(2,1);
  sadfpbc_fi_2(9,2)=sidfbcp_fi_4(2,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10003   Line node-boundary# 3, node: 8, boundary: 3
- cc                         alien task si_3, link: 35
- cc                         boundary is alien node: 156
+ cc  Equation : 10003   Line node-boundary# 3, node: 44, boundary: 3
+ cc                         alien task si_3, link: 34
+ cc                         boundary is alien node: 154
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  ysfppc(28,2,&sipflowpbv_4(1,1),&sifpbc_4(1,1),&sifbcp_4(1,1),&sidfpbc_4(1,1),
-   &sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&y1mtmp[7],&kf0,
-   &y1mtmp[79],&sidfipnt_3(156),&sidvgpnt_4(8),&sidvgpnt_3(156),&sidlpnt_4(8),
-   &sidlpnt_3(156),&sifipbc_4(3),&sifipbc_3(35),&sifpntbc_4(3),&sifbcpnt_4(3),
+   &sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&y1mtmp[43],&kf0,
+   &y1mtmp[115],&sidfipnt_3(154),&sidvgpnt_4(44),&sidvgpnt_3(154),&sidlpnt_4(44),
+   &sidlpnt_3(154),&sifipbc_4(3),&sifipbc_3(34),&sifpntbc_4(3),&sifbcpnt_4(3),
    &sipflowpb_4(1,1),&sizpbc_4(3),&sidtt_4);
- sifbcp_3(35,1)=-sifpbc_4(3,1);
- sifbcp_3(35,2)=-sifpbc_4(3,2);
- sifpbc_3(35,1)=-sifbcp_4(3,1);
- sifpbc_3(35,2)=-sifbcp_4(3,2);
- sidfbcp_3(35,1)=sidfpbc_4(3,1);
- sidfbcp_3(35,2)=sidfpbc_4(3,2);
- sidfpbc_3(35,1)=sidfbcp_4(3,1);
- sidfpbc_3(35,2)=sidfbcp_4(3,2);
- sidfpbc_fi_3(35,1)=sidfbcp_fi_4(3,1);
- sidfpbc_fi_3(35,2)=sidfbcp_fi_4(3,2);
+ sifbcp_3(34,1)=-sifpbc_4(3,1);
+ sifbcp_3(34,2)=-sifpbc_4(3,2);
+ sifpbc_3(34,1)=-sifbcp_4(3,1);
+ sifpbc_3(34,2)=-sifbcp_4(3,2);
+ sidfbcp_3(34,1)=sidfpbc_4(3,1);
+ sidfbcp_3(34,2)=sidfpbc_4(3,2);
+ sidfpbc_3(34,1)=sidfbcp_4(3,1);
+ sidfpbc_3(34,2)=sidfbcp_4(3,2);
+ sidfpbc_fi_3(34,1)=sidfbcp_fi_4(3,1);
+ sidfpbc_fi_3(34,2)=sidfbcp_fi_4(3,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10004   Line node-boundary# 4, node: 9, boundary: 4
- cc                         alien task si_3, link: 34
- cc                         boundary is alien node: 155
- cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- ysfppc(28,3,&sipflowpbv_4(1,1),&sifpbc_4(1,1),&sifbcp_4(1,1),&sidfpbc_4(1,1),
-   &sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&y1mtmp[8],&kf0,
-   &y1mtmp[80],&sidfipnt_3(155),&sidvgpnt_4(9),&sidvgpnt_3(155),&sidlpnt_4(9),
-   &sidlpnt_3(155),&sifipbc_4(4),&sifipbc_3(34),&sifpntbc_4(4),&sifbcpnt_4(4),
-   &sipflowpb_4(1,1),&sizpbc_4(4),&sidtt_4);
- sifbcp_3(34,1)=-sifpbc_4(4,1);
- sifbcp_3(34,2)=-sifpbc_4(4,2);
- sifpbc_3(34,1)=-sifbcp_4(4,1);
- sifpbc_3(34,2)=-sifbcp_4(4,2);
- sidfbcp_3(34,1)=sidfpbc_4(4,1);
- sidfbcp_3(34,2)=sidfpbc_4(4,2);
- sidfpbc_3(34,1)=sidfbcp_4(4,1);
- sidfpbc_3(34,2)=sidfbcp_4(4,2);
- sidfpbc_fi_3(34,1)=sidfbcp_fi_4(4,1);
- sidfpbc_fi_3(34,2)=sidfbcp_fi_4(4,2);
- /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10005   Line node-boundary# 5, node: 15, boundary: 5
+ cc  Equation : 10004   Line node-boundary# 5, node: 15, boundary: 5
  cc                         alien task si_2, link: 17
  cc                         boundary is alien node: 113
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -237,7 +216,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfpbc_fi_2(17,1)=sidfbcp_fi_4(5,1);
  sidfpbc_fi_2(17,2)=sidfbcp_fi_4(5,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10006   Line node-boundary# 7, node: 27, boundary: 8
+ cc  Equation : 10005   Line node-boundary# 7, node: 27, boundary: 8
  cc                         alien task ch_1, link: 4
  cc                         boundary is alien node: 84
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -257,7 +236,7 @@ static void ysfppc(int,int,double *,double *,double *,
  chdfpbc_fi_1(4,1)=sidfbcp_fi_4(7,1);
  chdfpbc_fi_1(4,2)=sidfbcp_fi_4(7,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10007   Line node-boundary# 9, node: 30, boundary: 10
+ cc  Equation : 10006   Line node-boundary# 9, node: 30, boundary: 10
  cc                         alien task si_3, link: 38
  cc                         boundary is alien node: 159
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -277,7 +256,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfpbc_fi_3(38,1)=sidfbcp_fi_4(9,1);
  sidfpbc_fi_3(38,2)=sidfbcp_fi_4(9,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10008   Line node-boundary# 10, node: 31, boundary: 11
+ cc  Equation : 10007   Line node-boundary# 10, node: 31, boundary: 11
  cc                         alien task si_3, link: 43
  cc                         boundary is alien node: 164
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -297,7 +276,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfpbc_fi_3(43,1)=sidfbcp_fi_4(10,1);
  sidfpbc_fi_3(43,2)=sidfbcp_fi_4(10,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10009   Line node-boundary# 11, node: 32, boundary: 12
+ cc  Equation : 10008   Line node-boundary# 11, node: 32, boundary: 12
  cc                         alien task si_3, link: 41
  cc                         boundary is alien node: 162
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -317,7 +296,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfpbc_fi_3(41,1)=sidfbcp_fi_4(11,1);
  sidfpbc_fi_3(41,2)=sidfbcp_fi_4(11,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10010   Line node-boundary# 12, node: 33, boundary: 13
+ cc  Equation : 10009   Line node-boundary# 12, node: 33, boundary: 13
  cc                         alien task si_3, link: 51
  cc                         boundary is alien node: 183
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -337,7 +316,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sidfpbc_fi_3(51,1)=sidfbcp_fi_4(12,1);
  sidfpbc_fi_3(51,2)=sidfbcp_fi_4(12,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10011   Line node-boundary# 14, node: 35, boundary: 16
+ cc  Equation : 10010   Line node-boundary# 14, node: 35, boundary: 16
  cc                         alien task sa_2, link: 12
  cc                         boundary is alien node: 16
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -357,7 +336,7 @@ static void ysfppc(int,int,double *,double *,double *,
  sadfpbc_fi_2(12,1)=sidfbcp_fi_4(14,1);
  sadfpbc_fi_2(12,2)=sidfbcp_fi_4(14,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10012   Line node-boundary# 15, node: 38, boundary: 17
+ cc  Equation : 10011   Line node-boundary# 15, node: 38, boundary: 17
  cc                         alien task cv_5, link: 7
  cc                         boundary is alien tank: 2
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -376,7 +355,7 @@ static void ysfppc(int,int,double *,double *,double *,
   cvdfvbc_fi_5(7,i)=sidfbcp_fi_4(15,i);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10013   Line node-boundary# 16, node: 16, boundary: 7
+ cc  Equation : 10012   Line node-boundary# 16, node: 16, boundary: 7
  cc                         alien task cv_5, link: 8
  cc                         boundary is alien tank: 1
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/

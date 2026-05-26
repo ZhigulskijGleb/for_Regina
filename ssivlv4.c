@@ -55,6 +55,10 @@
 /*global siico0td38s003 */
 /*global sito0td32s002 */
 /*global siico0td32s002 */
+/*global sitx0td14s001 */
+/*global siicx0td14s001 */
+/*global sitx0td14s002 */
+/*global siicx0td14s002 */
 /*global siicx0td21d001 */
 /*global sitx0td21d001 */
 /*global sivpmp1w_4 */
@@ -191,6 +195,14 @@
 /*global sivao0td38s003 */
 /*global sivmo0td38s003 */
 /*global gcvmo0td38s003 */
+/*global gcvx0td14s001  */
+/*global sivax0td14s001 */
+/*global sivmx0td14s001 */
+/*global gcvmx0td14s001 */
+/*global gcvx0td14s002  */
+/*global sivax0td14s002 */
+/*global sivmx0td14s002 */
+/*global gcvmx0td14s002 */
 /*global gcvo0td33s001  */
 /*global sivao0td33s001 */
 /*global sivmo0td33s001 */
@@ -288,7 +300,7 @@
   *  Equation: 10072   One valve on the line p-p:     39
   *  Equation: 10073   One valve on the line p-p:     40
   *  Equation: 10074   No valve on the line p-p:      41
-  *  Equation: 10075   No valve on the line p-p:      42
+  *  Equation: 10075   One valve on the line p-p:     42
   *  Equation: 10076   No valve on the line p-p:      43
   *  Equation: 10077   No valve on the line p-p:      44
   *  Equation: 10078   No valve on the line p-p:      45
@@ -300,7 +312,7 @@
   *  Equation: 10084   No valve on the line p-p:      51
   *  Equation: 10085   No valve on the line p-p:      52
   *  Equation: 10086   No valve on the line p-p:      53
-  *  Equation: 10087   No valve on the line p-p:      54
+  *  Equation: 10087   One valve on the line p-p:     54
   *  Equation: 10088   No valve on the line p-p:      55
   *  Equation: 10089   No valve on the line p-p:      56
   *  Equation: 10090   No valve on the line p-p:      57
@@ -426,6 +438,12 @@
  gcvo0td32s002=fmax(kf0,fmin(kf1,gcvo0td32s002+sidtt_4/
    (sito0td32s002+kf1)*(float)siico0td32s002));
  sivao0td32s002 = gcvo0td32s002; // Type: 0
+ gcvx0td14s001=fmax(kf0,fmin(kf1,gcvx0td14s001+sidtt_4/
+   (sitx0td14s001+kf1)*(float)siicx0td14s001));
+ sivax0td14s001 = gcvx0td14s001; // Type: 0
+ gcvx0td14s002=fmax(kf0,fmin(kf1,gcvx0td14s002+sidtt_4/
+   (sitx0td14s002+kf1)*(float)siicx0td14s002));
+ sivax0td14s002 = gcvx0td14s002; // Type: 0
  /*
   *  Equation: 10002   Pump's control on lines (open,stop,close)
   */
@@ -691,8 +709,9 @@
   *  Equation: 10074   No valve on the line p-p:      41
   */
  /*
-  *  Equation: 10075   No valve on the line p-p:      42
+  *  Equation: 10075   One valve on the line p-p:     42
   */
+ sivlvpp_4(42)=fmin(kf1,sivax0td14s001+gcvmx0td14s001+sivmx0td14s001);
  /*
   *  Equation: 10076   No valve on the line p-p:      43
   */
@@ -727,8 +746,9 @@
   *  Equation: 10086   No valve on the line p-p:      53
   */
  /*
-  *  Equation: 10087   No valve on the line p-p:      54
+  *  Equation: 10087   One valve on the line p-p:     54
   */
+ sivlvpp_4(54)=fmin(kf1,sivax0td14s002+gcvmx0td14s002+sivmx0td14s002);
  /*
   *  Equation: 10088   No valve on the line p-p:      55
   */

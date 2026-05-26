@@ -88,13 +88,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  sifncvol_4(1)+=-sifbcv_4(1,3)*f_50;
  y1mhvg8[70]+=-sifbcv_4(1,3)*(f_18+f_20*f_51-f_50*sihvgvol_4(1))-
    sifbcv_4(1,1)*(sihvgbc_4(27)-sihvgvol_4(1));
- agmg8[241]+=-(sifbcv_4(1,3)*f_50+sifbcv_4(1,1))*sidtt_4;
+ agmg8[243]+=-(sifbcv_4(1,3)*f_50+sifbcv_4(1,1))*sidtt_4;
  y1mhl8[70]+=-sifbcv_4(1,2)*sikdispbcv_4(1)*(sihlbc_4(27)-sihlvol_4(1));
  y1mhl8[72]+=-sifbcv_4(1,2)*(kf1-sikdispbcv_4(1))*(sihlbc_4(27)-sihlvolne_4(1))-
    sifbcv_4(1,3)*(sihvgbc_4(27)-f_18-f_20*f_51-(kf1-f_50)*sihlvolne_4(1))-
    sifbcv_4(1,4)*(sihlbc_4(27)-sihlvolne_4(1));
- agmhl8[247]+=-(sifbcv_4(1,2)*sikdispbcv_4(1))*sidtt_4;
- agmhl8[263]+=-(sifbcv_4(1,3)*(kf1-f_50)+sifbcv_4(1,4)+
+ agmhl8[249]+=-(sifbcv_4(1,2)*sikdispbcv_4(1))*sidtt_4;
+ agmhl8[265]+=-(sifbcv_4(1,3)*(kf1-f_50)+sifbcv_4(1,4)+
    sifbcv_4(1,2)*(kf1-sikdispbcv_4(1)))*sidtt_4;
  for(ii=1;ii<=6;ii++) {
   y1cxvg8[72*(ii-1)+70]+=-sifbcv_4(1,3)*f_50*(sicxvgbc_4(27,ii)-sicxvgvol_4(1,ii))-
@@ -130,13 +130,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  sifncvol_4(1)+=-sifbcv_4(2,3)*f_50;
  y1mhvg8[70]+=-sifbcv_4(2,3)*(f_18+f_20*f_51-f_50*sihvgvol_4(1))-
    sifbcv_4(2,1)*(sihvgbc_4(26)-sihvgvol_4(1));
- agmg8[241]+=-(sifbcv_4(2,3)*f_50+sifbcv_4(2,1))*sidtt_4;
+ agmg8[243]+=-(sifbcv_4(2,3)*f_50+sifbcv_4(2,1))*sidtt_4;
  y1mhl8[70]+=-sifbcv_4(2,2)*sikdispbcv_4(2)*(sihlbc_4(26)-sihlvol_4(1));
  y1mhl8[72]+=-sifbcv_4(2,2)*(kf1-sikdispbcv_4(2))*(sihlbc_4(26)-sihlvolne_4(1))-
    sifbcv_4(2,3)*(sihvgbc_4(26)-f_18-f_20*f_51-(kf1-f_50)*sihlvolne_4(1))-
    sifbcv_4(2,4)*(sihlbc_4(26)-sihlvolne_4(1));
- agmhl8[247]+=-(sifbcv_4(2,2)*sikdispbcv_4(2))*sidtt_4;
- agmhl8[263]+=-(sifbcv_4(2,3)*(kf1-f_50)+sifbcv_4(2,4)+
+ agmhl8[249]+=-(sifbcv_4(2,2)*sikdispbcv_4(2))*sidtt_4;
+ agmhl8[265]+=-(sifbcv_4(2,3)*(kf1-f_50)+sifbcv_4(2,4)+
    sifbcv_4(2,2)*(kf1-sikdispbcv_4(2)))*sidtt_4;
  for(ii=1;ii<=6;ii++) {
   y1cxvg8[72*(ii-1)+70]+=-sifbcv_4(2,3)*f_50*(sicxvgbc_4(26,ii)-sicxvgvol_4(1,ii))-
@@ -172,13 +172,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  sifncvol_4(2)+=-sifbcv_4(3,3)*f_50;
  y1mhvg8[71]+=-sifbcv_4(3,3)*(f_18+f_20*f_51-f_50*sihvgvol_4(2))-
    sifbcv_4(3,1)*(sihvgbc_4(25)-sihvgvol_4(2));
- agmg8[247]+=-(sifbcv_4(3,3)*f_50+sifbcv_4(3,1))*sidtt_4;
+ agmg8[249]+=-(sifbcv_4(3,3)*f_50+sifbcv_4(3,1))*sidtt_4;
  y1mhl8[71]+=-sifbcv_4(3,2)*sikdispbcv_4(3)*(sihlbc_4(25)-sihlvol_4(2));
  y1mhl8[73]+=-sifbcv_4(3,2)*(kf1-sikdispbcv_4(3))*(sihlbc_4(25)-sihlvolne_4(2))-
    sifbcv_4(3,3)*(sihvgbc_4(25)-f_18-f_20*f_51-(kf1-f_50)*sihlvolne_4(2))-
    sifbcv_4(3,4)*(sihlbc_4(25)-sihlvolne_4(2));
- agmhl8[255]+=-(sifbcv_4(3,2)*sikdispbcv_4(3))*sidtt_4;
- agmhl8[271]+=-(sifbcv_4(3,3)*(kf1-f_50)+sifbcv_4(3,4)+
+ agmhl8[257]+=-(sifbcv_4(3,2)*sikdispbcv_4(3))*sidtt_4;
+ agmhl8[273]+=-(sifbcv_4(3,3)*(kf1-f_50)+sifbcv_4(3,4)+
    sifbcv_4(3,2)*(kf1-sikdispbcv_4(3)))*sidtt_4;
  for(ii=1;ii<=6;ii++) {
   y1cxvg8[72*(ii-1)+71]+=-sifbcv_4(3,3)*f_50*(sicxvgbc_4(25,ii)-sicxvgvol_4(2,ii))-
@@ -214,13 +214,13 @@ static void yshout12c(int,int,int,double *,double *,double *,
  sifncvol_4(2)+=-sifbcv_4(4,3)*f_50;
  y1mhvg8[71]+=-sifbcv_4(4,3)*(f_18+f_20*f_51-f_50*sihvgvol_4(2))-
    sifbcv_4(4,1)*(sihvgbc_4(24)-sihvgvol_4(2));
- agmg8[247]+=-(sifbcv_4(4,3)*f_50+sifbcv_4(4,1))*sidtt_4;
+ agmg8[249]+=-(sifbcv_4(4,3)*f_50+sifbcv_4(4,1))*sidtt_4;
  y1mhl8[71]+=-sifbcv_4(4,2)*sikdispbcv_4(4)*(sihlbc_4(24)-sihlvol_4(2));
  y1mhl8[73]+=-sifbcv_4(4,2)*(kf1-sikdispbcv_4(4))*(sihlbc_4(24)-sihlvolne_4(2))-
    sifbcv_4(4,3)*(sihvgbc_4(24)-f_18-f_20*f_51-(kf1-f_50)*sihlvolne_4(2))-
    sifbcv_4(4,4)*(sihlbc_4(24)-sihlvolne_4(2));
- agmhl8[255]+=-(sifbcv_4(4,2)*sikdispbcv_4(4))*sidtt_4;
- agmhl8[271]+=-(sifbcv_4(4,3)*(kf1-f_50)+sifbcv_4(4,4)+
+ agmhl8[257]+=-(sifbcv_4(4,2)*sikdispbcv_4(4))*sidtt_4;
+ agmhl8[273]+=-(sifbcv_4(4,3)*(kf1-f_50)+sifbcv_4(4,4)+
    sifbcv_4(4,2)*(kf1-sikdispbcv_4(4)))*sidtt_4;
  for(ii=1;ii<=6;ii++) {
   y1cxvg8[72*(ii-1)+71]+=-sifbcv_4(4,3)*f_50*(sicxvgbc_4(24,ii)-sicxvgvol_4(2,ii))-

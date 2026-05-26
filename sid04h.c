@@ -3,6 +3,7 @@
 /*module ssiinfh4 */
 /*module ssiinfv4 */
 /*module ssivlv4 */
+/*module ssibef4 */
 /*module ssippf4 */
 /*module ssivbfn4 */
 /*module ssipbfn4 */
@@ -61,7 +62,7 @@ static void ystaskc(int,int *,int *,double *,double *,double *);
  cc     Simulator:   (null)
  cc     Generated:   26/ 5/2026
  cc     Engineer:    Kalish S
- cc     PRT_file: SI_9_TD_TEST.prtx   Thu Apr 16 13:05:40 GMT+00:00 2026   188978 bytes
+ cc     PRT_file: SI_9_TD.prtx   Tue May 26 10:46:01 GMT+00:00 2026   194161 bytes
  cc     Execution rate:      20  cps
  cc     Identification of gases in task:
  cc     1 - o2
@@ -86,12 +87,12 @@ static void ystaskc(int,int *,int *,double *,double *,double *);
  y1mtmp=calloc(146,sizeof(double));
  y1mhvg8=calloc(72,sizeof(double));
  y1mhl8=calloc(74,sizeof(double));
- agm8=calloc(1501,sizeof(double));
- agmg8=calloc(380,sizeof(double));
- agmhvg8=calloc(380,sizeof(double));
+ agm8=calloc(1475,sizeof(double));
+ agmg8=calloc(378,sizeof(double));
+ agmhvg8=calloc(378,sizeof(double));
  agmhl8=calloc(406,sizeof(double));
  agcxl8=calloc(406,sizeof(double));
- agcxvg8=calloc(380,sizeof(double));
+ agcxvg8=calloc(378,sizeof(double));
  if((clock(1)==0)&&(clock(2)==0)&&(clock(3)<1)) {
   if(clock(4)<=6) {
    siksnap_4=kf0;
@@ -103,87 +104,89 @@ static void ystaskc(int,int *,int *,double *,double *,double *);
  }
  sitime_4+=sidtt_4;
                   itest(100)=1;
- ssiinfb4(); // bc properties
+ ssibef4(); // user's parameters
                   itest(100)=2;
- ssiinfh4(); // nodes properties
+ ssiinfb4(); // bc properties
                   itest(100)=3;
- ssiinfv4(); // tanks properties
+ ssiinfh4(); // nodes properties
                   itest(100)=4;
- ssivlv4(); // vlv file
+ ssiinfv4(); // tanks properties
                   itest(100)=5;
- ssippf4(agm8,y1m8); // p_p flow
+ ssivlv4(); // vlv file
                   itest(100)=6;
- ssivbfn4(agm8,y1m8); // v_bc(nature) flow
+ ssippf4(agm8,y1m8); // p_p flow
                   itest(100)=7;
- ssipbfn4(agm8,y1m8); // p_bc(nature) flow
+ ssivbfn4(agm8,y1m8); // v_bc(nature) flow
                   itest(100)=8;
- ssipbfv4(agm8,y1m8); // p_bc(tank) flow
+ ssipbfn4(agm8,y1m8); // p_bc(nature) flow
                   itest(100)=9;
- ssipvf4(agm8,y1m8); // p_v flow
+ ssipbfv4(agm8,y1m8); // p_bc(tank) flow
                   itest(100)=10;
- ssivvf4(agm8,y1m8); // v-v flow
+ ssipvf4(agm8,y1m8); // p_v flow
                   itest(100)=11;
- ssihbpp4(agm8,y1m8,agmg8,agmhl8); // diagonal matrix coeff. in nodes
+ ssivvf4(agm8,y1m8); // v-v flow
                   itest(100)=12;
- ssipbfp4(agm8,y1m8); // p_bc(node) flow
+ ssihbpp4(agm8,y1m8,agmg8,agmhl8); // diagonal matrix coeff. in nodes
                   itest(100)=13;
- ssihbpv4(agm8,y1m8,agmg8,agmhl8); // diagonal matrix coeff. in tanks
+ ssipbfp4(agm8,y1m8); // p_bc(node) flow
                   itest(100)=14;
- ssihbalp4(agm8,y1m8); // mass balance correct in nodes
+ ssihbpv4(agm8,y1m8,agmg8,agmhl8); // diagonal matrix coeff. in tanks
                   itest(100)=15;
+ ssihbalp4(agm8,y1m8); // mass balance correct in nodes
+                  itest(100)=16;
  ssiinp4(agm8,y1m8); // matrix coeff. prepare  
  ssiinh4(agm8,y1m8,y1mtmp); // matrix solution      
-                  itest(100)=16;
- ssidf4(y1mtmp); // flow correct
                   itest(100)=17;
- ssidfa4(y1mtmp); // flow alien correct
+ ssidf4(y1mtmp); // flow correct
                   itest(100)=18;
- ssippfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_p transfer flow
+ ssidfa4(y1mtmp); // flow alien correct
                   itest(100)=19;
- ssipbfnh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(nature) transfer flow
+ ssippfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_p transfer flow
                   itest(100)=20;
- ssipbfph4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(node) transfer flow
+ ssipbfnh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(nature) transfer flow
                   itest(100)=21;
- ssipbfvh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(tank) transfer flow
+ ssipbfph4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(node) transfer flow
                   itest(100)=22;
- ssipvfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_v transfer flow
+ ssipbfvh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_bc(tank) transfer flow
                   itest(100)=23;
- ssivvfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // v_v transfer flow
+ ssipvfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // p_v transfer flow
                   itest(100)=24;
- ssivbfnh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // v_bc(nature) transfer flow
- memcpy(agcxvg8,agmg8,248*sizeof(double));
- memcpy(agmhvg8,agmg8,248*sizeof(double));
- memcpy(agcxl8,agmhl8,272*sizeof(double));
+ ssivvfh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // v_v transfer flow
                   itest(100)=25;
- ssihtwp4(y1mhvg8,y1mhl8,agmhvg8,agmhl8); //heat in node wall.
+ ssivbfnh4(y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhl8,agmg8); // v_bc(nature) transfer flow
+ memcpy(agcxvg8,agmg8,250*sizeof(double));
+ memcpy(agmhvg8,agmg8,250*sizeof(double));
+ memcpy(agcxl8,agmhl8,274*sizeof(double));
                   itest(100)=26;
- ssippff4(y1cxl8,agcxl8,y1cxvg8,agcxvg8); // filter in line p-p.
+ ssihtwp4(y1mhvg8,y1mhl8,agmhvg8,agmhl8); //heat in node wall.
                   itest(100)=27;
- ssihtwv4(y1mhvg8,y1mhl8,agmhvg8,agmhl8); // heat in tank wall.
+ ssippff4(y1cxl8,agcxl8,y1cxvg8,agcxvg8); // filter in line p-p.
                   itest(100)=28;
+ ssihtwv4(y1mhvg8,y1mhl8,agmhvg8,agmhl8); // heat in tank wall.
+                  itest(100)=29;
  ssiintfp4(y1mtmp,y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhvg8,
            agmhl8,agmg8,agcxl8,agcxvg8); // heat-mass transfer processes in nodes
-                  itest(100)=29;
+                  itest(100)=30;
  ssiintfv4(y1mtmp,y1mhvg8,y1mhl8,y1gas8,y1cxl8,y1cxvg8,agmhvg8,
            agmhl8,agmg8,agcxl8,agcxvg8); // heat-mass transfer processes in tanks
-                  itest(100)=30;
+                  itest(100)=31;
  ssiing4(agmg8,y1gas8);     // gas transfer matrix solution      
  ssicxvg4(agcxvg8,y1cxvg8); // imp. v_g transfer matrix solution       
  ssicxl4(agcxl8,y1cxl8);    // imp. liq. transfer matrix solution     
  ssiinhl4(agmhl8,y1mhl8);   // heat liq. transfer matrix solution      
  ssihvg4(agmhvg8,y1mhvg8);  // heat v_g transfer matrix solution      
-                  itest(100)=31;
+                  itest(100)=32;
  ssidhlp4(y1m8,y1gas8,y1mhvg8,y1mhl8,y1cxvg8,y1cxl8); // right part nodes redefinition
  ssidhlv4(y1m8,y1gas8,y1mhvg8,y1mhl8,y1cxvg8,y1cxl8); // right part tanks redefinition
-                  itest(100)=32;
- ssiins4(agm8,y1m8); // matrix solution   
                   itest(100)=33;
- ssiphc4(y1m8,y1mtmp,y1mhvg8,y1mhl8,y1gas8,y1cxvg8,y1cxl8); // parameters after matrix solution
+ ssiins4(agm8,y1m8); // matrix solution   
                   itest(100)=34;
- ssiinfo4(); // info parameters calc.
+ ssiphc4(y1m8,y1mtmp,y1mhvg8,y1mhl8,y1gas8,y1cxvg8,y1cxl8); // parameters after matrix solution
                   itest(100)=35;
- ssitrm4(); // transmitters calc.
+ ssiinfo4(); // info parameters calc.
                   itest(100)=36;
+ ssitrm4(); // transmitters calc.
+                  itest(100)=37;
  //**************** si_4: task control
  ystaskc(70,&siitest_4(1),&siitest_4(2),&sitest_4(1),
   &sitest_4(2),&siy28pnt_4(1,1));

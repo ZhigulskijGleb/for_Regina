@@ -108,17 +108,17 @@ static void ysyvolc(int,int,int,int,int,int,double *,double *,
   &sihlvol_4(1),&sihlvolne_4(1),&sihvvols_4(1),&sihlvols_4(1),&sihlvolsp_4(1),
   &sifivgvol_4(1),&sifivol_4(1),&sixvol_4(1),&sitvol_ps_4(1),
   &sifvol_4(1,1),&sidfvol_4(1,1),&sikyvol_4(1),&sikfvol_4(1,1),&sipfvol_4(1,1),
-  &sifinvol_4(1,1),&y1mtmp[70],&y1mtmp[142],&y1mtmp[144],&y1mhvg8[70],&agmhvg8[241],
-  &y1mhl8[70],&y1mhl8[72],&agmhl8[247],&agmhl8[263]);
+  &sifinvol_4(1,1),&y1mtmp[70],&y1mtmp[142],&y1mtmp[144],&y1mhvg8[70],&agmhvg8[243],
+  &y1mhl8[70],&y1mhl8[72],&agmhl8[249],&agmhl8[265]);
  f_4=sikyvol_4(5)*sikfvol_4(1,5);
  f_4=f_4/(kf1+f_4*sidtt_4)*simlvol_4(1)/sidtt_4*
    sicplvol_4(1)*sixvol_4(1)*sicpvgvol_4(1)/sicpvol_4(1);
  sifvol_4(1,10)=f_4*(sitvgvol_4(1)-sitlvol_4(1));
  f_1=kf0; f_3=kf0;
  sifncvol_4(1)+=f_1+sifvol_4(1,8);
- ysyvolc(0,70,70,72,3,6,&agmhl8[261],&agcxl8[261],&agmhl8[249],&agcxl8[249],
-  &y1mhvg8[70],&agmhvg8[241],&y1mhl8[70],&agmhl8[247],&y1mhl8[72],&agmhl8[263],
-  &agcxl8[247],&agcxvg8[241],&agcxl8[263],y1gas8,&agmg8[241],y1cxvg8,y1cxl8,&siy18vol_4(1,1),
+ ysyvolc(0,70,70,72,3,6,&agmhl8[263],&agcxl8[263],&agmhl8[251],&agcxl8[251],
+  &y1mhvg8[70],&agmhvg8[243],&y1mhl8[70],&agmhl8[249],&y1mhl8[72],&agmhl8[265],
+  &agcxl8[249],&agcxvg8[243],&agcxl8[265],y1gas8,&agmg8[243],y1cxvg8,y1cxl8,&siy18vol_4(1,1),
   &sifinvol_4(1,1),&sifvol_4(1,1),&sidfvol_4(1,1),&sihvvolsp_4(1),&sihvgvol_4(1),&sihlvol_4(1),
   &sihlvolne_4(1),&sihvvols_4(1),&sihlvols_4(1),&siflvoldwn_4(1),&sicpvgvol_4(1),&sicgasvol_4(1,1),
   &sikcxliq_4(1),&sicxlvol_4(1,1),&sicxlvolne_4(1,1),&sicxvgvol_4(1,1),&sidtt_4,&siflvolup_4(1),
@@ -139,14 +139,14 @@ static void ysyvolc(int,int,int,int,int,int,double *,double *,
  siy18hvol_4(1,3)=y1mhl8[72]+siy18vol_4(1,3)*sihlvolne_4(1);
  f_1=siy28hvol_4(1,1)*sikhbal_4;
  y1mhvg8[70]+=f_1*sifivol_4(1)/(sifivol_4(1)+kepsi5);
- agmhvg8[241]+=fabs(f_1)/sihvgvol_4(1)+f_4/sicpvgvol_4(1)*sidtt_4;
+ agmhvg8[243]+=fabs(f_1)/sihvgvol_4(1)+f_4/sicpvgvol_4(1)*sidtt_4;
  f_1=siy28hvol_4(1,2)*sikhbal_4;
  f_44=fmax(kf0,kf1-sifivol_4(1)-sifilvolne_4(1));
  y1mhl8[70]+=f_1*f_44/(f_44+k_y2);
- agmhl8[247]+=fabs(f_1)/(sicplvol_4(1)*sitlvol_4(1))+f_4/sicplvol_4(1)*sidtt_4;
+ agmhl8[249]+=fabs(f_1)/(sicplvol_4(1)*sitlvol_4(1))+f_4/sicplvol_4(1)*sidtt_4;
  f_1=siy28hvol_4(1,3)*sikhbal_4;
  y1mhl8[72]+=f_1*sifilvolne_4(1)/(sifilvolne_4(1)+kepsi5);
- agmhl8[263]+=fabs(f_1)/(sicplvolne_4(1)*sitlvolne_4(1));
+ agmhl8[265]+=fabs(f_1)/(sicplvolne_4(1)*sitlvolne_4(1));
  //cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  //  Internal processes in tank: 2 type: 0
  //cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -159,17 +159,17 @@ static void ysyvolc(int,int,int,int,int,int,double *,double *,
   &sihlvol_4(2),&sihlvolne_4(2),&sihvvols_4(2),&sihlvols_4(2),&sihlvolsp_4(2),
   &sifivgvol_4(2),&sifivol_4(2),&sixvol_4(2),&sitvol_ps_4(2),
   &sifvol_4(1,1),&sidfvol_4(1,1),&sikyvol_4(1),&sikfvol_4(1,1),&sipfvol_4(1,1),
-  &sifinvol_4(2,1),&y1mtmp[71],&y1mtmp[143],&y1mtmp[145],&y1mhvg8[71],&agmhvg8[247],
-  &y1mhl8[71],&y1mhl8[73],&agmhl8[255],&agmhl8[271]);
+  &sifinvol_4(2,1),&y1mtmp[71],&y1mtmp[143],&y1mtmp[145],&y1mhvg8[71],&agmhvg8[249],
+  &y1mhl8[71],&y1mhl8[73],&agmhl8[257],&agmhl8[273]);
  f_4=sikyvol_4(5)*sikfvol_4(2,5);
  f_4=f_4/(kf1+f_4*sidtt_4)*simlvol_4(2)/sidtt_4*
    sicplvol_4(2)*sixvol_4(2)*sicpvgvol_4(2)/sicpvol_4(2);
  sifvol_4(2,10)=f_4*(sitvgvol_4(2)-sitlvol_4(2));
  f_1=kf0; f_3=kf0;
  sifncvol_4(2)+=f_1+sifvol_4(2,8);
- ysyvolc(1,71,71,73,3,6,&agmhl8[269],&agcxl8[269],&agmhl8[257],&agcxl8[257],
-  &y1mhvg8[71],&agmhvg8[247],&y1mhl8[71],&agmhl8[255],&y1mhl8[73],&agmhl8[271],
-  &agcxl8[255],&agcxvg8[247],&agcxl8[271],y1gas8,&agmg8[247],y1cxvg8,y1cxl8,&siy18vol_4(1,1),
+ ysyvolc(1,71,71,73,3,6,&agmhl8[271],&agcxl8[271],&agmhl8[259],&agcxl8[259],
+  &y1mhvg8[71],&agmhvg8[249],&y1mhl8[71],&agmhl8[257],&y1mhl8[73],&agmhl8[273],
+  &agcxl8[257],&agcxvg8[249],&agcxl8[273],y1gas8,&agmg8[249],y1cxvg8,y1cxl8,&siy18vol_4(1,1),
   &sifinvol_4(1,1),&sifvol_4(1,1),&sidfvol_4(1,1),&sihvvolsp_4(2),&sihvgvol_4(2),&sihlvol_4(2),
   &sihlvolne_4(2),&sihvvols_4(2),&sihlvols_4(2),&siflvoldwn_4(2),&sicpvgvol_4(2),&sicgasvol_4(1,1),
   &sikcxliq_4(1),&sicxlvol_4(1,1),&sicxlvolne_4(1,1),&sicxvgvol_4(1,1),&sidtt_4,&siflvolup_4(2),
@@ -190,14 +190,14 @@ static void ysyvolc(int,int,int,int,int,int,double *,double *,
  siy18hvol_4(2,3)=y1mhl8[73]+siy18vol_4(2,3)*sihlvolne_4(2);
  f_1=siy28hvol_4(2,1)*sikhbal_4;
  y1mhvg8[71]+=f_1*sifivol_4(2)/(sifivol_4(2)+kepsi5);
- agmhvg8[247]+=fabs(f_1)/sihvgvol_4(2)+f_4/sicpvgvol_4(2)*sidtt_4;
+ agmhvg8[249]+=fabs(f_1)/sihvgvol_4(2)+f_4/sicpvgvol_4(2)*sidtt_4;
  f_1=siy28hvol_4(2,2)*sikhbal_4;
  f_44=fmax(kf0,kf1-sifivol_4(2)-sifilvolne_4(2));
  y1mhl8[71]+=f_1*f_44/(f_44+k_y2);
- agmhl8[255]+=fabs(f_1)/(sicplvol_4(2)*sitlvol_4(2))+f_4/sicplvol_4(2)*sidtt_4;
+ agmhl8[257]+=fabs(f_1)/(sicplvol_4(2)*sitlvol_4(2))+f_4/sicplvol_4(2)*sidtt_4;
  f_1=siy28hvol_4(2,3)*sikhbal_4;
  y1mhl8[73]+=f_1*sifilvolne_4(2)/(sifilvolne_4(2)+kepsi5);
- agmhl8[271]+=fabs(f_1)/(sicplvolne_4(2)*sitlvolne_4(2));
+ agmhl8[273]+=fabs(f_1)/(sicplvolne_4(2)*sitlvolne_4(2));
 }
 //****************************************************
 static void yspfvolc(int knv,int i,double *dtt,double *pvv,double *pv,double *mvv,

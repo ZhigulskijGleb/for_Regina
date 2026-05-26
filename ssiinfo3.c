@@ -791,27 +791,26 @@
  cc  Equation : 10584   Boundary condition number: 38
  cc  Equation : 10585   Boundary condition number: 39
  cc  Equation : 10586   Boundary condition number: 40
- cc  Equation : 10587   Boundary condition number: 41
- cc  Equation : 10588   Boundary condition number: 42
- cc  Equation : 10589   Boundary condition number: 43
- cc  Equation : 10590   Boundary condition number: 44
- cc  Equation : 10591   Boundary condition number: 45
- cc  Equation : 10592   Boundary condition number: 46
- cc  Equation : 10593   Boundary condition number: 47
- cc  Equation : 10594   Boundary condition number: 48
- cc  Equation : 10595   Boundary condition number: 49
- cc  Equation : 10596   Boundary condition number: 50
- cc  Equation : 10597   Boundary condition number: 51
- cc  Equation : 10598   Boundary condition number: 52
- cc  Equation : 10599   Boundary condition number: 56
- cc  Equation : 10600   Boundary condition number: 57
- cc  Equation : 10601   Boundary condition number: 58
- cc  Equation : 10602   Boundary condition number: 60
- cc  Equation : 10603   Boundary condition number: 61
- cc  Equation : 10604   Boundary condition number: 62
- cc  Equation : 10605   Boundary condition number: 63
- cc  Equation : 10606   Boundary condition number: 64
- cc  Equation : 10607   Boundary condition number: 65
+ cc  Equation : 10587   Boundary condition number: 42
+ cc  Equation : 10588   Boundary condition number: 43
+ cc  Equation : 10589   Boundary condition number: 44
+ cc  Equation : 10590   Boundary condition number: 45
+ cc  Equation : 10591   Boundary condition number: 46
+ cc  Equation : 10592   Boundary condition number: 47
+ cc  Equation : 10593   Boundary condition number: 48
+ cc  Equation : 10594   Boundary condition number: 49
+ cc  Equation : 10595   Boundary condition number: 50
+ cc  Equation : 10596   Boundary condition number: 51
+ cc  Equation : 10597   Boundary condition number: 52
+ cc  Equation : 10598   Boundary condition number: 56
+ cc  Equation : 10599   Boundary condition number: 57
+ cc  Equation : 10600   Boundary condition number: 58
+ cc  Equation : 10601   Boundary condition number: 60
+ cc  Equation : 10602   Boundary condition number: 61
+ cc  Equation : 10603   Boundary condition number: 62
+ cc  Equation : 10604   Boundary condition number: 63
+ cc  Equation : 10605   Boundary condition number: 64
+ cc  Equation : 10606   Boundary condition number: 65
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  int ij,ii,ik,i;
  static double kf0=0.0,kf1=1.0,kf2=2.0,kfp05=0.05;
@@ -2124,16 +2123,16 @@
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10178 Parameters on line p-p 178
- cc    First node: 154      Second node: 155
+ cc    First node: 11      Second node: 155
  cc    Line diameter: 0.100, admittance: 1.000 
- cc    Line diameter enter: 0.100 exit: 0.100
+ cc    Line diameter enter: 0.300 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation: 10179 Parameters on line p-p 179
- cc    First node: 154      Second node: 156
+ cc    First node: 11      Second node: 156
  cc    Line diameter: 0.100, admittance: 1.000 
- cc    Line diameter enter: 0.100 exit: 0.100
+ cc    Line diameter enter: 0.300 exit: 0.100
  cc    Line level enter: 0.000 exit: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
@@ -2815,20 +2814,20 @@
  siksipbc_3(33)=siksipbc_1(30);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10270   Parameters on line p-bc(node)  : 34   
- cc                   node number: 155  boundary number: 40 
- cc    Alien task: si_4  link: 4 node: 9
+ cc                   node number: 154  boundary number: 40 
+ cc    Alien task: si_4  link: 3 node: 44
  cc    Current line is passive through node                      
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sivlvpbc_3(34)=sivlvpbc_4(4);
- siksipbc_3(34)=siksipbc_4(4);
+ sivlvpbc_3(34)=sivlvpbc_4(3);
+ siksipbc_3(34)=siksipbc_4(3);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10271   Parameters on line p-bc(node)  : 35   
+ cc  Equation : 10271   Parameters on line p-bc        : 35   
  cc                   node number: 156  boundary number: 41 
- cc    Alien task: si_4  link: 3 node: 8
- cc    Current line is passive through node                      
+ cc    Line diameter: 0.100, admittance: 1.000 
+ cc    Line diameter enter: 0.300
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sivlvpbc_3(35)=sivlvpbc_4(3);
- siksipbc_3(35)=siksipbc_4(3);
+ simsalien_3(1)+=-sifbcp_3(35,1)-sifpbc_3(35,1);
+ simsalien_3(2)+=-sifbcp_3(35,2)-sifpbc_3(35,2);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10272   Parameters on line p-bc(node)  : 36   
  cc                   node number: 157  boundary number: 42 
@@ -3460,10 +3459,10 @@
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10357  Heat flux to ambient from node: 11 type 0
  cc    Height: 0.300
- cc    Volume: 2.121  level: 0.000
+ cc    Volume: 2.199  level: 0.000
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 11 
- fpp#38 10->11  fpp#92 12->11
+ fpp#38 10->11  fpp#92 12->11  fpp#178 11->155  fpp#179 11->156
  fpb(n)#2 11->10
  fpv#11 11->5 */
  siqwoutpnt_3(11)=sikalfpnt_3(11,2)*sispnt_3(11)*(sitmpnt_3(11)-sitambpnt_3(11));
@@ -4657,16 +4656,16 @@
  cc    Volume: 0.157  level: -2.800
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 154 
- fpp#177 150->154  fpp#178 154->155  fpp#179 154->156  fpp#183 185->154 */
+ fpp#177 150->154  fpp#183 185->154
+ fpb(p_p)#34 154->40 */
  siqwoutpnt_3(154)=sikalfpnt_3(154,2)*sispnt_3(154)*(sitmpnt_3(154)-sitambpnt_3(154));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10501  Heat flux to ambient from node: 155 type 0
  cc    Height: 0.100
- cc    Volume: 0.118  level: -6.500
+ cc    Volume: 0.039  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 155 
- fpp#178 154->155
- fpb(p_p)#34 155->40 */
+ fpp#178 11->155 */
  siqwoutpnt_3(155)=sikalfpnt_3(155,2)*sispnt_3(155)*(sitmpnt_3(155)-sitambpnt_3(155));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10502  Heat flux to ambient from node: 156 type 0
@@ -4674,8 +4673,8 @@
  cc    Volume: 0.118  level: -6.500
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  /* Flows to node: 156 
- fpp#179 154->156
- fpb(p_p)#35 156->41 */
+ fpp#179 11->156
+ fpb(n)#35 156->41 */
  siqwoutpnt_3(156)=sikalfpnt_3(156,2)*sispnt_3(156)*(sitmpnt_3(156)-sitambpnt_3(156));
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10503  Heat flux to ambient from node: 157 type 0
@@ -5513,32 +5512,19 @@
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10586   Boundary condition number: 40
- cc  Alien task: si_4   Boundary is node number: 9
+ cc  Alien task: si_4   Boundary is node number: 44
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sipbc_3(40)=sippnt_4(9);
- sixbc_3(40)=sixpnt_4(9);
- sitbc_3(40)=sitfipnt_4(9);
- for(ii=1;ii<=3;ii++) sicgasbc_3(40,ii)=sicgaspnt_4(9,ii);
- sicsgasbc_3(40)=sicsgaspnt_4(9);
+ sipbc_3(40)=sippnt_4(44);
+ sixbc_3(40)=sixpnt_4(44);
+ sitbc_3(40)=sitfipnt_4(44);
+ for(ii=1;ii<=3;ii++) sicgasbc_3(40,ii)=sicgaspnt_4(44,ii);
+ sicsgasbc_3(40)=sicsgaspnt_4(44);
  for(ii=1;ii<=6;ii++) {
-  sicxvgbc_3(40,ii)=sicxvgpnt_4(9,ii);
-  sicxlbc_3(40,ii)=sicxlpnt_4(9,ii);
+  sicxvgbc_3(40,ii)=sicxvgpnt_4(44,ii);
+  sicxlbc_3(40,ii)=sicxlpnt_4(44,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10587   Boundary condition number: 41
- cc  Alien task: si_4   Boundary is node number: 8
- cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sipbc_3(41)=sippnt_4(8);
- sixbc_3(41)=sixpnt_4(8);
- sitbc_3(41)=sitfipnt_4(8);
- for(ii=1;ii<=3;ii++) sicgasbc_3(41,ii)=sicgaspnt_4(8,ii);
- sicsgasbc_3(41)=sicsgaspnt_4(8);
- for(ii=1;ii<=6;ii++) {
-  sicxvgbc_3(41,ii)=sicxvgpnt_4(8,ii);
-  sicxlbc_3(41,ii)=sicxlpnt_4(8,ii);
- }
- /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10588   Boundary condition number: 42
+ cc  Equation : 10587   Boundary condition number: 42
  cc  Alien task: cc_2   Boundary is node number: 52
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(42)=ccppnt_2(52);
@@ -5551,7 +5537,7 @@
   sicxlbc_3(42,ii)=cccxlpnt_2(52,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10589   Boundary condition number: 43
+ cc  Equation : 10588   Boundary condition number: 43
  cc  Alien task: si_1   Boundary is node number: 14
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(43)=sippnt_1(14);
@@ -5564,7 +5550,7 @@
   sicxlbc_3(43,ii)=sicxlpnt_1(14,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10590   Boundary condition number: 44
+ cc  Equation : 10589   Boundary condition number: 44
  cc  Alien task: si_4   Boundary is node number: 30
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(44)=sippnt_4(30);
@@ -5577,7 +5563,7 @@
   sicxlbc_3(44,ii)=sicxlpnt_4(30,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10591   Boundary condition number: 45
+ cc  Equation : 10590   Boundary condition number: 45
  cc  Alien task: cc_2   Boundary is node number: 2
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(45)=ccppnt_2(2);
@@ -5590,7 +5576,7 @@
   sicxlbc_3(45,ii)=cccxlpnt_2(2,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10592   Boundary condition number: 46
+ cc  Equation : 10591   Boundary condition number: 46
  cc  Alien task: si_1   Boundary is node number: 107
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(46)=sippnt_1(107);
@@ -5603,7 +5589,7 @@
   sicxlbc_3(46,ii)=sicxlpnt_1(107,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10593   Boundary condition number: 47
+ cc  Equation : 10592   Boundary condition number: 47
  cc  Alien task: si_4   Boundary is node number: 32
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(47)=sippnt_4(32);
@@ -5616,7 +5602,7 @@
   sicxlbc_3(47,ii)=sicxlpnt_4(32,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10594   Boundary condition number: 48
+ cc  Equation : 10593   Boundary condition number: 48
  cc  Alien task: si_1   Boundary is node number: 62
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(48)=sippnt_1(62);
@@ -5629,7 +5615,7 @@
   sicxlbc_3(48,ii)=sicxlpnt_1(62,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10595   Boundary condition number: 49
+ cc  Equation : 10594   Boundary condition number: 49
  cc  Alien task: si_4   Boundary is node number: 31
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(49)=sippnt_4(31);
@@ -5642,7 +5628,7 @@
   sicxlbc_3(49,ii)=sicxlpnt_4(31,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10596   Boundary condition number: 50
+ cc  Equation : 10595   Boundary condition number: 50
  cc  Alien task: ch_1   Boundary is node number: 88
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(50)=chppnt_1(88);
@@ -5655,7 +5641,7 @@
   sicxlbc_3(50,ii)=chcxlpnt_1(88,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10597   Boundary condition number: 51
+ cc  Equation : 10596   Boundary condition number: 51
  cc  Alien task: sa_2   Boundary is node number: 49
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(51)=sappnt_2(49);
@@ -5668,7 +5654,7 @@
   sicxlbc_3(51,ii)=sacxlpnt_2(49,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10598   Boundary condition number: 52
+ cc  Equation : 10597   Boundary condition number: 52
  cc  Alien task: si_2   Boundary is node number: 105
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(52)=sippnt_2(105);
@@ -5681,7 +5667,7 @@
   sicxlbc_3(52,ii)=sicxlpnt_2(105,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10599   Boundary condition number: 56
+ cc  Equation : 10598   Boundary condition number: 56
  cc  Alien task: sa_2   Boundary is node number: 32
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(56)=sappnt_2(32);
@@ -5694,7 +5680,7 @@
   sicxlbc_3(56,ii)=sacxlpnt_2(32,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10600   Boundary condition number: 57
+ cc  Equation : 10599   Boundary condition number: 57
  cc  Alien task: si_4   Boundary is node number: 33
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(57)=sippnt_4(33);
@@ -5707,7 +5693,7 @@
   sicxlbc_3(57,ii)=sicxlpnt_4(33,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10601   Boundary condition number: 58
+ cc  Equation : 10600   Boundary condition number: 58
  cc  Alien task: ch_1   Boundary is node number: 87
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(58)=chppnt_1(87);
@@ -5720,7 +5706,7 @@
   sicxlbc_3(58,ii)=chcxlpnt_1(87,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10602   Boundary condition number: 60
+ cc  Equation : 10601   Boundary condition number: 60
  cc  Alien task: ch_1   Boundary is node number: 255
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(60)=chppnt_1(255);
@@ -5733,7 +5719,7 @@
   sicxlbc_3(60,ii)=chcxlpnt_1(255,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10603   Boundary condition number: 61
+ cc  Equation : 10602   Boundary condition number: 61
  cc  Alien task: th_1   Boundary is node number: 422
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(61)=thppnt_1(422);
@@ -5746,7 +5732,7 @@
   sicxlbc_3(61,ii)=thcxlpnt_1(422,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10604   Boundary condition number: 62
+ cc  Equation : 10603   Boundary condition number: 62
  cc  Alien task: th_1   Boundary is node number: 414
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(62)=thppnt_1(414);
@@ -5759,7 +5745,7 @@
   sicxlbc_3(62,ii)=thcxlpnt_1(414,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10605   Boundary condition number: 63
+ cc  Equation : 10604   Boundary condition number: 63
  cc  Alien task: ia_1   Boundary is node number: 35
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(63)=iappnt_1(35);
@@ -5772,7 +5758,7 @@
   sicxlbc_3(63,ii)=iacxlpnt_1(35,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10606   Boundary condition number: 64
+ cc  Equation : 10605   Boundary condition number: 64
  cc  Alien task: ia_1   Boundary is node number: 35
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(64)=iappnt_1(35);
@@ -5785,7 +5771,7 @@
   sicxlbc_3(64,ii)=iacxlpnt_1(35,ii);
  }
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc  Equation : 10607   Boundary condition number: 65
+ cc  Equation : 10606   Boundary condition number: 65
  cc  Alien task: ia_1   Boundary is node number: 35
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sipbc_3(65)=iappnt_1(35);
@@ -5872,7 +5858,7 @@
  // 73 Node# 151 may be not simulated
  // 74 Node# 152 may be not simulated
  // 75 Node# 153 may be not simulated
- // 76 Node# 155 may be not simulated
+ // 76 Node# 155 isolated
  // 77 Node# 156 may be not simulated
  // 78 Node# 157 may be not simulated
  // 79 Node# 158 may be not simulated

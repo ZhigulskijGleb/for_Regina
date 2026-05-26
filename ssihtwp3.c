@@ -218,9 +218,9 @@
  sitmpnt_3(12)=(sikmcpnt_3(12)*sitmpnt_3(12)+sidtt_3*(f_1*sitfipnt_3(12)+
    f_2*sitambpnt_3(12)))/(sikmcpnt_3(12)+sidtt_3*(f_1+f_2));
  y1mhvg8[11]+=f_1*sifipnt_3(12)*(sitmpnt_3(12)-sitvgpnt_3(12));
- agmhvg8[44]+=f_1*sifipnt_3(12)/sicpvgpnt_3(12)*sidtt_3;
+ agmhvg8[46]+=f_1*sifipnt_3(12)/sicpvgpnt_3(12)*sidtt_3;
  y1mhl8[11]+=f_1*(kf1-sifipnt_3(12))*(sitmpnt_3(12)-sitlpnt_3(12));
- agmhl8[49]+=f_1*(kf1-sifipnt_3(12))/sicplpnt_3(12)*sidtt_3;
+ agmhl8[51]+=f_1*(kf1-sifipnt_3(12))/sicplpnt_3(12)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10013  Node number: 13 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -229,9 +229,9 @@
  sitmpnt_3(13)=(sikmcpnt_3(13)*sitmpnt_3(13)+sidtt_3*(f_1*sitfipnt_3(13)+
    f_2*sitambpnt_3(13)))/(sikmcpnt_3(13)+sidtt_3*(f_1+f_2));
  y1mhvg8[12]+=f_1*sifipnt_3(13)*(sitmpnt_3(13)-sitvgpnt_3(13));
- agmhvg8[48]+=f_1*sifipnt_3(13)/sicpvgpnt_3(13)*sidtt_3;
+ agmhvg8[50]+=f_1*sifipnt_3(13)/sicpvgpnt_3(13)*sidtt_3;
  y1mhl8[12]+=f_1*(kf1-sifipnt_3(13))*(sitmpnt_3(13)-sitlpnt_3(13));
- agmhl8[54]+=f_1*(kf1-sifipnt_3(13))/sicplpnt_3(13)*sidtt_3;
+ agmhl8[56]+=f_1*(kf1-sifipnt_3(13))/sicplpnt_3(13)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10014  Node number: 14 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -240,9 +240,9 @@
  sitmpnt_3(14)=(sikmcpnt_3(14)*sitmpnt_3(14)+sidtt_3*(f_1*sitfipnt_3(14)+
    f_2*sitambpnt_3(14)))/(sikmcpnt_3(14)+sidtt_3*(f_1+f_2));
  y1mhvg8[13]+=f_1*sifipnt_3(14)*(sitmpnt_3(14)-sitvgpnt_3(14));
- agmhvg8[52]+=f_1*sifipnt_3(14)/sicpvgpnt_3(14)*sidtt_3;
+ agmhvg8[54]+=f_1*sifipnt_3(14)/sicpvgpnt_3(14)*sidtt_3;
  y1mhl8[13]+=f_1*(kf1-sifipnt_3(14))*(sitmpnt_3(14)-sitlpnt_3(14));
- agmhl8[58]+=f_1*(kf1-sifipnt_3(14))/sicplpnt_3(14)*sidtt_3;
+ agmhl8[60]+=f_1*(kf1-sifipnt_3(14))/sicplpnt_3(14)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10015  Node number: 15 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -251,9 +251,9 @@
  sitmpnt_3(15)=(sikmcpnt_3(15)*sitmpnt_3(15)+sidtt_3*(f_1*sitfipnt_3(15)+
    f_2*sitambpnt_3(15)))/(sikmcpnt_3(15)+sidtt_3*(f_1+f_2));
  y1mhvg8[14]+=f_1*sifipnt_3(15)*(sitmpnt_3(15)-sitvgpnt_3(15));
- agmhvg8[58]+=f_1*sifipnt_3(15)/sicpvgpnt_3(15)*sidtt_3;
+ agmhvg8[60]+=f_1*sifipnt_3(15)/sicpvgpnt_3(15)*sidtt_3;
  y1mhl8[14]+=f_1*(kf1-sifipnt_3(15))*(sitmpnt_3(15)-sitlpnt_3(15));
- agmhl8[64]+=f_1*(kf1-sifipnt_3(15))/sicplpnt_3(15)*sidtt_3;
+ agmhl8[66]+=f_1*(kf1-sifipnt_3(15))/sicplpnt_3(15)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10016  Node number: 16 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -262,9 +262,9 @@
  sitmpnt_3(16)=(sikmcpnt_3(16)*sitmpnt_3(16)+sidtt_3*(f_1*sitfipnt_3(16)+
    f_2*sitambpnt_3(16)))/(sikmcpnt_3(16)+sidtt_3*(f_1+f_2));
  y1mhvg8[15]+=f_1*sifipnt_3(16)*(sitmpnt_3(16)-sitvgpnt_3(16));
- agmhvg8[61]+=f_1*sifipnt_3(16)/sicpvgpnt_3(16)*sidtt_3;
+ agmhvg8[63]+=f_1*sifipnt_3(16)/sicpvgpnt_3(16)*sidtt_3;
  y1mhl8[15]+=f_1*(kf1-sifipnt_3(16))*(sitmpnt_3(16)-sitlpnt_3(16));
- agmhl8[67]+=f_1*(kf1-sifipnt_3(16))/sicplpnt_3(16)*sidtt_3;
+ agmhl8[69]+=f_1*(kf1-sifipnt_3(16))/sicplpnt_3(16)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10017  Node number: 17 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -273,9 +273,9 @@
  sitmpnt_3(17)=(sikmcpnt_3(17)*sitmpnt_3(17)+sidtt_3*(f_1*sitfipnt_3(17)+
    f_2*sitambpnt_3(17)))/(sikmcpnt_3(17)+sidtt_3*(f_1+f_2));
  y1mhvg8[16]+=f_1*sifipnt_3(17)*(sitmpnt_3(17)-sitvgpnt_3(17));
- agmhvg8[65]+=f_1*sifipnt_3(17)/sicpvgpnt_3(17)*sidtt_3;
+ agmhvg8[67]+=f_1*sifipnt_3(17)/sicpvgpnt_3(17)*sidtt_3;
  y1mhl8[16]+=f_1*(kf1-sifipnt_3(17))*(sitmpnt_3(17)-sitlpnt_3(17));
- agmhl8[71]+=f_1*(kf1-sifipnt_3(17))/sicplpnt_3(17)*sidtt_3;
+ agmhl8[73]+=f_1*(kf1-sifipnt_3(17))/sicplpnt_3(17)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10018  Node number: 18 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -284,9 +284,9 @@
  sitmpnt_3(18)=(sikmcpnt_3(18)*sitmpnt_3(18)+sidtt_3*(f_1*sitfipnt_3(18)+
    f_2*sitambpnt_3(18)))/(sikmcpnt_3(18)+sidtt_3*(f_1+f_2));
  y1mhvg8[17]+=f_1*sifipnt_3(18)*(sitmpnt_3(18)-sitvgpnt_3(18));
- agmhvg8[71]+=f_1*sifipnt_3(18)/sicpvgpnt_3(18)*sidtt_3;
+ agmhvg8[73]+=f_1*sifipnt_3(18)/sicpvgpnt_3(18)*sidtt_3;
  y1mhl8[17]+=f_1*(kf1-sifipnt_3(18))*(sitmpnt_3(18)-sitlpnt_3(18));
- agmhl8[77]+=f_1*(kf1-sifipnt_3(18))/sicplpnt_3(18)*sidtt_3;
+ agmhl8[79]+=f_1*(kf1-sifipnt_3(18))/sicplpnt_3(18)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10019  Node number: 19 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -295,9 +295,9 @@
  sitmpnt_3(19)=(sikmcpnt_3(19)*sitmpnt_3(19)+sidtt_3*(f_1*sitfipnt_3(19)+
    f_2*sitambpnt_3(19)))/(sikmcpnt_3(19)+sidtt_3*(f_1+f_2));
  y1mhvg8[18]+=f_1*sifipnt_3(19)*(sitmpnt_3(19)-sitvgpnt_3(19));
- agmhvg8[74]+=f_1*sifipnt_3(19)/sicpvgpnt_3(19)*sidtt_3;
+ agmhvg8[76]+=f_1*sifipnt_3(19)/sicpvgpnt_3(19)*sidtt_3;
  y1mhl8[18]+=f_1*(kf1-sifipnt_3(19))*(sitmpnt_3(19)-sitlpnt_3(19));
- agmhl8[80]+=f_1*(kf1-sifipnt_3(19))/sicplpnt_3(19)*sidtt_3;
+ agmhl8[82]+=f_1*(kf1-sifipnt_3(19))/sicplpnt_3(19)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10020  Node number: 20 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -306,9 +306,9 @@
  sitmpnt_3(20)=(sikmcpnt_3(20)*sitmpnt_3(20)+sidtt_3*(f_1*sitfipnt_3(20)+
    f_2*sitambpnt_3(20)))/(sikmcpnt_3(20)+sidtt_3*(f_1+f_2));
  y1mhvg8[19]+=f_1*sifipnt_3(20)*(sitmpnt_3(20)-sitvgpnt_3(20));
- agmhvg8[79]+=f_1*sifipnt_3(20)/sicpvgpnt_3(20)*sidtt_3;
+ agmhvg8[81]+=f_1*sifipnt_3(20)/sicpvgpnt_3(20)*sidtt_3;
  y1mhl8[19]+=f_1*(kf1-sifipnt_3(20))*(sitmpnt_3(20)-sitlpnt_3(20));
- agmhl8[85]+=f_1*(kf1-sifipnt_3(20))/sicplpnt_3(20)*sidtt_3;
+ agmhl8[87]+=f_1*(kf1-sifipnt_3(20))/sicplpnt_3(20)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10021  Node number: 21 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -317,9 +317,9 @@
  sitmpnt_3(21)=(sikmcpnt_3(21)*sitmpnt_3(21)+sidtt_3*(f_1*sitfipnt_3(21)+
    f_2*sitambpnt_3(21)))/(sikmcpnt_3(21)+sidtt_3*(f_1+f_2));
  y1mhvg8[20]+=f_1*sifipnt_3(21)*(sitmpnt_3(21)-sitvgpnt_3(21));
- agmhvg8[82]+=f_1*sifipnt_3(21)/sicpvgpnt_3(21)*sidtt_3;
+ agmhvg8[84]+=f_1*sifipnt_3(21)/sicpvgpnt_3(21)*sidtt_3;
  y1mhl8[20]+=f_1*(kf1-sifipnt_3(21))*(sitmpnt_3(21)-sitlpnt_3(21));
- agmhl8[88]+=f_1*(kf1-sifipnt_3(21))/sicplpnt_3(21)*sidtt_3;
+ agmhl8[90]+=f_1*(kf1-sifipnt_3(21))/sicplpnt_3(21)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10022  Node number: 22 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -328,9 +328,9 @@
  sitmpnt_3(22)=(sikmcpnt_3(22)*sitmpnt_3(22)+sidtt_3*(f_1*sitfipnt_3(22)+
    f_2*sitambpnt_3(22)))/(sikmcpnt_3(22)+sidtt_3*(f_1+f_2));
  y1mhvg8[21]+=f_1*sifipnt_3(22)*(sitmpnt_3(22)-sitvgpnt_3(22));
- agmhvg8[84]+=f_1*sifipnt_3(22)/sicpvgpnt_3(22)*sidtt_3;
+ agmhvg8[86]+=f_1*sifipnt_3(22)/sicpvgpnt_3(22)*sidtt_3;
  y1mhl8[21]+=f_1*(kf1-sifipnt_3(22))*(sitmpnt_3(22)-sitlpnt_3(22));
- agmhl8[90]+=f_1*(kf1-sifipnt_3(22))/sicplpnt_3(22)*sidtt_3;
+ agmhl8[92]+=f_1*(kf1-sifipnt_3(22))/sicplpnt_3(22)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10023  Node number: 23 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -339,9 +339,9 @@
  sitmpnt_3(23)=(sikmcpnt_3(23)*sitmpnt_3(23)+sidtt_3*(f_1*sitfipnt_3(23)+
    f_2*sitambpnt_3(23)))/(sikmcpnt_3(23)+sidtt_3*(f_1+f_2));
  y1mhvg8[22]+=f_1*sifipnt_3(23)*(sitmpnt_3(23)-sitvgpnt_3(23));
- agmhvg8[87]+=f_1*sifipnt_3(23)/sicpvgpnt_3(23)*sidtt_3;
+ agmhvg8[89]+=f_1*sifipnt_3(23)/sicpvgpnt_3(23)*sidtt_3;
  y1mhl8[22]+=f_1*(kf1-sifipnt_3(23))*(sitmpnt_3(23)-sitlpnt_3(23));
- agmhl8[93]+=f_1*(kf1-sifipnt_3(23))/sicplpnt_3(23)*sidtt_3;
+ agmhl8[95]+=f_1*(kf1-sifipnt_3(23))/sicplpnt_3(23)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10024  Node number: 24 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -350,9 +350,9 @@
  sitmpnt_3(24)=(sikmcpnt_3(24)*sitmpnt_3(24)+sidtt_3*(f_1*sitfipnt_3(24)+
    f_2*sitambpnt_3(24)))/(sikmcpnt_3(24)+sidtt_3*(f_1+f_2));
  y1mhvg8[23]+=f_1*sifipnt_3(24)*(sitmpnt_3(24)-sitvgpnt_3(24));
- agmhvg8[92]+=f_1*sifipnt_3(24)/sicpvgpnt_3(24)*sidtt_3;
+ agmhvg8[94]+=f_1*sifipnt_3(24)/sicpvgpnt_3(24)*sidtt_3;
  y1mhl8[23]+=f_1*(kf1-sifipnt_3(24))*(sitmpnt_3(24)-sitlpnt_3(24));
- agmhl8[98]+=f_1*(kf1-sifipnt_3(24))/sicplpnt_3(24)*sidtt_3;
+ agmhl8[100]+=f_1*(kf1-sifipnt_3(24))/sicplpnt_3(24)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10025  Node number: 25 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -361,9 +361,9 @@
  sitmpnt_3(25)=(sikmcpnt_3(25)*sitmpnt_3(25)+sidtt_3*(f_1*sitfipnt_3(25)+
    f_2*sitambpnt_3(25)))/(sikmcpnt_3(25)+sidtt_3*(f_1+f_2));
  y1mhvg8[24]+=f_1*sifipnt_3(25)*(sitmpnt_3(25)-sitvgpnt_3(25));
- agmhvg8[94]+=f_1*sifipnt_3(25)/sicpvgpnt_3(25)*sidtt_3;
+ agmhvg8[96]+=f_1*sifipnt_3(25)/sicpvgpnt_3(25)*sidtt_3;
  y1mhl8[24]+=f_1*(kf1-sifipnt_3(25))*(sitmpnt_3(25)-sitlpnt_3(25));
- agmhl8[100]+=f_1*(kf1-sifipnt_3(25))/sicplpnt_3(25)*sidtt_3;
+ agmhl8[102]+=f_1*(kf1-sifipnt_3(25))/sicplpnt_3(25)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10026  Node number: 26 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -372,9 +372,9 @@
  sitmpnt_3(26)=(sikmcpnt_3(26)*sitmpnt_3(26)+sidtt_3*(f_1*sitfipnt_3(26)+
    f_2*sitambpnt_3(26)))/(sikmcpnt_3(26)+sidtt_3*(f_1+f_2));
  y1mhvg8[25]+=f_1*sifipnt_3(26)*(sitmpnt_3(26)-sitvgpnt_3(26));
- agmhvg8[98]+=f_1*sifipnt_3(26)/sicpvgpnt_3(26)*sidtt_3;
+ agmhvg8[100]+=f_1*sifipnt_3(26)/sicpvgpnt_3(26)*sidtt_3;
  y1mhl8[25]+=f_1*(kf1-sifipnt_3(26))*(sitmpnt_3(26)-sitlpnt_3(26));
- agmhl8[104]+=f_1*(kf1-sifipnt_3(26))/sicplpnt_3(26)*sidtt_3;
+ agmhl8[106]+=f_1*(kf1-sifipnt_3(26))/sicplpnt_3(26)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10027  Node number: 27 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -383,9 +383,9 @@
  sitmpnt_3(27)=(sikmcpnt_3(27)*sitmpnt_3(27)+sidtt_3*(f_1*sitfipnt_3(27)+
    f_2*sitambpnt_3(27)))/(sikmcpnt_3(27)+sidtt_3*(f_1+f_2));
  y1mhvg8[26]+=f_1*sifipnt_3(27)*(sitmpnt_3(27)-sitvgpnt_3(27));
- agmhvg8[103]+=f_1*sifipnt_3(27)/sicpvgpnt_3(27)*sidtt_3;
+ agmhvg8[105]+=f_1*sifipnt_3(27)/sicpvgpnt_3(27)*sidtt_3;
  y1mhl8[26]+=f_1*(kf1-sifipnt_3(27))*(sitmpnt_3(27)-sitlpnt_3(27));
- agmhl8[109]+=f_1*(kf1-sifipnt_3(27))/sicplpnt_3(27)*sidtt_3;
+ agmhl8[111]+=f_1*(kf1-sifipnt_3(27))/sicplpnt_3(27)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10028  Node number: 28 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -394,9 +394,9 @@
  sitmpnt_3(28)=(sikmcpnt_3(28)*sitmpnt_3(28)+sidtt_3*(f_1*sitfipnt_3(28)+
    f_2*sitambpnt_3(28)))/(sikmcpnt_3(28)+sidtt_3*(f_1+f_2));
  y1mhvg8[27]+=f_1*sifipnt_3(28)*(sitmpnt_3(28)-sitvgpnt_3(28));
- agmhvg8[107]+=f_1*sifipnt_3(28)/sicpvgpnt_3(28)*sidtt_3;
+ agmhvg8[109]+=f_1*sifipnt_3(28)/sicpvgpnt_3(28)*sidtt_3;
  y1mhl8[27]+=f_1*(kf1-sifipnt_3(28))*(sitmpnt_3(28)-sitlpnt_3(28));
- agmhl8[113]+=f_1*(kf1-sifipnt_3(28))/sicplpnt_3(28)*sidtt_3;
+ agmhl8[115]+=f_1*(kf1-sifipnt_3(28))/sicplpnt_3(28)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10029  Node number: 29 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -405,9 +405,9 @@
  sitmpnt_3(29)=(sikmcpnt_3(29)*sitmpnt_3(29)+sidtt_3*(f_1*sitfipnt_3(29)+
    f_2*sitambpnt_3(29)))/(sikmcpnt_3(29)+sidtt_3*(f_1+f_2));
  y1mhvg8[28]+=f_1*sifipnt_3(29)*(sitmpnt_3(29)-sitvgpnt_3(29));
- agmhvg8[110]+=f_1*sifipnt_3(29)/sicpvgpnt_3(29)*sidtt_3;
+ agmhvg8[112]+=f_1*sifipnt_3(29)/sicpvgpnt_3(29)*sidtt_3;
  y1mhl8[28]+=f_1*(kf1-sifipnt_3(29))*(sitmpnt_3(29)-sitlpnt_3(29));
- agmhl8[116]+=f_1*(kf1-sifipnt_3(29))/sicplpnt_3(29)*sidtt_3;
+ agmhl8[118]+=f_1*(kf1-sifipnt_3(29))/sicplpnt_3(29)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10030  Node number: 30 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -416,9 +416,9 @@
  sitmpnt_3(30)=(sikmcpnt_3(30)*sitmpnt_3(30)+sidtt_3*(f_1*sitfipnt_3(30)+
    f_2*sitambpnt_3(30)))/(sikmcpnt_3(30)+sidtt_3*(f_1+f_2));
  y1mhvg8[29]+=f_1*sifipnt_3(30)*(sitmpnt_3(30)-sitvgpnt_3(30));
- agmhvg8[113]+=f_1*sifipnt_3(30)/sicpvgpnt_3(30)*sidtt_3;
+ agmhvg8[115]+=f_1*sifipnt_3(30)/sicpvgpnt_3(30)*sidtt_3;
  y1mhl8[29]+=f_1*(kf1-sifipnt_3(30))*(sitmpnt_3(30)-sitlpnt_3(30));
- agmhl8[119]+=f_1*(kf1-sifipnt_3(30))/sicplpnt_3(30)*sidtt_3;
+ agmhl8[121]+=f_1*(kf1-sifipnt_3(30))/sicplpnt_3(30)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10031  Node number: 31 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -427,9 +427,9 @@
  sitmpnt_3(31)=(sikmcpnt_3(31)*sitmpnt_3(31)+sidtt_3*(f_1*sitfipnt_3(31)+
    f_2*sitambpnt_3(31)))/(sikmcpnt_3(31)+sidtt_3*(f_1+f_2));
  y1mhvg8[30]+=f_1*sifipnt_3(31)*(sitmpnt_3(31)-sitvgpnt_3(31));
- agmhvg8[116]+=f_1*sifipnt_3(31)/sicpvgpnt_3(31)*sidtt_3;
+ agmhvg8[118]+=f_1*sifipnt_3(31)/sicpvgpnt_3(31)*sidtt_3;
  y1mhl8[30]+=f_1*(kf1-sifipnt_3(31))*(sitmpnt_3(31)-sitlpnt_3(31));
- agmhl8[122]+=f_1*(kf1-sifipnt_3(31))/sicplpnt_3(31)*sidtt_3;
+ agmhl8[124]+=f_1*(kf1-sifipnt_3(31))/sicplpnt_3(31)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10032  Node number: 32 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -438,9 +438,9 @@
  sitmpnt_3(32)=(sikmcpnt_3(32)*sitmpnt_3(32)+sidtt_3*(f_1*sitfipnt_3(32)+
    f_2*sitambpnt_3(32)))/(sikmcpnt_3(32)+sidtt_3*(f_1+f_2));
  y1mhvg8[31]+=f_1*sifipnt_3(32)*(sitmpnt_3(32)-sitvgpnt_3(32));
- agmhvg8[118]+=f_1*sifipnt_3(32)/sicpvgpnt_3(32)*sidtt_3;
+ agmhvg8[120]+=f_1*sifipnt_3(32)/sicpvgpnt_3(32)*sidtt_3;
  y1mhl8[31]+=f_1*(kf1-sifipnt_3(32))*(sitmpnt_3(32)-sitlpnt_3(32));
- agmhl8[124]+=f_1*(kf1-sifipnt_3(32))/sicplpnt_3(32)*sidtt_3;
+ agmhl8[126]+=f_1*(kf1-sifipnt_3(32))/sicplpnt_3(32)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10033  Node number: 33 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -449,9 +449,9 @@
  sitmpnt_3(33)=(sikmcpnt_3(33)*sitmpnt_3(33)+sidtt_3*(f_1*sitfipnt_3(33)+
    f_2*sitambpnt_3(33)))/(sikmcpnt_3(33)+sidtt_3*(f_1+f_2));
  y1mhvg8[32]+=f_1*sifipnt_3(33)*(sitmpnt_3(33)-sitvgpnt_3(33));
- agmhvg8[120]+=f_1*sifipnt_3(33)/sicpvgpnt_3(33)*sidtt_3;
+ agmhvg8[122]+=f_1*sifipnt_3(33)/sicpvgpnt_3(33)*sidtt_3;
  y1mhl8[32]+=f_1*(kf1-sifipnt_3(33))*(sitmpnt_3(33)-sitlpnt_3(33));
- agmhl8[126]+=f_1*(kf1-sifipnt_3(33))/sicplpnt_3(33)*sidtt_3;
+ agmhl8[128]+=f_1*(kf1-sifipnt_3(33))/sicplpnt_3(33)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10034  Node number: 34 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -460,9 +460,9 @@
  sitmpnt_3(34)=(sikmcpnt_3(34)*sitmpnt_3(34)+sidtt_3*(f_1*sitfipnt_3(34)+
    f_2*sitambpnt_3(34)))/(sikmcpnt_3(34)+sidtt_3*(f_1+f_2));
  y1mhvg8[33]+=f_1*sifipnt_3(34)*(sitmpnt_3(34)-sitvgpnt_3(34));
- agmhvg8[121]+=f_1*sifipnt_3(34)/sicpvgpnt_3(34)*sidtt_3;
+ agmhvg8[123]+=f_1*sifipnt_3(34)/sicpvgpnt_3(34)*sidtt_3;
  y1mhl8[33]+=f_1*(kf1-sifipnt_3(34))*(sitmpnt_3(34)-sitlpnt_3(34));
- agmhl8[127]+=f_1*(kf1-sifipnt_3(34))/sicplpnt_3(34)*sidtt_3;
+ agmhl8[129]+=f_1*(kf1-sifipnt_3(34))/sicplpnt_3(34)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10035  Node number: 35 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -471,9 +471,9 @@
  sitmpnt_3(35)=(sikmcpnt_3(35)*sitmpnt_3(35)+sidtt_3*(f_1*sitfipnt_3(35)+
    f_2*sitambpnt_3(35)))/(sikmcpnt_3(35)+sidtt_3*(f_1+f_2));
  y1mhvg8[34]+=f_1*sifipnt_3(35)*(sitmpnt_3(35)-sitvgpnt_3(35));
- agmhvg8[125]+=f_1*sifipnt_3(35)/sicpvgpnt_3(35)*sidtt_3;
+ agmhvg8[127]+=f_1*sifipnt_3(35)/sicpvgpnt_3(35)*sidtt_3;
  y1mhl8[34]+=f_1*(kf1-sifipnt_3(35))*(sitmpnt_3(35)-sitlpnt_3(35));
- agmhl8[131]+=f_1*(kf1-sifipnt_3(35))/sicplpnt_3(35)*sidtt_3;
+ agmhl8[133]+=f_1*(kf1-sifipnt_3(35))/sicplpnt_3(35)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10036  Node number: 36 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -482,9 +482,9 @@
  sitmpnt_3(36)=(sikmcpnt_3(36)*sitmpnt_3(36)+sidtt_3*(f_1*sitfipnt_3(36)+
    f_2*sitambpnt_3(36)))/(sikmcpnt_3(36)+sidtt_3*(f_1+f_2));
  y1mhvg8[35]+=f_1*sifipnt_3(36)*(sitmpnt_3(36)-sitvgpnt_3(36));
- agmhvg8[128]+=f_1*sifipnt_3(36)/sicpvgpnt_3(36)*sidtt_3;
+ agmhvg8[130]+=f_1*sifipnt_3(36)/sicpvgpnt_3(36)*sidtt_3;
  y1mhl8[35]+=f_1*(kf1-sifipnt_3(36))*(sitmpnt_3(36)-sitlpnt_3(36));
- agmhl8[134]+=f_1*(kf1-sifipnt_3(36))/sicplpnt_3(36)*sidtt_3;
+ agmhl8[136]+=f_1*(kf1-sifipnt_3(36))/sicplpnt_3(36)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10037  Node number: 37 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -493,9 +493,9 @@
  sitmpnt_3(37)=(sikmcpnt_3(37)*sitmpnt_3(37)+sidtt_3*(f_1*sitfipnt_3(37)+
    f_2*sitambpnt_3(37)))/(sikmcpnt_3(37)+sidtt_3*(f_1+f_2));
  y1mhvg8[36]+=f_1*sifipnt_3(37)*(sitmpnt_3(37)-sitvgpnt_3(37));
- agmhvg8[132]+=f_1*sifipnt_3(37)/sicpvgpnt_3(37)*sidtt_3;
+ agmhvg8[134]+=f_1*sifipnt_3(37)/sicpvgpnt_3(37)*sidtt_3;
  y1mhl8[36]+=f_1*(kf1-sifipnt_3(37))*(sitmpnt_3(37)-sitlpnt_3(37));
- agmhl8[138]+=f_1*(kf1-sifipnt_3(37))/sicplpnt_3(37)*sidtt_3;
+ agmhl8[140]+=f_1*(kf1-sifipnt_3(37))/sicplpnt_3(37)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10038  Node number: 38 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -504,9 +504,9 @@
  sitmpnt_3(38)=(sikmcpnt_3(38)*sitmpnt_3(38)+sidtt_3*(f_1*sitfipnt_3(38)+
    f_2*sitambpnt_3(38)))/(sikmcpnt_3(38)+sidtt_3*(f_1+f_2));
  y1mhvg8[37]+=f_1*sifipnt_3(38)*(sitmpnt_3(38)-sitvgpnt_3(38));
- agmhvg8[136]+=f_1*sifipnt_3(38)/sicpvgpnt_3(38)*sidtt_3;
+ agmhvg8[138]+=f_1*sifipnt_3(38)/sicpvgpnt_3(38)*sidtt_3;
  y1mhl8[37]+=f_1*(kf1-sifipnt_3(38))*(sitmpnt_3(38)-sitlpnt_3(38));
- agmhl8[142]+=f_1*(kf1-sifipnt_3(38))/sicplpnt_3(38)*sidtt_3;
+ agmhl8[144]+=f_1*(kf1-sifipnt_3(38))/sicplpnt_3(38)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10039  Node number: 39 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -515,9 +515,9 @@
  sitmpnt_3(39)=(sikmcpnt_3(39)*sitmpnt_3(39)+sidtt_3*(f_1*sitfipnt_3(39)+
    f_2*sitambpnt_3(39)))/(sikmcpnt_3(39)+sidtt_3*(f_1+f_2));
  y1mhvg8[38]+=f_1*sifipnt_3(39)*(sitmpnt_3(39)-sitvgpnt_3(39));
- agmhvg8[140]+=f_1*sifipnt_3(39)/sicpvgpnt_3(39)*sidtt_3;
+ agmhvg8[142]+=f_1*sifipnt_3(39)/sicpvgpnt_3(39)*sidtt_3;
  y1mhl8[38]+=f_1*(kf1-sifipnt_3(39))*(sitmpnt_3(39)-sitlpnt_3(39));
- agmhl8[146]+=f_1*(kf1-sifipnt_3(39))/sicplpnt_3(39)*sidtt_3;
+ agmhl8[148]+=f_1*(kf1-sifipnt_3(39))/sicplpnt_3(39)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10040  Node number: 40 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -526,9 +526,9 @@
  sitmpnt_3(40)=(sikmcpnt_3(40)*sitmpnt_3(40)+sidtt_3*(f_1*sitfipnt_3(40)+
    f_2*sitambpnt_3(40)))/(sikmcpnt_3(40)+sidtt_3*(f_1+f_2));
  y1mhvg8[39]+=f_1*sifipnt_3(40)*(sitmpnt_3(40)-sitvgpnt_3(40));
- agmhvg8[143]+=f_1*sifipnt_3(40)/sicpvgpnt_3(40)*sidtt_3;
+ agmhvg8[145]+=f_1*sifipnt_3(40)/sicpvgpnt_3(40)*sidtt_3;
  y1mhl8[39]+=f_1*(kf1-sifipnt_3(40))*(sitmpnt_3(40)-sitlpnt_3(40));
- agmhl8[149]+=f_1*(kf1-sifipnt_3(40))/sicplpnt_3(40)*sidtt_3;
+ agmhl8[151]+=f_1*(kf1-sifipnt_3(40))/sicplpnt_3(40)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10041  Node number: 41 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -537,9 +537,9 @@
  sitmpnt_3(41)=(sikmcpnt_3(41)*sitmpnt_3(41)+sidtt_3*(f_1*sitfipnt_3(41)+
    f_2*sitambpnt_3(41)))/(sikmcpnt_3(41)+sidtt_3*(f_1+f_2));
  y1mhvg8[40]+=f_1*sifipnt_3(41)*(sitmpnt_3(41)-sitvgpnt_3(41));
- agmhvg8[147]+=f_1*sifipnt_3(41)/sicpvgpnt_3(41)*sidtt_3;
+ agmhvg8[149]+=f_1*sifipnt_3(41)/sicpvgpnt_3(41)*sidtt_3;
  y1mhl8[40]+=f_1*(kf1-sifipnt_3(41))*(sitmpnt_3(41)-sitlpnt_3(41));
- agmhl8[153]+=f_1*(kf1-sifipnt_3(41))/sicplpnt_3(41)*sidtt_3;
+ agmhl8[155]+=f_1*(kf1-sifipnt_3(41))/sicplpnt_3(41)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10042  Node number: 42 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -548,9 +548,9 @@
  sitmpnt_3(42)=(sikmcpnt_3(42)*sitmpnt_3(42)+sidtt_3*(f_1*sitfipnt_3(42)+
    f_2*sitambpnt_3(42)))/(sikmcpnt_3(42)+sidtt_3*(f_1+f_2));
  y1mhvg8[41]+=f_1*sifipnt_3(42)*(sitmpnt_3(42)-sitvgpnt_3(42));
- agmhvg8[149]+=f_1*sifipnt_3(42)/sicpvgpnt_3(42)*sidtt_3;
+ agmhvg8[151]+=f_1*sifipnt_3(42)/sicpvgpnt_3(42)*sidtt_3;
  y1mhl8[41]+=f_1*(kf1-sifipnt_3(42))*(sitmpnt_3(42)-sitlpnt_3(42));
- agmhl8[155]+=f_1*(kf1-sifipnt_3(42))/sicplpnt_3(42)*sidtt_3;
+ agmhl8[157]+=f_1*(kf1-sifipnt_3(42))/sicplpnt_3(42)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10043  Node number: 43 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -559,9 +559,9 @@
  sitmpnt_3(43)=(sikmcpnt_3(43)*sitmpnt_3(43)+sidtt_3*(f_1*sitfipnt_3(43)+
    f_2*sitambpnt_3(43)))/(sikmcpnt_3(43)+sidtt_3*(f_1+f_2));
  y1mhvg8[42]+=f_1*sifipnt_3(43)*(sitmpnt_3(43)-sitvgpnt_3(43));
- agmhvg8[154]+=f_1*sifipnt_3(43)/sicpvgpnt_3(43)*sidtt_3;
+ agmhvg8[156]+=f_1*sifipnt_3(43)/sicpvgpnt_3(43)*sidtt_3;
  y1mhl8[42]+=f_1*(kf1-sifipnt_3(43))*(sitmpnt_3(43)-sitlpnt_3(43));
- agmhl8[160]+=f_1*(kf1-sifipnt_3(43))/sicplpnt_3(43)*sidtt_3;
+ agmhl8[162]+=f_1*(kf1-sifipnt_3(43))/sicplpnt_3(43)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10044  Node number: 44 (heat to the wall)
  cc    Heat transfer coeff. calculation
@@ -579,9 +579,9 @@
  sitmpnt_3(44)=(sikmcpnt_3(44)*sitmpnt_3(44)+sidtt_3*(f_1*sitfipnt_3(44)+
    f_2*sitambpnt_3(44)))/(sikmcpnt_3(44)+sidtt_3*(f_1+f_2));
  y1mhvg8[43]+=f_1*sifipnt_3(44)*(sitmpnt_3(44)-sitvgpnt_3(44));
- agmhvg8[160]+=f_1*sifipnt_3(44)/sicpvgpnt_3(44)*sidtt_3;
+ agmhvg8[162]+=f_1*sifipnt_3(44)/sicpvgpnt_3(44)*sidtt_3;
  y1mhl8[43]+=f_1*(kf1-sifipnt_3(44))*(sitmpnt_3(44)-sitlpnt_3(44));
- agmhl8[166]+=f_1*(kf1-sifipnt_3(44))/sicplpnt_3(44)*sidtt_3;
+ agmhl8[168]+=f_1*(kf1-sifipnt_3(44))/sicplpnt_3(44)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10045  Node number: 45 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -590,9 +590,9 @@
  sitmpnt_3(45)=(sikmcpnt_3(45)*sitmpnt_3(45)+sidtt_3*(f_1*sitfipnt_3(45)+
    f_2*sitambpnt_3(45)))/(sikmcpnt_3(45)+sidtt_3*(f_1+f_2));
  y1mhvg8[44]+=f_1*sifipnt_3(45)*(sitmpnt_3(45)-sitvgpnt_3(45));
- agmhvg8[162]+=f_1*sifipnt_3(45)/sicpvgpnt_3(45)*sidtt_3;
+ agmhvg8[164]+=f_1*sifipnt_3(45)/sicpvgpnt_3(45)*sidtt_3;
  y1mhl8[44]+=f_1*(kf1-sifipnt_3(45))*(sitmpnt_3(45)-sitlpnt_3(45));
- agmhl8[169]+=f_1*(kf1-sifipnt_3(45))/sicplpnt_3(45)*sidtt_3;
+ agmhl8[171]+=f_1*(kf1-sifipnt_3(45))/sicplpnt_3(45)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10046  Node number: 46 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -601,9 +601,9 @@
  sitmpnt_3(46)=(sikmcpnt_3(46)*sitmpnt_3(46)+sidtt_3*(f_1*sitfipnt_3(46)+
    f_2*sitambpnt_3(46)))/(sikmcpnt_3(46)+sidtt_3*(f_1+f_2));
  y1mhvg8[45]+=f_1*sifipnt_3(46)*(sitmpnt_3(46)-sitvgpnt_3(46));
- agmhvg8[166]+=f_1*sifipnt_3(46)/sicpvgpnt_3(46)*sidtt_3;
+ agmhvg8[168]+=f_1*sifipnt_3(46)/sicpvgpnt_3(46)*sidtt_3;
  y1mhl8[45]+=f_1*(kf1-sifipnt_3(46))*(sitmpnt_3(46)-sitlpnt_3(46));
- agmhl8[173]+=f_1*(kf1-sifipnt_3(46))/sicplpnt_3(46)*sidtt_3;
+ agmhl8[175]+=f_1*(kf1-sifipnt_3(46))/sicplpnt_3(46)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10047  Node number: 47 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -612,9 +612,9 @@
  sitmpnt_3(47)=(sikmcpnt_3(47)*sitmpnt_3(47)+sidtt_3*(f_1*sitfipnt_3(47)+
    f_2*sitambpnt_3(47)))/(sikmcpnt_3(47)+sidtt_3*(f_1+f_2));
  y1mhvg8[46]+=f_1*sifipnt_3(47)*(sitmpnt_3(47)-sitvgpnt_3(47));
- agmhvg8[169]+=f_1*sifipnt_3(47)/sicpvgpnt_3(47)*sidtt_3;
+ agmhvg8[171]+=f_1*sifipnt_3(47)/sicpvgpnt_3(47)*sidtt_3;
  y1mhl8[46]+=f_1*(kf1-sifipnt_3(47))*(sitmpnt_3(47)-sitlpnt_3(47));
- agmhl8[177]+=f_1*(kf1-sifipnt_3(47))/sicplpnt_3(47)*sidtt_3;
+ agmhl8[179]+=f_1*(kf1-sifipnt_3(47))/sicplpnt_3(47)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10048  Node number: 48 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -623,9 +623,9 @@
  sitmpnt_3(48)=(sikmcpnt_3(48)*sitmpnt_3(48)+sidtt_3*(f_1*sitfipnt_3(48)+
    f_2*sitambpnt_3(48)))/(sikmcpnt_3(48)+sidtt_3*(f_1+f_2));
  y1mhvg8[47]+=f_1*sifipnt_3(48)*(sitmpnt_3(48)-sitvgpnt_3(48));
- agmhvg8[171]+=f_1*sifipnt_3(48)/sicpvgpnt_3(48)*sidtt_3;
+ agmhvg8[173]+=f_1*sifipnt_3(48)/sicpvgpnt_3(48)*sidtt_3;
  y1mhl8[47]+=f_1*(kf1-sifipnt_3(48))*(sitmpnt_3(48)-sitlpnt_3(48));
- agmhl8[179]+=f_1*(kf1-sifipnt_3(48))/sicplpnt_3(48)*sidtt_3;
+ agmhl8[181]+=f_1*(kf1-sifipnt_3(48))/sicplpnt_3(48)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10049  Node number: 49 (heat to the wall)
  cc    Heat transfer coeff. calculation
@@ -643,9 +643,9 @@
  sitmpnt_3(49)=(sikmcpnt_3(49)*sitmpnt_3(49)+sidtt_3*(f_1*sitfipnt_3(49)+
    f_2*sitambpnt_3(49)))/(sikmcpnt_3(49)+sidtt_3*(f_1+f_2));
  y1mhvg8[48]+=f_1*sifipnt_3(49)*(sitmpnt_3(49)-sitvgpnt_3(49));
- agmhvg8[173]+=f_1*sifipnt_3(49)/sicpvgpnt_3(49)*sidtt_3;
+ agmhvg8[175]+=f_1*sifipnt_3(49)/sicpvgpnt_3(49)*sidtt_3;
  y1mhl8[48]+=f_1*(kf1-sifipnt_3(49))*(sitmpnt_3(49)-sitlpnt_3(49));
- agmhl8[182]+=f_1*(kf1-sifipnt_3(49))/sicplpnt_3(49)*sidtt_3;
+ agmhl8[184]+=f_1*(kf1-sifipnt_3(49))/sicplpnt_3(49)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10050  Node number: 50 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -654,9 +654,9 @@
  sitmpnt_3(50)=(sikmcpnt_3(50)*sitmpnt_3(50)+sidtt_3*(f_1*sitfipnt_3(50)+
    f_2*sitambpnt_3(50)))/(sikmcpnt_3(50)+sidtt_3*(f_1+f_2));
  y1mhvg8[49]+=f_1*sifipnt_3(50)*(sitmpnt_3(50)-sitvgpnt_3(50));
- agmhvg8[177]+=f_1*sifipnt_3(50)/sicpvgpnt_3(50)*sidtt_3;
+ agmhvg8[179]+=f_1*sifipnt_3(50)/sicpvgpnt_3(50)*sidtt_3;
  y1mhl8[49]+=f_1*(kf1-sifipnt_3(50))*(sitmpnt_3(50)-sitlpnt_3(50));
- agmhl8[186]+=f_1*(kf1-sifipnt_3(50))/sicplpnt_3(50)*sidtt_3;
+ agmhl8[188]+=f_1*(kf1-sifipnt_3(50))/sicplpnt_3(50)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10051  Node number: 51 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -665,9 +665,9 @@
  sitmpnt_3(51)=(sikmcpnt_3(51)*sitmpnt_3(51)+sidtt_3*(f_1*sitfipnt_3(51)+
    f_2*sitambpnt_3(51)))/(sikmcpnt_3(51)+sidtt_3*(f_1+f_2));
  y1mhvg8[50]+=f_1*sifipnt_3(51)*(sitmpnt_3(51)-sitvgpnt_3(51));
- agmhvg8[182]+=f_1*sifipnt_3(51)/sicpvgpnt_3(51)*sidtt_3;
+ agmhvg8[184]+=f_1*sifipnt_3(51)/sicpvgpnt_3(51)*sidtt_3;
  y1mhl8[50]+=f_1*(kf1-sifipnt_3(51))*(sitmpnt_3(51)-sitlpnt_3(51));
- agmhl8[191]+=f_1*(kf1-sifipnt_3(51))/sicplpnt_3(51)*sidtt_3;
+ agmhl8[193]+=f_1*(kf1-sifipnt_3(51))/sicplpnt_3(51)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10052  Node number: 52 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -676,9 +676,9 @@
  sitmpnt_3(52)=(sikmcpnt_3(52)*sitmpnt_3(52)+sidtt_3*(f_1*sitfipnt_3(52)+
    f_2*sitambpnt_3(52)))/(sikmcpnt_3(52)+sidtt_3*(f_1+f_2));
  y1mhvg8[51]+=f_1*sifipnt_3(52)*(sitmpnt_3(52)-sitvgpnt_3(52));
- agmhvg8[186]+=f_1*sifipnt_3(52)/sicpvgpnt_3(52)*sidtt_3;
+ agmhvg8[188]+=f_1*sifipnt_3(52)/sicpvgpnt_3(52)*sidtt_3;
  y1mhl8[51]+=f_1*(kf1-sifipnt_3(52))*(sitmpnt_3(52)-sitlpnt_3(52));
- agmhl8[195]+=f_1*(kf1-sifipnt_3(52))/sicplpnt_3(52)*sidtt_3;
+ agmhl8[197]+=f_1*(kf1-sifipnt_3(52))/sicplpnt_3(52)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10053  Node number: 53 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -687,9 +687,9 @@
  sitmpnt_3(53)=(sikmcpnt_3(53)*sitmpnt_3(53)+sidtt_3*(f_1*sitfipnt_3(53)+
    f_2*sitambpnt_3(53)))/(sikmcpnt_3(53)+sidtt_3*(f_1+f_2));
  y1mhvg8[52]+=f_1*sifipnt_3(53)*(sitmpnt_3(53)-sitvgpnt_3(53));
- agmhvg8[189]+=f_1*sifipnt_3(53)/sicpvgpnt_3(53)*sidtt_3;
+ agmhvg8[191]+=f_1*sifipnt_3(53)/sicpvgpnt_3(53)*sidtt_3;
  y1mhl8[52]+=f_1*(kf1-sifipnt_3(53))*(sitmpnt_3(53)-sitlpnt_3(53));
- agmhl8[198]+=f_1*(kf1-sifipnt_3(53))/sicplpnt_3(53)*sidtt_3;
+ agmhl8[200]+=f_1*(kf1-sifipnt_3(53))/sicplpnt_3(53)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10054  Node number: 54 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -698,9 +698,9 @@
  sitmpnt_3(54)=(sikmcpnt_3(54)*sitmpnt_3(54)+sidtt_3*(f_1*sitfipnt_3(54)+
    f_2*sitambpnt_3(54)))/(sikmcpnt_3(54)+sidtt_3*(f_1+f_2));
  y1mhvg8[53]+=f_1*sifipnt_3(54)*(sitmpnt_3(54)-sitvgpnt_3(54));
- agmhvg8[191]+=f_1*sifipnt_3(54)/sicpvgpnt_3(54)*sidtt_3;
+ agmhvg8[193]+=f_1*sifipnt_3(54)/sicpvgpnt_3(54)*sidtt_3;
  y1mhl8[53]+=f_1*(kf1-sifipnt_3(54))*(sitmpnt_3(54)-sitlpnt_3(54));
- agmhl8[200]+=f_1*(kf1-sifipnt_3(54))/sicplpnt_3(54)*sidtt_3;
+ agmhl8[202]+=f_1*(kf1-sifipnt_3(54))/sicplpnt_3(54)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10055  Node number: 55 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -709,9 +709,9 @@
  sitmpnt_3(55)=(sikmcpnt_3(55)*sitmpnt_3(55)+sidtt_3*(f_1*sitfipnt_3(55)+
    f_2*sitambpnt_3(55)))/(sikmcpnt_3(55)+sidtt_3*(f_1+f_2));
  y1mhvg8[54]+=f_1*sifipnt_3(55)*(sitmpnt_3(55)-sitvgpnt_3(55));
- agmhvg8[195]+=f_1*sifipnt_3(55)/sicpvgpnt_3(55)*sidtt_3;
+ agmhvg8[197]+=f_1*sifipnt_3(55)/sicpvgpnt_3(55)*sidtt_3;
  y1mhl8[54]+=f_1*(kf1-sifipnt_3(55))*(sitmpnt_3(55)-sitlpnt_3(55));
- agmhl8[204]+=f_1*(kf1-sifipnt_3(55))/sicplpnt_3(55)*sidtt_3;
+ agmhl8[206]+=f_1*(kf1-sifipnt_3(55))/sicplpnt_3(55)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10056  Node number: 56 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -720,9 +720,9 @@
  sitmpnt_3(56)=(sikmcpnt_3(56)*sitmpnt_3(56)+sidtt_3*(f_1*sitfipnt_3(56)+
    f_2*sitambpnt_3(56)))/(sikmcpnt_3(56)+sidtt_3*(f_1+f_2));
  y1mhvg8[55]+=f_1*sifipnt_3(56)*(sitmpnt_3(56)-sitvgpnt_3(56));
- agmhvg8[198]+=f_1*sifipnt_3(56)/sicpvgpnt_3(56)*sidtt_3;
+ agmhvg8[200]+=f_1*sifipnt_3(56)/sicpvgpnt_3(56)*sidtt_3;
  y1mhl8[55]+=f_1*(kf1-sifipnt_3(56))*(sitmpnt_3(56)-sitlpnt_3(56));
- agmhl8[207]+=f_1*(kf1-sifipnt_3(56))/sicplpnt_3(56)*sidtt_3;
+ agmhl8[209]+=f_1*(kf1-sifipnt_3(56))/sicplpnt_3(56)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10057  Node number: 57 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -731,9 +731,9 @@
  sitmpnt_3(57)=(sikmcpnt_3(57)*sitmpnt_3(57)+sidtt_3*(f_1*sitfipnt_3(57)+
    f_2*sitambpnt_3(57)))/(sikmcpnt_3(57)+sidtt_3*(f_1+f_2));
  y1mhvg8[56]+=f_1*sifipnt_3(57)*(sitmpnt_3(57)-sitvgpnt_3(57));
- agmhvg8[203]+=f_1*sifipnt_3(57)/sicpvgpnt_3(57)*sidtt_3;
+ agmhvg8[205]+=f_1*sifipnt_3(57)/sicpvgpnt_3(57)*sidtt_3;
  y1mhl8[56]+=f_1*(kf1-sifipnt_3(57))*(sitmpnt_3(57)-sitlpnt_3(57));
- agmhl8[212]+=f_1*(kf1-sifipnt_3(57))/sicplpnt_3(57)*sidtt_3;
+ agmhl8[214]+=f_1*(kf1-sifipnt_3(57))/sicplpnt_3(57)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10058  Node number: 58 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -742,9 +742,9 @@
  sitmpnt_3(58)=(sikmcpnt_3(58)*sitmpnt_3(58)+sidtt_3*(f_1*sitfipnt_3(58)+
    f_2*sitambpnt_3(58)))/(sikmcpnt_3(58)+sidtt_3*(f_1+f_2));
  y1mhvg8[57]+=f_1*sifipnt_3(58)*(sitmpnt_3(58)-sitvgpnt_3(58));
- agmhvg8[206]+=f_1*sifipnt_3(58)/sicpvgpnt_3(58)*sidtt_3;
+ agmhvg8[208]+=f_1*sifipnt_3(58)/sicpvgpnt_3(58)*sidtt_3;
  y1mhl8[57]+=f_1*(kf1-sifipnt_3(58))*(sitmpnt_3(58)-sitlpnt_3(58));
- agmhl8[215]+=f_1*(kf1-sifipnt_3(58))/sicplpnt_3(58)*sidtt_3;
+ agmhl8[217]+=f_1*(kf1-sifipnt_3(58))/sicplpnt_3(58)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10059  Node number: 59 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -753,9 +753,9 @@
  sitmpnt_3(59)=(sikmcpnt_3(59)*sitmpnt_3(59)+sidtt_3*(f_1*sitfipnt_3(59)+
    f_2*sitambpnt_3(59)))/(sikmcpnt_3(59)+sidtt_3*(f_1+f_2));
  y1mhvg8[58]+=f_1*sifipnt_3(59)*(sitmpnt_3(59)-sitvgpnt_3(59));
- agmhvg8[208]+=f_1*sifipnt_3(59)/sicpvgpnt_3(59)*sidtt_3;
+ agmhvg8[210]+=f_1*sifipnt_3(59)/sicpvgpnt_3(59)*sidtt_3;
  y1mhl8[58]+=f_1*(kf1-sifipnt_3(59))*(sitmpnt_3(59)-sitlpnt_3(59));
- agmhl8[217]+=f_1*(kf1-sifipnt_3(59))/sicplpnt_3(59)*sidtt_3;
+ agmhl8[219]+=f_1*(kf1-sifipnt_3(59))/sicplpnt_3(59)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10060  Node number: 60 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -764,9 +764,9 @@
  sitmpnt_3(60)=(sikmcpnt_3(60)*sitmpnt_3(60)+sidtt_3*(f_1*sitfipnt_3(60)+
    f_2*sitambpnt_3(60)))/(sikmcpnt_3(60)+sidtt_3*(f_1+f_2));
  y1mhvg8[59]+=f_1*sifipnt_3(60)*(sitmpnt_3(60)-sitvgpnt_3(60));
- agmhvg8[213]+=f_1*sifipnt_3(60)/sicpvgpnt_3(60)*sidtt_3;
+ agmhvg8[215]+=f_1*sifipnt_3(60)/sicpvgpnt_3(60)*sidtt_3;
  y1mhl8[59]+=f_1*(kf1-sifipnt_3(60))*(sitmpnt_3(60)-sitlpnt_3(60));
- agmhl8[222]+=f_1*(kf1-sifipnt_3(60))/sicplpnt_3(60)*sidtt_3;
+ agmhl8[224]+=f_1*(kf1-sifipnt_3(60))/sicplpnt_3(60)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10061  Node number: 61 (heat to the wall)
  cc    Heat transfer coeff. calculation
@@ -784,9 +784,9 @@
  sitmpnt_3(61)=(sikmcpnt_3(61)*sitmpnt_3(61)+sidtt_3*(f_1*sitfipnt_3(61)+
    f_2*sitambpnt_3(61)))/(sikmcpnt_3(61)+sidtt_3*(f_1+f_2));
  y1mhvg8[60]+=f_1*sifipnt_3(61)*(sitmpnt_3(61)-sitvgpnt_3(61));
- agmhvg8[215]+=f_1*sifipnt_3(61)/sicpvgpnt_3(61)*sidtt_3;
+ agmhvg8[217]+=f_1*sifipnt_3(61)/sicpvgpnt_3(61)*sidtt_3;
  y1mhl8[60]+=f_1*(kf1-sifipnt_3(61))*(sitmpnt_3(61)-sitlpnt_3(61));
- agmhl8[224]+=f_1*(kf1-sifipnt_3(61))/sicplpnt_3(61)*sidtt_3;
+ agmhl8[226]+=f_1*(kf1-sifipnt_3(61))/sicplpnt_3(61)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10062  Node number: 62 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -795,9 +795,9 @@
  sitmpnt_3(62)=(sikmcpnt_3(62)*sitmpnt_3(62)+sidtt_3*(f_1*sitfipnt_3(62)+
    f_2*sitambpnt_3(62)))/(sikmcpnt_3(62)+sidtt_3*(f_1+f_2));
  y1mhvg8[61]+=f_1*sifipnt_3(62)*(sitmpnt_3(62)-sitvgpnt_3(62));
- agmhvg8[218]+=f_1*sifipnt_3(62)/sicpvgpnt_3(62)*sidtt_3;
+ agmhvg8[220]+=f_1*sifipnt_3(62)/sicpvgpnt_3(62)*sidtt_3;
  y1mhl8[61]+=f_1*(kf1-sifipnt_3(62))*(sitmpnt_3(62)-sitlpnt_3(62));
- agmhl8[227]+=f_1*(kf1-sifipnt_3(62))/sicplpnt_3(62)*sidtt_3;
+ agmhl8[229]+=f_1*(kf1-sifipnt_3(62))/sicplpnt_3(62)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10063  Node number: 63 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -806,9 +806,9 @@
  sitmpnt_3(63)=(sikmcpnt_3(63)*sitmpnt_3(63)+sidtt_3*(f_1*sitfipnt_3(63)+
    f_2*sitambpnt_3(63)))/(sikmcpnt_3(63)+sidtt_3*(f_1+f_2));
  y1mhvg8[62]+=f_1*sifipnt_3(63)*(sitmpnt_3(63)-sitvgpnt_3(63));
- agmhvg8[221]+=f_1*sifipnt_3(63)/sicpvgpnt_3(63)*sidtt_3;
+ agmhvg8[223]+=f_1*sifipnt_3(63)/sicpvgpnt_3(63)*sidtt_3;
  y1mhl8[62]+=f_1*(kf1-sifipnt_3(63))*(sitmpnt_3(63)-sitlpnt_3(63));
- agmhl8[230]+=f_1*(kf1-sifipnt_3(63))/sicplpnt_3(63)*sidtt_3;
+ agmhl8[232]+=f_1*(kf1-sifipnt_3(63))/sicplpnt_3(63)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10064  Node number: 64 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -817,9 +817,9 @@
  sitmpnt_3(64)=(sikmcpnt_3(64)*sitmpnt_3(64)+sidtt_3*(f_1*sitfipnt_3(64)+
    f_2*sitambpnt_3(64)))/(sikmcpnt_3(64)+sidtt_3*(f_1+f_2));
  y1mhvg8[63]+=f_1*sifipnt_3(64)*(sitmpnt_3(64)-sitvgpnt_3(64));
- agmhvg8[224]+=f_1*sifipnt_3(64)/sicpvgpnt_3(64)*sidtt_3;
+ agmhvg8[226]+=f_1*sifipnt_3(64)/sicpvgpnt_3(64)*sidtt_3;
  y1mhl8[63]+=f_1*(kf1-sifipnt_3(64))*(sitmpnt_3(64)-sitlpnt_3(64));
- agmhl8[233]+=f_1*(kf1-sifipnt_3(64))/sicplpnt_3(64)*sidtt_3;
+ agmhl8[235]+=f_1*(kf1-sifipnt_3(64))/sicplpnt_3(64)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10065  Node number: 65 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -828,9 +828,9 @@
  sitmpnt_3(65)=(sikmcpnt_3(65)*sitmpnt_3(65)+sidtt_3*(f_1*sitfipnt_3(65)+
    f_2*sitambpnt_3(65)))/(sikmcpnt_3(65)+sidtt_3*(f_1+f_2));
  y1mhvg8[64]+=f_1*sifipnt_3(65)*(sitmpnt_3(65)-sitvgpnt_3(65));
- agmhvg8[227]+=f_1*sifipnt_3(65)/sicpvgpnt_3(65)*sidtt_3;
+ agmhvg8[229]+=f_1*sifipnt_3(65)/sicpvgpnt_3(65)*sidtt_3;
  y1mhl8[64]+=f_1*(kf1-sifipnt_3(65))*(sitmpnt_3(65)-sitlpnt_3(65));
- agmhl8[237]+=f_1*(kf1-sifipnt_3(65))/sicplpnt_3(65)*sidtt_3;
+ agmhl8[239]+=f_1*(kf1-sifipnt_3(65))/sicplpnt_3(65)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10066  Node number: 66 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -839,9 +839,9 @@
  sitmpnt_3(66)=(sikmcpnt_3(66)*sitmpnt_3(66)+sidtt_3*(f_1*sitfipnt_3(66)+
    f_2*sitambpnt_3(66)))/(sikmcpnt_3(66)+sidtt_3*(f_1+f_2));
  y1mhvg8[65]+=f_1*sifipnt_3(66)*(sitmpnt_3(66)-sitvgpnt_3(66));
- agmhvg8[230]+=f_1*sifipnt_3(66)/sicpvgpnt_3(66)*sidtt_3;
+ agmhvg8[232]+=f_1*sifipnt_3(66)/sicpvgpnt_3(66)*sidtt_3;
  y1mhl8[65]+=f_1*(kf1-sifipnt_3(66))*(sitmpnt_3(66)-sitlpnt_3(66));
- agmhl8[240]+=f_1*(kf1-sifipnt_3(66))/sicplpnt_3(66)*sidtt_3;
+ agmhl8[242]+=f_1*(kf1-sifipnt_3(66))/sicplpnt_3(66)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10067  Node number: 67 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -850,9 +850,9 @@
  sitmpnt_3(67)=(sikmcpnt_3(67)*sitmpnt_3(67)+sidtt_3*(f_1*sitfipnt_3(67)+
    f_2*sitambpnt_3(67)))/(sikmcpnt_3(67)+sidtt_3*(f_1+f_2));
  y1mhvg8[66]+=f_1*sifipnt_3(67)*(sitmpnt_3(67)-sitvgpnt_3(67));
- agmhvg8[234]+=f_1*sifipnt_3(67)/sicpvgpnt_3(67)*sidtt_3;
+ agmhvg8[236]+=f_1*sifipnt_3(67)/sicpvgpnt_3(67)*sidtt_3;
  y1mhl8[66]+=f_1*(kf1-sifipnt_3(67))*(sitmpnt_3(67)-sitlpnt_3(67));
- agmhl8[244]+=f_1*(kf1-sifipnt_3(67))/sicplpnt_3(67)*sidtt_3;
+ agmhl8[246]+=f_1*(kf1-sifipnt_3(67))/sicplpnt_3(67)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10068  Node number: 68 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -861,9 +861,9 @@
  sitmpnt_3(68)=(sikmcpnt_3(68)*sitmpnt_3(68)+sidtt_3*(f_1*sitfipnt_3(68)+
    f_2*sitambpnt_3(68)))/(sikmcpnt_3(68)+sidtt_3*(f_1+f_2));
  y1mhvg8[67]+=f_1*sifipnt_3(68)*(sitmpnt_3(68)-sitvgpnt_3(68));
- agmhvg8[238]+=f_1*sifipnt_3(68)/sicpvgpnt_3(68)*sidtt_3;
+ agmhvg8[240]+=f_1*sifipnt_3(68)/sicpvgpnt_3(68)*sidtt_3;
  y1mhl8[67]+=f_1*(kf1-sifipnt_3(68))*(sitmpnt_3(68)-sitlpnt_3(68));
- agmhl8[248]+=f_1*(kf1-sifipnt_3(68))/sicplpnt_3(68)*sidtt_3;
+ agmhl8[250]+=f_1*(kf1-sifipnt_3(68))/sicplpnt_3(68)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10069  Node number: 69 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -872,9 +872,9 @@
  sitmpnt_3(69)=(sikmcpnt_3(69)*sitmpnt_3(69)+sidtt_3*(f_1*sitfipnt_3(69)+
    f_2*sitambpnt_3(69)))/(sikmcpnt_3(69)+sidtt_3*(f_1+f_2));
  y1mhvg8[68]+=f_1*sifipnt_3(69)*(sitmpnt_3(69)-sitvgpnt_3(69));
- agmhvg8[241]+=f_1*sifipnt_3(69)/sicpvgpnt_3(69)*sidtt_3;
+ agmhvg8[243]+=f_1*sifipnt_3(69)/sicpvgpnt_3(69)*sidtt_3;
  y1mhl8[68]+=f_1*(kf1-sifipnt_3(69))*(sitmpnt_3(69)-sitlpnt_3(69));
- agmhl8[251]+=f_1*(kf1-sifipnt_3(69))/sicplpnt_3(69)*sidtt_3;
+ agmhl8[253]+=f_1*(kf1-sifipnt_3(69))/sicplpnt_3(69)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10070  Node number: 70 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -883,9 +883,9 @@
  sitmpnt_3(70)=(sikmcpnt_3(70)*sitmpnt_3(70)+sidtt_3*(f_1*sitfipnt_3(70)+
    f_2*sitambpnt_3(70)))/(sikmcpnt_3(70)+sidtt_3*(f_1+f_2));
  y1mhvg8[69]+=f_1*sifipnt_3(70)*(sitmpnt_3(70)-sitvgpnt_3(70));
- agmhvg8[243]+=f_1*sifipnt_3(70)/sicpvgpnt_3(70)*sidtt_3;
+ agmhvg8[245]+=f_1*sifipnt_3(70)/sicpvgpnt_3(70)*sidtt_3;
  y1mhl8[69]+=f_1*(kf1-sifipnt_3(70))*(sitmpnt_3(70)-sitlpnt_3(70));
- agmhl8[253]+=f_1*(kf1-sifipnt_3(70))/sicplpnt_3(70)*sidtt_3;
+ agmhl8[255]+=f_1*(kf1-sifipnt_3(70))/sicplpnt_3(70)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10071  Node number: 71 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -894,9 +894,9 @@
  sitmpnt_3(71)=(sikmcpnt_3(71)*sitmpnt_3(71)+sidtt_3*(f_1*sitfipnt_3(71)+
    f_2*sitambpnt_3(71)))/(sikmcpnt_3(71)+sidtt_3*(f_1+f_2));
  y1mhvg8[70]+=f_1*sifipnt_3(71)*(sitmpnt_3(71)-sitvgpnt_3(71));
- agmhvg8[246]+=f_1*sifipnt_3(71)/sicpvgpnt_3(71)*sidtt_3;
+ agmhvg8[248]+=f_1*sifipnt_3(71)/sicpvgpnt_3(71)*sidtt_3;
  y1mhl8[70]+=f_1*(kf1-sifipnt_3(71))*(sitmpnt_3(71)-sitlpnt_3(71));
- agmhl8[256]+=f_1*(kf1-sifipnt_3(71))/sicplpnt_3(71)*sidtt_3;
+ agmhl8[258]+=f_1*(kf1-sifipnt_3(71))/sicplpnt_3(71)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10072  Node number: 72 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -905,9 +905,9 @@
  sitmpnt_3(72)=(sikmcpnt_3(72)*sitmpnt_3(72)+sidtt_3*(f_1*sitfipnt_3(72)+
    f_2*sitambpnt_3(72)))/(sikmcpnt_3(72)+sidtt_3*(f_1+f_2));
  y1mhvg8[71]+=f_1*sifipnt_3(72)*(sitmpnt_3(72)-sitvgpnt_3(72));
- agmhvg8[248]+=f_1*sifipnt_3(72)/sicpvgpnt_3(72)*sidtt_3;
+ agmhvg8[250]+=f_1*sifipnt_3(72)/sicpvgpnt_3(72)*sidtt_3;
  y1mhl8[71]+=f_1*(kf1-sifipnt_3(72))*(sitmpnt_3(72)-sitlpnt_3(72));
- agmhl8[259]+=f_1*(kf1-sifipnt_3(72))/sicplpnt_3(72)*sidtt_3;
+ agmhl8[261]+=f_1*(kf1-sifipnt_3(72))/sicplpnt_3(72)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10073  Node number: 73 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -916,9 +916,9 @@
  sitmpnt_3(73)=(sikmcpnt_3(73)*sitmpnt_3(73)+sidtt_3*(f_1*sitfipnt_3(73)+
    f_2*sitambpnt_3(73)))/(sikmcpnt_3(73)+sidtt_3*(f_1+f_2));
  y1mhvg8[72]+=f_1*sifipnt_3(73)*(sitmpnt_3(73)-sitvgpnt_3(73));
- agmhvg8[251]+=f_1*sifipnt_3(73)/sicpvgpnt_3(73)*sidtt_3;
+ agmhvg8[253]+=f_1*sifipnt_3(73)/sicpvgpnt_3(73)*sidtt_3;
  y1mhl8[72]+=f_1*(kf1-sifipnt_3(73))*(sitmpnt_3(73)-sitlpnt_3(73));
- agmhl8[263]+=f_1*(kf1-sifipnt_3(73))/sicplpnt_3(73)*sidtt_3;
+ agmhl8[265]+=f_1*(kf1-sifipnt_3(73))/sicplpnt_3(73)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10074  Node number: 74 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -927,9 +927,9 @@
  sitmpnt_3(74)=(sikmcpnt_3(74)*sitmpnt_3(74)+sidtt_3*(f_1*sitfipnt_3(74)+
    f_2*sitambpnt_3(74)))/(sikmcpnt_3(74)+sidtt_3*(f_1+f_2));
  y1mhvg8[73]+=f_1*sifipnt_3(74)*(sitmpnt_3(74)-sitvgpnt_3(74));
- agmhvg8[257]+=f_1*sifipnt_3(74)/sicpvgpnt_3(74)*sidtt_3;
+ agmhvg8[259]+=f_1*sifipnt_3(74)/sicpvgpnt_3(74)*sidtt_3;
  y1mhl8[73]+=f_1*(kf1-sifipnt_3(74))*(sitmpnt_3(74)-sitlpnt_3(74));
- agmhl8[269]+=f_1*(kf1-sifipnt_3(74))/sicplpnt_3(74)*sidtt_3;
+ agmhl8[271]+=f_1*(kf1-sifipnt_3(74))/sicplpnt_3(74)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10075  Node number: 75 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -938,9 +938,9 @@
  sitmpnt_3(75)=(sikmcpnt_3(75)*sitmpnt_3(75)+sidtt_3*(f_1*sitfipnt_3(75)+
    f_2*sitambpnt_3(75)))/(sikmcpnt_3(75)+sidtt_3*(f_1+f_2));
  y1mhvg8[74]+=f_1*sifipnt_3(75)*(sitmpnt_3(75)-sitvgpnt_3(75));
- agmhvg8[263]+=f_1*sifipnt_3(75)/sicpvgpnt_3(75)*sidtt_3;
+ agmhvg8[265]+=f_1*sifipnt_3(75)/sicpvgpnt_3(75)*sidtt_3;
  y1mhl8[74]+=f_1*(kf1-sifipnt_3(75))*(sitmpnt_3(75)-sitlpnt_3(75));
- agmhl8[275]+=f_1*(kf1-sifipnt_3(75))/sicplpnt_3(75)*sidtt_3;
+ agmhl8[277]+=f_1*(kf1-sifipnt_3(75))/sicplpnt_3(75)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10076  Node number: 76 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -949,9 +949,9 @@
  sitmpnt_3(76)=(sikmcpnt_3(76)*sitmpnt_3(76)+sidtt_3*(f_1*sitfipnt_3(76)+
    f_2*sitambpnt_3(76)))/(sikmcpnt_3(76)+sidtt_3*(f_1+f_2));
  y1mhvg8[75]+=f_1*sifipnt_3(76)*(sitmpnt_3(76)-sitvgpnt_3(76));
- agmhvg8[266]+=f_1*sifipnt_3(76)/sicpvgpnt_3(76)*sidtt_3;
+ agmhvg8[268]+=f_1*sifipnt_3(76)/sicpvgpnt_3(76)*sidtt_3;
  y1mhl8[75]+=f_1*(kf1-sifipnt_3(76))*(sitmpnt_3(76)-sitlpnt_3(76));
- agmhl8[278]+=f_1*(kf1-sifipnt_3(76))/sicplpnt_3(76)*sidtt_3;
+ agmhl8[280]+=f_1*(kf1-sifipnt_3(76))/sicplpnt_3(76)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10077  Node number: 77 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -960,9 +960,9 @@
  sitmpnt_3(77)=(sikmcpnt_3(77)*sitmpnt_3(77)+sidtt_3*(f_1*sitfipnt_3(77)+
    f_2*sitambpnt_3(77)))/(sikmcpnt_3(77)+sidtt_3*(f_1+f_2));
  y1mhvg8[76]+=f_1*sifipnt_3(77)*(sitmpnt_3(77)-sitvgpnt_3(77));
- agmhvg8[268]+=f_1*sifipnt_3(77)/sicpvgpnt_3(77)*sidtt_3;
+ agmhvg8[270]+=f_1*sifipnt_3(77)/sicpvgpnt_3(77)*sidtt_3;
  y1mhl8[76]+=f_1*(kf1-sifipnt_3(77))*(sitmpnt_3(77)-sitlpnt_3(77));
- agmhl8[280]+=f_1*(kf1-sifipnt_3(77))/sicplpnt_3(77)*sidtt_3;
+ agmhl8[282]+=f_1*(kf1-sifipnt_3(77))/sicplpnt_3(77)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10078  Node number: 78 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -971,9 +971,9 @@
  sitmpnt_3(78)=(sikmcpnt_3(78)*sitmpnt_3(78)+sidtt_3*(f_1*sitfipnt_3(78)+
    f_2*sitambpnt_3(78)))/(sikmcpnt_3(78)+sidtt_3*(f_1+f_2));
  y1mhvg8[77]+=f_1*sifipnt_3(78)*(sitmpnt_3(78)-sitvgpnt_3(78));
- agmhvg8[272]+=f_1*sifipnt_3(78)/sicpvgpnt_3(78)*sidtt_3;
+ agmhvg8[274]+=f_1*sifipnt_3(78)/sicpvgpnt_3(78)*sidtt_3;
  y1mhl8[77]+=f_1*(kf1-sifipnt_3(78))*(sitmpnt_3(78)-sitlpnt_3(78));
- agmhl8[286]+=f_1*(kf1-sifipnt_3(78))/sicplpnt_3(78)*sidtt_3;
+ agmhl8[288]+=f_1*(kf1-sifipnt_3(78))/sicplpnt_3(78)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10079  Node number: 79 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -982,9 +982,9 @@
  sitmpnt_3(79)=(sikmcpnt_3(79)*sitmpnt_3(79)+sidtt_3*(f_1*sitfipnt_3(79)+
    f_2*sitambpnt_3(79)))/(sikmcpnt_3(79)+sidtt_3*(f_1+f_2));
  y1mhvg8[78]+=f_1*sifipnt_3(79)*(sitmpnt_3(79)-sitvgpnt_3(79));
- agmhvg8[275]+=f_1*sifipnt_3(79)/sicpvgpnt_3(79)*sidtt_3;
+ agmhvg8[277]+=f_1*sifipnt_3(79)/sicpvgpnt_3(79)*sidtt_3;
  y1mhl8[78]+=f_1*(kf1-sifipnt_3(79))*(sitmpnt_3(79)-sitlpnt_3(79));
- agmhl8[289]+=f_1*(kf1-sifipnt_3(79))/sicplpnt_3(79)*sidtt_3;
+ agmhl8[291]+=f_1*(kf1-sifipnt_3(79))/sicplpnt_3(79)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10080  Node number: 80 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -993,9 +993,9 @@
  sitmpnt_3(80)=(sikmcpnt_3(80)*sitmpnt_3(80)+sidtt_3*(f_1*sitfipnt_3(80)+
    f_2*sitambpnt_3(80)))/(sikmcpnt_3(80)+sidtt_3*(f_1+f_2));
  y1mhvg8[79]+=f_1*sifipnt_3(80)*(sitmpnt_3(80)-sitvgpnt_3(80));
- agmhvg8[281]+=f_1*sifipnt_3(80)/sicpvgpnt_3(80)*sidtt_3;
+ agmhvg8[283]+=f_1*sifipnt_3(80)/sicpvgpnt_3(80)*sidtt_3;
  y1mhl8[79]+=f_1*(kf1-sifipnt_3(80))*(sitmpnt_3(80)-sitlpnt_3(80));
- agmhl8[295]+=f_1*(kf1-sifipnt_3(80))/sicplpnt_3(80)*sidtt_3;
+ agmhl8[297]+=f_1*(kf1-sifipnt_3(80))/sicplpnt_3(80)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10081  Node number: 81 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1004,9 +1004,9 @@
  sitmpnt_3(81)=(sikmcpnt_3(81)*sitmpnt_3(81)+sidtt_3*(f_1*sitfipnt_3(81)+
    f_2*sitambpnt_3(81)))/(sikmcpnt_3(81)+sidtt_3*(f_1+f_2));
  y1mhvg8[80]+=f_1*sifipnt_3(81)*(sitmpnt_3(81)-sitvgpnt_3(81));
- agmhvg8[283]+=f_1*sifipnt_3(81)/sicpvgpnt_3(81)*sidtt_3;
+ agmhvg8[285]+=f_1*sifipnt_3(81)/sicpvgpnt_3(81)*sidtt_3;
  y1mhl8[80]+=f_1*(kf1-sifipnt_3(81))*(sitmpnt_3(81)-sitlpnt_3(81));
- agmhl8[297]+=f_1*(kf1-sifipnt_3(81))/sicplpnt_3(81)*sidtt_3;
+ agmhl8[299]+=f_1*(kf1-sifipnt_3(81))/sicplpnt_3(81)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10082  Node number: 82 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1015,9 +1015,9 @@
  sitmpnt_3(82)=(sikmcpnt_3(82)*sitmpnt_3(82)+sidtt_3*(f_1*sitfipnt_3(82)+
    f_2*sitambpnt_3(82)))/(sikmcpnt_3(82)+sidtt_3*(f_1+f_2));
  y1mhvg8[81]+=f_1*sifipnt_3(82)*(sitmpnt_3(82)-sitvgpnt_3(82));
- agmhvg8[286]+=f_1*sifipnt_3(82)/sicpvgpnt_3(82)*sidtt_3;
+ agmhvg8[288]+=f_1*sifipnt_3(82)/sicpvgpnt_3(82)*sidtt_3;
  y1mhl8[81]+=f_1*(kf1-sifipnt_3(82))*(sitmpnt_3(82)-sitlpnt_3(82));
- agmhl8[300]+=f_1*(kf1-sifipnt_3(82))/sicplpnt_3(82)*sidtt_3;
+ agmhl8[302]+=f_1*(kf1-sifipnt_3(82))/sicplpnt_3(82)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10083  Node number: 83 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1026,9 +1026,9 @@
  sitmpnt_3(83)=(sikmcpnt_3(83)*sitmpnt_3(83)+sidtt_3*(f_1*sitfipnt_3(83)+
    f_2*sitambpnt_3(83)))/(sikmcpnt_3(83)+sidtt_3*(f_1+f_2));
  y1mhvg8[82]+=f_1*sifipnt_3(83)*(sitmpnt_3(83)-sitvgpnt_3(83));
- agmhvg8[291]+=f_1*sifipnt_3(83)/sicpvgpnt_3(83)*sidtt_3;
+ agmhvg8[293]+=f_1*sifipnt_3(83)/sicpvgpnt_3(83)*sidtt_3;
  y1mhl8[82]+=f_1*(kf1-sifipnt_3(83))*(sitmpnt_3(83)-sitlpnt_3(83));
- agmhl8[305]+=f_1*(kf1-sifipnt_3(83))/sicplpnt_3(83)*sidtt_3;
+ agmhl8[307]+=f_1*(kf1-sifipnt_3(83))/sicplpnt_3(83)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10084  Node number: 84 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1037,9 +1037,9 @@
  sitmpnt_3(84)=(sikmcpnt_3(84)*sitmpnt_3(84)+sidtt_3*(f_1*sitfipnt_3(84)+
    f_2*sitambpnt_3(84)))/(sikmcpnt_3(84)+sidtt_3*(f_1+f_2));
  y1mhvg8[83]+=f_1*sifipnt_3(84)*(sitmpnt_3(84)-sitvgpnt_3(84));
- agmhvg8[292]+=f_1*sifipnt_3(84)/sicpvgpnt_3(84)*sidtt_3;
+ agmhvg8[294]+=f_1*sifipnt_3(84)/sicpvgpnt_3(84)*sidtt_3;
  y1mhl8[83]+=f_1*(kf1-sifipnt_3(84))*(sitmpnt_3(84)-sitlpnt_3(84));
- agmhl8[306]+=f_1*(kf1-sifipnt_3(84))/sicplpnt_3(84)*sidtt_3;
+ agmhl8[308]+=f_1*(kf1-sifipnt_3(84))/sicplpnt_3(84)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10085  Node number: 85 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1048,9 +1048,9 @@
  sitmpnt_3(85)=(sikmcpnt_3(85)*sitmpnt_3(85)+sidtt_3*(f_1*sitfipnt_3(85)+
    f_2*sitambpnt_3(85)))/(sikmcpnt_3(85)+sidtt_3*(f_1+f_2));
  y1mhvg8[84]+=f_1*sifipnt_3(85)*(sitmpnt_3(85)-sitvgpnt_3(85));
- agmhvg8[298]+=f_1*sifipnt_3(85)/sicpvgpnt_3(85)*sidtt_3;
+ agmhvg8[300]+=f_1*sifipnt_3(85)/sicpvgpnt_3(85)*sidtt_3;
  y1mhl8[84]+=f_1*(kf1-sifipnt_3(85))*(sitmpnt_3(85)-sitlpnt_3(85));
- agmhl8[314]+=f_1*(kf1-sifipnt_3(85))/sicplpnt_3(85)*sidtt_3;
+ agmhl8[316]+=f_1*(kf1-sifipnt_3(85))/sicplpnt_3(85)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10086  Node number: 86 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1059,9 +1059,9 @@
  sitmpnt_3(86)=(sikmcpnt_3(86)*sitmpnt_3(86)+sidtt_3*(f_1*sitfipnt_3(86)+
    f_2*sitambpnt_3(86)))/(sikmcpnt_3(86)+sidtt_3*(f_1+f_2));
  y1mhvg8[85]+=f_1*sifipnt_3(86)*(sitmpnt_3(86)-sitvgpnt_3(86));
- agmhvg8[303]+=f_1*sifipnt_3(86)/sicpvgpnt_3(86)*sidtt_3;
+ agmhvg8[305]+=f_1*sifipnt_3(86)/sicpvgpnt_3(86)*sidtt_3;
  y1mhl8[85]+=f_1*(kf1-sifipnt_3(86))*(sitmpnt_3(86)-sitlpnt_3(86));
- agmhl8[319]+=f_1*(kf1-sifipnt_3(86))/sicplpnt_3(86)*sidtt_3;
+ agmhl8[321]+=f_1*(kf1-sifipnt_3(86))/sicplpnt_3(86)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10087  Node number: 87 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1070,9 +1070,9 @@
  sitmpnt_3(87)=(sikmcpnt_3(87)*sitmpnt_3(87)+sidtt_3*(f_1*sitfipnt_3(87)+
    f_2*sitambpnt_3(87)))/(sikmcpnt_3(87)+sidtt_3*(f_1+f_2));
  y1mhvg8[86]+=f_1*sifipnt_3(87)*(sitmpnt_3(87)-sitvgpnt_3(87));
- agmhvg8[308]+=f_1*sifipnt_3(87)/sicpvgpnt_3(87)*sidtt_3;
+ agmhvg8[310]+=f_1*sifipnt_3(87)/sicpvgpnt_3(87)*sidtt_3;
  y1mhl8[86]+=f_1*(kf1-sifipnt_3(87))*(sitmpnt_3(87)-sitlpnt_3(87));
- agmhl8[324]+=f_1*(kf1-sifipnt_3(87))/sicplpnt_3(87)*sidtt_3;
+ agmhl8[326]+=f_1*(kf1-sifipnt_3(87))/sicplpnt_3(87)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10088  Node number: 88 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1081,9 +1081,9 @@
  sitmpnt_3(88)=(sikmcpnt_3(88)*sitmpnt_3(88)+sidtt_3*(f_1*sitfipnt_3(88)+
    f_2*sitambpnt_3(88)))/(sikmcpnt_3(88)+sidtt_3*(f_1+f_2));
  y1mhvg8[87]+=f_1*sifipnt_3(88)*(sitmpnt_3(88)-sitvgpnt_3(88));
- agmhvg8[311]+=f_1*sifipnt_3(88)/sicpvgpnt_3(88)*sidtt_3;
+ agmhvg8[313]+=f_1*sifipnt_3(88)/sicpvgpnt_3(88)*sidtt_3;
  y1mhl8[87]+=f_1*(kf1-sifipnt_3(88))*(sitmpnt_3(88)-sitlpnt_3(88));
- agmhl8[327]+=f_1*(kf1-sifipnt_3(88))/sicplpnt_3(88)*sidtt_3;
+ agmhl8[329]+=f_1*(kf1-sifipnt_3(88))/sicplpnt_3(88)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10089  Node number: 89 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1092,9 +1092,9 @@
  sitmpnt_3(89)=(sikmcpnt_3(89)*sitmpnt_3(89)+sidtt_3*(f_1*sitfipnt_3(89)+
    f_2*sitambpnt_3(89)))/(sikmcpnt_3(89)+sidtt_3*(f_1+f_2));
  y1mhvg8[88]+=f_1*sifipnt_3(89)*(sitmpnt_3(89)-sitvgpnt_3(89));
- agmhvg8[316]+=f_1*sifipnt_3(89)/sicpvgpnt_3(89)*sidtt_3;
+ agmhvg8[318]+=f_1*sifipnt_3(89)/sicpvgpnt_3(89)*sidtt_3;
  y1mhl8[88]+=f_1*(kf1-sifipnt_3(89))*(sitmpnt_3(89)-sitlpnt_3(89));
- agmhl8[332]+=f_1*(kf1-sifipnt_3(89))/sicplpnt_3(89)*sidtt_3;
+ agmhl8[334]+=f_1*(kf1-sifipnt_3(89))/sicplpnt_3(89)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10090  Node number: 90 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1103,9 +1103,9 @@
  sitmpnt_3(90)=(sikmcpnt_3(90)*sitmpnt_3(90)+sidtt_3*(f_1*sitfipnt_3(90)+
    f_2*sitambpnt_3(90)))/(sikmcpnt_3(90)+sidtt_3*(f_1+f_2));
  y1mhvg8[89]+=f_1*sifipnt_3(90)*(sitmpnt_3(90)-sitvgpnt_3(90));
- agmhvg8[319]+=f_1*sifipnt_3(90)/sicpvgpnt_3(90)*sidtt_3;
+ agmhvg8[321]+=f_1*sifipnt_3(90)/sicpvgpnt_3(90)*sidtt_3;
  y1mhl8[89]+=f_1*(kf1-sifipnt_3(90))*(sitmpnt_3(90)-sitlpnt_3(90));
- agmhl8[335]+=f_1*(kf1-sifipnt_3(90))/sicplpnt_3(90)*sidtt_3;
+ agmhl8[337]+=f_1*(kf1-sifipnt_3(90))/sicplpnt_3(90)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10091  Node number: 91 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1114,9 +1114,9 @@
  sitmpnt_3(91)=(sikmcpnt_3(91)*sitmpnt_3(91)+sidtt_3*(f_1*sitfipnt_3(91)+
    f_2*sitambpnt_3(91)))/(sikmcpnt_3(91)+sidtt_3*(f_1+f_2));
  y1mhvg8[90]+=f_1*sifipnt_3(91)*(sitmpnt_3(91)-sitvgpnt_3(91));
- agmhvg8[321]+=f_1*sifipnt_3(91)/sicpvgpnt_3(91)*sidtt_3;
+ agmhvg8[323]+=f_1*sifipnt_3(91)/sicpvgpnt_3(91)*sidtt_3;
  y1mhl8[90]+=f_1*(kf1-sifipnt_3(91))*(sitmpnt_3(91)-sitlpnt_3(91));
- agmhl8[337]+=f_1*(kf1-sifipnt_3(91))/sicplpnt_3(91)*sidtt_3;
+ agmhl8[339]+=f_1*(kf1-sifipnt_3(91))/sicplpnt_3(91)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10092  Node number: 92 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1125,9 +1125,9 @@
  sitmpnt_3(92)=(sikmcpnt_3(92)*sitmpnt_3(92)+sidtt_3*(f_1*sitfipnt_3(92)+
    f_2*sitambpnt_3(92)))/(sikmcpnt_3(92)+sidtt_3*(f_1+f_2));
  y1mhvg8[91]+=f_1*sifipnt_3(92)*(sitmpnt_3(92)-sitvgpnt_3(92));
- agmhvg8[324]+=f_1*sifipnt_3(92)/sicpvgpnt_3(92)*sidtt_3;
+ agmhvg8[326]+=f_1*sifipnt_3(92)/sicpvgpnt_3(92)*sidtt_3;
  y1mhl8[91]+=f_1*(kf1-sifipnt_3(92))*(sitmpnt_3(92)-sitlpnt_3(92));
- agmhl8[340]+=f_1*(kf1-sifipnt_3(92))/sicplpnt_3(92)*sidtt_3;
+ agmhl8[342]+=f_1*(kf1-sifipnt_3(92))/sicplpnt_3(92)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10093  Node number: 93 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1136,9 +1136,9 @@
  sitmpnt_3(93)=(sikmcpnt_3(93)*sitmpnt_3(93)+sidtt_3*(f_1*sitfipnt_3(93)+
    f_2*sitambpnt_3(93)))/(sikmcpnt_3(93)+sidtt_3*(f_1+f_2));
  y1mhvg8[92]+=f_1*sifipnt_3(93)*(sitmpnt_3(93)-sitvgpnt_3(93));
- agmhvg8[328]+=f_1*sifipnt_3(93)/sicpvgpnt_3(93)*sidtt_3;
+ agmhvg8[330]+=f_1*sifipnt_3(93)/sicpvgpnt_3(93)*sidtt_3;
  y1mhl8[92]+=f_1*(kf1-sifipnt_3(93))*(sitmpnt_3(93)-sitlpnt_3(93));
- agmhl8[344]+=f_1*(kf1-sifipnt_3(93))/sicplpnt_3(93)*sidtt_3;
+ agmhl8[346]+=f_1*(kf1-sifipnt_3(93))/sicplpnt_3(93)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10094  Node number: 94 (heat to the wall)
  cc    Heat transfer coeff. calculation
@@ -1156,9 +1156,9 @@
  sitmpnt_3(94)=(sikmcpnt_3(94)*sitmpnt_3(94)+sidtt_3*(f_1*sitfipnt_3(94)+
    f_2*sitambpnt_3(94)))/(sikmcpnt_3(94)+sidtt_3*(f_1+f_2));
  y1mhvg8[93]+=f_1*sifipnt_3(94)*(sitmpnt_3(94)-sitvgpnt_3(94));
- agmhvg8[332]+=f_1*sifipnt_3(94)/sicpvgpnt_3(94)*sidtt_3;
+ agmhvg8[334]+=f_1*sifipnt_3(94)/sicpvgpnt_3(94)*sidtt_3;
  y1mhl8[93]+=f_1*(kf1-sifipnt_3(94))*(sitmpnt_3(94)-sitlpnt_3(94));
- agmhl8[348]+=f_1*(kf1-sifipnt_3(94))/sicplpnt_3(94)*sidtt_3;
+ agmhl8[350]+=f_1*(kf1-sifipnt_3(94))/sicplpnt_3(94)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10095  Node number: 95 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1167,9 +1167,9 @@
  sitmpnt_3(95)=(sikmcpnt_3(95)*sitmpnt_3(95)+sidtt_3*(f_1*sitfipnt_3(95)+
    f_2*sitambpnt_3(95)))/(sikmcpnt_3(95)+sidtt_3*(f_1+f_2));
  y1mhvg8[94]+=f_1*sifipnt_3(95)*(sitmpnt_3(95)-sitvgpnt_3(95));
- agmhvg8[334]+=f_1*sifipnt_3(95)/sicpvgpnt_3(95)*sidtt_3;
+ agmhvg8[336]+=f_1*sifipnt_3(95)/sicpvgpnt_3(95)*sidtt_3;
  y1mhl8[94]+=f_1*(kf1-sifipnt_3(95))*(sitmpnt_3(95)-sitlpnt_3(95));
- agmhl8[350]+=f_1*(kf1-sifipnt_3(95))/sicplpnt_3(95)*sidtt_3;
+ agmhl8[352]+=f_1*(kf1-sifipnt_3(95))/sicplpnt_3(95)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10096  Node number: 96 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1178,9 +1178,9 @@
  sitmpnt_3(96)=(sikmcpnt_3(96)*sitmpnt_3(96)+sidtt_3*(f_1*sitfipnt_3(96)+
    f_2*sitambpnt_3(96)))/(sikmcpnt_3(96)+sidtt_3*(f_1+f_2));
  y1mhvg8[95]+=f_1*sifipnt_3(96)*(sitmpnt_3(96)-sitvgpnt_3(96));
- agmhvg8[339]+=f_1*sifipnt_3(96)/sicpvgpnt_3(96)*sidtt_3;
+ agmhvg8[341]+=f_1*sifipnt_3(96)/sicpvgpnt_3(96)*sidtt_3;
  y1mhl8[95]+=f_1*(kf1-sifipnt_3(96))*(sitmpnt_3(96)-sitlpnt_3(96));
- agmhl8[355]+=f_1*(kf1-sifipnt_3(96))/sicplpnt_3(96)*sidtt_3;
+ agmhl8[357]+=f_1*(kf1-sifipnt_3(96))/sicplpnt_3(96)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10097  Node number: 97 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1189,9 +1189,9 @@
  sitmpnt_3(97)=(sikmcpnt_3(97)*sitmpnt_3(97)+sidtt_3*(f_1*sitfipnt_3(97)+
    f_2*sitambpnt_3(97)))/(sikmcpnt_3(97)+sidtt_3*(f_1+f_2));
  y1mhvg8[96]+=f_1*sifipnt_3(97)*(sitmpnt_3(97)-sitvgpnt_3(97));
- agmhvg8[343]+=f_1*sifipnt_3(97)/sicpvgpnt_3(97)*sidtt_3;
+ agmhvg8[345]+=f_1*sifipnt_3(97)/sicpvgpnt_3(97)*sidtt_3;
  y1mhl8[96]+=f_1*(kf1-sifipnt_3(97))*(sitmpnt_3(97)-sitlpnt_3(97));
- agmhl8[359]+=f_1*(kf1-sifipnt_3(97))/sicplpnt_3(97)*sidtt_3;
+ agmhl8[361]+=f_1*(kf1-sifipnt_3(97))/sicplpnt_3(97)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10098  Node number: 98 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1200,9 +1200,9 @@
  sitmpnt_3(98)=(sikmcpnt_3(98)*sitmpnt_3(98)+sidtt_3*(f_1*sitfipnt_3(98)+
    f_2*sitambpnt_3(98)))/(sikmcpnt_3(98)+sidtt_3*(f_1+f_2));
  y1mhvg8[97]+=f_1*sifipnt_3(98)*(sitmpnt_3(98)-sitvgpnt_3(98));
- agmhvg8[347]+=f_1*sifipnt_3(98)/sicpvgpnt_3(98)*sidtt_3;
+ agmhvg8[349]+=f_1*sifipnt_3(98)/sicpvgpnt_3(98)*sidtt_3;
  y1mhl8[97]+=f_1*(kf1-sifipnt_3(98))*(sitmpnt_3(98)-sitlpnt_3(98));
- agmhl8[363]+=f_1*(kf1-sifipnt_3(98))/sicplpnt_3(98)*sidtt_3;
+ agmhl8[365]+=f_1*(kf1-sifipnt_3(98))/sicplpnt_3(98)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10099  Node number: 99 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1211,9 +1211,9 @@
  sitmpnt_3(99)=(sikmcpnt_3(99)*sitmpnt_3(99)+sidtt_3*(f_1*sitfipnt_3(99)+
    f_2*sitambpnt_3(99)))/(sikmcpnt_3(99)+sidtt_3*(f_1+f_2));
  y1mhvg8[98]+=f_1*sifipnt_3(99)*(sitmpnt_3(99)-sitvgpnt_3(99));
- agmhvg8[350]+=f_1*sifipnt_3(99)/sicpvgpnt_3(99)*sidtt_3;
+ agmhvg8[352]+=f_1*sifipnt_3(99)/sicpvgpnt_3(99)*sidtt_3;
  y1mhl8[98]+=f_1*(kf1-sifipnt_3(99))*(sitmpnt_3(99)-sitlpnt_3(99));
- agmhl8[366]+=f_1*(kf1-sifipnt_3(99))/sicplpnt_3(99)*sidtt_3;
+ agmhl8[368]+=f_1*(kf1-sifipnt_3(99))/sicplpnt_3(99)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10100  Node number: 100 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1222,9 +1222,9 @@
  sitmpnt_3(100)=(sikmcpnt_3(100)*sitmpnt_3(100)+sidtt_3*(f_1*sitfipnt_3(100)+
    f_2*sitambpnt_3(100)))/(sikmcpnt_3(100)+sidtt_3*(f_1+f_2));
  y1mhvg8[99]+=f_1*sifipnt_3(100)*(sitmpnt_3(100)-sitvgpnt_3(100));
- agmhvg8[352]+=f_1*sifipnt_3(100)/sicpvgpnt_3(100)*sidtt_3;
+ agmhvg8[354]+=f_1*sifipnt_3(100)/sicpvgpnt_3(100)*sidtt_3;
  y1mhl8[99]+=f_1*(kf1-sifipnt_3(100))*(sitmpnt_3(100)-sitlpnt_3(100));
- agmhl8[368]+=f_1*(kf1-sifipnt_3(100))/sicplpnt_3(100)*sidtt_3;
+ agmhl8[370]+=f_1*(kf1-sifipnt_3(100))/sicplpnt_3(100)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10101  Node number: 101 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1233,9 +1233,9 @@
  sitmpnt_3(101)=(sikmcpnt_3(101)*sitmpnt_3(101)+sidtt_3*(f_1*sitfipnt_3(101)+
    f_2*sitambpnt_3(101)))/(sikmcpnt_3(101)+sidtt_3*(f_1+f_2));
  y1mhvg8[100]+=f_1*sifipnt_3(101)*(sitmpnt_3(101)-sitvgpnt_3(101));
- agmhvg8[354]+=f_1*sifipnt_3(101)/sicpvgpnt_3(101)*sidtt_3;
+ agmhvg8[356]+=f_1*sifipnt_3(101)/sicpvgpnt_3(101)*sidtt_3;
  y1mhl8[100]+=f_1*(kf1-sifipnt_3(101))*(sitmpnt_3(101)-sitlpnt_3(101));
- agmhl8[370]+=f_1*(kf1-sifipnt_3(101))/sicplpnt_3(101)*sidtt_3;
+ agmhl8[372]+=f_1*(kf1-sifipnt_3(101))/sicplpnt_3(101)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10102  Node number: 102 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1244,9 +1244,9 @@
  sitmpnt_3(102)=(sikmcpnt_3(102)*sitmpnt_3(102)+sidtt_3*(f_1*sitfipnt_3(102)+
    f_2*sitambpnt_3(102)))/(sikmcpnt_3(102)+sidtt_3*(f_1+f_2));
  y1mhvg8[101]+=f_1*sifipnt_3(102)*(sitmpnt_3(102)-sitvgpnt_3(102));
- agmhvg8[355]+=f_1*sifipnt_3(102)/sicpvgpnt_3(102)*sidtt_3;
+ agmhvg8[357]+=f_1*sifipnt_3(102)/sicpvgpnt_3(102)*sidtt_3;
  y1mhl8[101]+=f_1*(kf1-sifipnt_3(102))*(sitmpnt_3(102)-sitlpnt_3(102));
- agmhl8[371]+=f_1*(kf1-sifipnt_3(102))/sicplpnt_3(102)*sidtt_3;
+ agmhl8[373]+=f_1*(kf1-sifipnt_3(102))/sicplpnt_3(102)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10103  Node number: 103 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1255,9 +1255,9 @@
  sitmpnt_3(103)=(sikmcpnt_3(103)*sitmpnt_3(103)+sidtt_3*(f_1*sitfipnt_3(103)+
    f_2*sitambpnt_3(103)))/(sikmcpnt_3(103)+sidtt_3*(f_1+f_2));
  y1mhvg8[102]+=f_1*sifipnt_3(103)*(sitmpnt_3(103)-sitvgpnt_3(103));
- agmhvg8[359]+=f_1*sifipnt_3(103)/sicpvgpnt_3(103)*sidtt_3;
+ agmhvg8[361]+=f_1*sifipnt_3(103)/sicpvgpnt_3(103)*sidtt_3;
  y1mhl8[102]+=f_1*(kf1-sifipnt_3(103))*(sitmpnt_3(103)-sitlpnt_3(103));
- agmhl8[375]+=f_1*(kf1-sifipnt_3(103))/sicplpnt_3(103)*sidtt_3;
+ agmhl8[377]+=f_1*(kf1-sifipnt_3(103))/sicplpnt_3(103)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10104  Node number: 104 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1266,9 +1266,9 @@
  sitmpnt_3(104)=(sikmcpnt_3(104)*sitmpnt_3(104)+sidtt_3*(f_1*sitfipnt_3(104)+
    f_2*sitambpnt_3(104)))/(sikmcpnt_3(104)+sidtt_3*(f_1+f_2));
  y1mhvg8[103]+=f_1*sifipnt_3(104)*(sitmpnt_3(104)-sitvgpnt_3(104));
- agmhvg8[362]+=f_1*sifipnt_3(104)/sicpvgpnt_3(104)*sidtt_3;
+ agmhvg8[364]+=f_1*sifipnt_3(104)/sicpvgpnt_3(104)*sidtt_3;
  y1mhl8[103]+=f_1*(kf1-sifipnt_3(104))*(sitmpnt_3(104)-sitlpnt_3(104));
- agmhl8[378]+=f_1*(kf1-sifipnt_3(104))/sicplpnt_3(104)*sidtt_3;
+ agmhl8[380]+=f_1*(kf1-sifipnt_3(104))/sicplpnt_3(104)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10105  Node number: 105 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1277,9 +1277,9 @@
  sitmpnt_3(105)=(sikmcpnt_3(105)*sitmpnt_3(105)+sidtt_3*(f_1*sitfipnt_3(105)+
    f_2*sitambpnt_3(105)))/(sikmcpnt_3(105)+sidtt_3*(f_1+f_2));
  y1mhvg8[104]+=f_1*sifipnt_3(105)*(sitmpnt_3(105)-sitvgpnt_3(105));
- agmhvg8[366]+=f_1*sifipnt_3(105)/sicpvgpnt_3(105)*sidtt_3;
+ agmhvg8[368]+=f_1*sifipnt_3(105)/sicpvgpnt_3(105)*sidtt_3;
  y1mhl8[104]+=f_1*(kf1-sifipnt_3(105))*(sitmpnt_3(105)-sitlpnt_3(105));
- agmhl8[382]+=f_1*(kf1-sifipnt_3(105))/sicplpnt_3(105)*sidtt_3;
+ agmhl8[384]+=f_1*(kf1-sifipnt_3(105))/sicplpnt_3(105)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10106  Node number: 106 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1288,9 +1288,9 @@
  sitmpnt_3(106)=(sikmcpnt_3(106)*sitmpnt_3(106)+sidtt_3*(f_1*sitfipnt_3(106)+
    f_2*sitambpnt_3(106)))/(sikmcpnt_3(106)+sidtt_3*(f_1+f_2));
  y1mhvg8[105]+=f_1*sifipnt_3(106)*(sitmpnt_3(106)-sitvgpnt_3(106));
- agmhvg8[370]+=f_1*sifipnt_3(106)/sicpvgpnt_3(106)*sidtt_3;
+ agmhvg8[372]+=f_1*sifipnt_3(106)/sicpvgpnt_3(106)*sidtt_3;
  y1mhl8[105]+=f_1*(kf1-sifipnt_3(106))*(sitmpnt_3(106)-sitlpnt_3(106));
- agmhl8[386]+=f_1*(kf1-sifipnt_3(106))/sicplpnt_3(106)*sidtt_3;
+ agmhl8[388]+=f_1*(kf1-sifipnt_3(106))/sicplpnt_3(106)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10107  Node number: 107 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1299,9 +1299,9 @@
  sitmpnt_3(107)=(sikmcpnt_3(107)*sitmpnt_3(107)+sidtt_3*(f_1*sitfipnt_3(107)+
    f_2*sitambpnt_3(107)))/(sikmcpnt_3(107)+sidtt_3*(f_1+f_2));
  y1mhvg8[106]+=f_1*sifipnt_3(107)*(sitmpnt_3(107)-sitvgpnt_3(107));
- agmhvg8[374]+=f_1*sifipnt_3(107)/sicpvgpnt_3(107)*sidtt_3;
+ agmhvg8[376]+=f_1*sifipnt_3(107)/sicpvgpnt_3(107)*sidtt_3;
  y1mhl8[106]+=f_1*(kf1-sifipnt_3(107))*(sitmpnt_3(107)-sitlpnt_3(107));
- agmhl8[390]+=f_1*(kf1-sifipnt_3(107))/sicplpnt_3(107)*sidtt_3;
+ agmhl8[392]+=f_1*(kf1-sifipnt_3(107))/sicplpnt_3(107)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10108  Node number: 108 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1310,9 +1310,9 @@
  sitmpnt_3(108)=(sikmcpnt_3(108)*sitmpnt_3(108)+sidtt_3*(f_1*sitfipnt_3(108)+
    f_2*sitambpnt_3(108)))/(sikmcpnt_3(108)+sidtt_3*(f_1+f_2));
  y1mhvg8[107]+=f_1*sifipnt_3(108)*(sitmpnt_3(108)-sitvgpnt_3(108));
- agmhvg8[377]+=f_1*sifipnt_3(108)/sicpvgpnt_3(108)*sidtt_3;
+ agmhvg8[379]+=f_1*sifipnt_3(108)/sicpvgpnt_3(108)*sidtt_3;
  y1mhl8[107]+=f_1*(kf1-sifipnt_3(108))*(sitmpnt_3(108)-sitlpnt_3(108));
- agmhl8[393]+=f_1*(kf1-sifipnt_3(108))/sicplpnt_3(108)*sidtt_3;
+ agmhl8[395]+=f_1*(kf1-sifipnt_3(108))/sicplpnt_3(108)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10109  Node number: 109 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1321,9 +1321,9 @@
  sitmpnt_3(109)=(sikmcpnt_3(109)*sitmpnt_3(109)+sidtt_3*(f_1*sitfipnt_3(109)+
    f_2*sitambpnt_3(109)))/(sikmcpnt_3(109)+sidtt_3*(f_1+f_2));
  y1mhvg8[108]+=f_1*sifipnt_3(109)*(sitmpnt_3(109)-sitvgpnt_3(109));
- agmhvg8[381]+=f_1*sifipnt_3(109)/sicpvgpnt_3(109)*sidtt_3;
+ agmhvg8[383]+=f_1*sifipnt_3(109)/sicpvgpnt_3(109)*sidtt_3;
  y1mhl8[108]+=f_1*(kf1-sifipnt_3(109))*(sitmpnt_3(109)-sitlpnt_3(109));
- agmhl8[397]+=f_1*(kf1-sifipnt_3(109))/sicplpnt_3(109)*sidtt_3;
+ agmhl8[399]+=f_1*(kf1-sifipnt_3(109))/sicplpnt_3(109)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10110  Node number: 110 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1332,9 +1332,9 @@
  sitmpnt_3(110)=(sikmcpnt_3(110)*sitmpnt_3(110)+sidtt_3*(f_1*sitfipnt_3(110)+
    f_2*sitambpnt_3(110)))/(sikmcpnt_3(110)+sidtt_3*(f_1+f_2));
  y1mhvg8[109]+=f_1*sifipnt_3(110)*(sitmpnt_3(110)-sitvgpnt_3(110));
- agmhvg8[383]+=f_1*sifipnt_3(110)/sicpvgpnt_3(110)*sidtt_3;
+ agmhvg8[385]+=f_1*sifipnt_3(110)/sicpvgpnt_3(110)*sidtt_3;
  y1mhl8[109]+=f_1*(kf1-sifipnt_3(110))*(sitmpnt_3(110)-sitlpnt_3(110));
- agmhl8[399]+=f_1*(kf1-sifipnt_3(110))/sicplpnt_3(110)*sidtt_3;
+ agmhl8[401]+=f_1*(kf1-sifipnt_3(110))/sicplpnt_3(110)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10111  Node number: 111 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1343,9 +1343,9 @@
  sitmpnt_3(111)=(sikmcpnt_3(111)*sitmpnt_3(111)+sidtt_3*(f_1*sitfipnt_3(111)+
    f_2*sitambpnt_3(111)))/(sikmcpnt_3(111)+sidtt_3*(f_1+f_2));
  y1mhvg8[110]+=f_1*sifipnt_3(111)*(sitmpnt_3(111)-sitvgpnt_3(111));
- agmhvg8[388]+=f_1*sifipnt_3(111)/sicpvgpnt_3(111)*sidtt_3;
+ agmhvg8[390]+=f_1*sifipnt_3(111)/sicpvgpnt_3(111)*sidtt_3;
  y1mhl8[110]+=f_1*(kf1-sifipnt_3(111))*(sitmpnt_3(111)-sitlpnt_3(111));
- agmhl8[404]+=f_1*(kf1-sifipnt_3(111))/sicplpnt_3(111)*sidtt_3;
+ agmhl8[406]+=f_1*(kf1-sifipnt_3(111))/sicplpnt_3(111)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10112  Node number: 112 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1354,9 +1354,9 @@
  sitmpnt_3(112)=(sikmcpnt_3(112)*sitmpnt_3(112)+sidtt_3*(f_1*sitfipnt_3(112)+
    f_2*sitambpnt_3(112)))/(sikmcpnt_3(112)+sidtt_3*(f_1+f_2));
  y1mhvg8[111]+=f_1*sifipnt_3(112)*(sitmpnt_3(112)-sitvgpnt_3(112));
- agmhvg8[391]+=f_1*sifipnt_3(112)/sicpvgpnt_3(112)*sidtt_3;
+ agmhvg8[393]+=f_1*sifipnt_3(112)/sicpvgpnt_3(112)*sidtt_3;
  y1mhl8[111]+=f_1*(kf1-sifipnt_3(112))*(sitmpnt_3(112)-sitlpnt_3(112));
- agmhl8[407]+=f_1*(kf1-sifipnt_3(112))/sicplpnt_3(112)*sidtt_3;
+ agmhl8[409]+=f_1*(kf1-sifipnt_3(112))/sicplpnt_3(112)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10113  Node number: 113 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1365,9 +1365,9 @@
  sitmpnt_3(113)=(sikmcpnt_3(113)*sitmpnt_3(113)+sidtt_3*(f_1*sitfipnt_3(113)+
    f_2*sitambpnt_3(113)))/(sikmcpnt_3(113)+sidtt_3*(f_1+f_2));
  y1mhvg8[112]+=f_1*sifipnt_3(113)*(sitmpnt_3(113)-sitvgpnt_3(113));
- agmhvg8[395]+=f_1*sifipnt_3(113)/sicpvgpnt_3(113)*sidtt_3;
+ agmhvg8[397]+=f_1*sifipnt_3(113)/sicpvgpnt_3(113)*sidtt_3;
  y1mhl8[112]+=f_1*(kf1-sifipnt_3(113))*(sitmpnt_3(113)-sitlpnt_3(113));
- agmhl8[411]+=f_1*(kf1-sifipnt_3(113))/sicplpnt_3(113)*sidtt_3;
+ agmhl8[413]+=f_1*(kf1-sifipnt_3(113))/sicplpnt_3(113)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10114  Node number: 114 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1376,9 +1376,9 @@
  sitmpnt_3(114)=(sikmcpnt_3(114)*sitmpnt_3(114)+sidtt_3*(f_1*sitfipnt_3(114)+
    f_2*sitambpnt_3(114)))/(sikmcpnt_3(114)+sidtt_3*(f_1+f_2));
  y1mhvg8[113]+=f_1*sifipnt_3(114)*(sitmpnt_3(114)-sitvgpnt_3(114));
- agmhvg8[397]+=f_1*sifipnt_3(114)/sicpvgpnt_3(114)*sidtt_3;
+ agmhvg8[399]+=f_1*sifipnt_3(114)/sicpvgpnt_3(114)*sidtt_3;
  y1mhl8[113]+=f_1*(kf1-sifipnt_3(114))*(sitmpnt_3(114)-sitlpnt_3(114));
- agmhl8[414]+=f_1*(kf1-sifipnt_3(114))/sicplpnt_3(114)*sidtt_3;
+ agmhl8[416]+=f_1*(kf1-sifipnt_3(114))/sicplpnt_3(114)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10115  Node number: 115 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1387,9 +1387,9 @@
  sitmpnt_3(115)=(sikmcpnt_3(115)*sitmpnt_3(115)+sidtt_3*(f_1*sitfipnt_3(115)+
    f_2*sitambpnt_3(115)))/(sikmcpnt_3(115)+sidtt_3*(f_1+f_2));
  y1mhvg8[114]+=f_1*sifipnt_3(115)*(sitmpnt_3(115)-sitvgpnt_3(115));
- agmhvg8[401]+=f_1*sifipnt_3(115)/sicpvgpnt_3(115)*sidtt_3;
+ agmhvg8[403]+=f_1*sifipnt_3(115)/sicpvgpnt_3(115)*sidtt_3;
  y1mhl8[114]+=f_1*(kf1-sifipnt_3(115))*(sitmpnt_3(115)-sitlpnt_3(115));
- agmhl8[419]+=f_1*(kf1-sifipnt_3(115))/sicplpnt_3(115)*sidtt_3;
+ agmhl8[421]+=f_1*(kf1-sifipnt_3(115))/sicplpnt_3(115)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10116  Node number: 116 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1398,9 +1398,9 @@
  sitmpnt_3(116)=(sikmcpnt_3(116)*sitmpnt_3(116)+sidtt_3*(f_1*sitfipnt_3(116)+
    f_2*sitambpnt_3(116)))/(sikmcpnt_3(116)+sidtt_3*(f_1+f_2));
  y1mhvg8[115]+=f_1*sifipnt_3(116)*(sitmpnt_3(116)-sitvgpnt_3(116));
- agmhvg8[403]+=f_1*sifipnt_3(116)/sicpvgpnt_3(116)*sidtt_3;
+ agmhvg8[405]+=f_1*sifipnt_3(116)/sicpvgpnt_3(116)*sidtt_3;
  y1mhl8[115]+=f_1*(kf1-sifipnt_3(116))*(sitmpnt_3(116)-sitlpnt_3(116));
- agmhl8[421]+=f_1*(kf1-sifipnt_3(116))/sicplpnt_3(116)*sidtt_3;
+ agmhl8[423]+=f_1*(kf1-sifipnt_3(116))/sicplpnt_3(116)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10117  Node number: 117 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1409,9 +1409,9 @@
  sitmpnt_3(117)=(sikmcpnt_3(117)*sitmpnt_3(117)+sidtt_3*(f_1*sitfipnt_3(117)+
    f_2*sitambpnt_3(117)))/(sikmcpnt_3(117)+sidtt_3*(f_1+f_2));
  y1mhvg8[116]+=f_1*sifipnt_3(117)*(sitmpnt_3(117)-sitvgpnt_3(117));
- agmhvg8[408]+=f_1*sifipnt_3(117)/sicpvgpnt_3(117)*sidtt_3;
+ agmhvg8[410]+=f_1*sifipnt_3(117)/sicpvgpnt_3(117)*sidtt_3;
  y1mhl8[116]+=f_1*(kf1-sifipnt_3(117))*(sitmpnt_3(117)-sitlpnt_3(117));
- agmhl8[426]+=f_1*(kf1-sifipnt_3(117))/sicplpnt_3(117)*sidtt_3;
+ agmhl8[428]+=f_1*(kf1-sifipnt_3(117))/sicplpnt_3(117)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10118  Node number: 118 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1420,9 +1420,9 @@
  sitmpnt_3(118)=(sikmcpnt_3(118)*sitmpnt_3(118)+sidtt_3*(f_1*sitfipnt_3(118)+
    f_2*sitambpnt_3(118)))/(sikmcpnt_3(118)+sidtt_3*(f_1+f_2));
  y1mhvg8[117]+=f_1*sifipnt_3(118)*(sitmpnt_3(118)-sitvgpnt_3(118));
- agmhvg8[410]+=f_1*sifipnt_3(118)/sicpvgpnt_3(118)*sidtt_3;
+ agmhvg8[412]+=f_1*sifipnt_3(118)/sicpvgpnt_3(118)*sidtt_3;
  y1mhl8[117]+=f_1*(kf1-sifipnt_3(118))*(sitmpnt_3(118)-sitlpnt_3(118));
- agmhl8[428]+=f_1*(kf1-sifipnt_3(118))/sicplpnt_3(118)*sidtt_3;
+ agmhl8[430]+=f_1*(kf1-sifipnt_3(118))/sicplpnt_3(118)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10119  Node number: 119 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1431,9 +1431,9 @@
  sitmpnt_3(119)=(sikmcpnt_3(119)*sitmpnt_3(119)+sidtt_3*(f_1*sitfipnt_3(119)+
    f_2*sitambpnt_3(119)))/(sikmcpnt_3(119)+sidtt_3*(f_1+f_2));
  y1mhvg8[118]+=f_1*sifipnt_3(119)*(sitmpnt_3(119)-sitvgpnt_3(119));
- agmhvg8[413]+=f_1*sifipnt_3(119)/sicpvgpnt_3(119)*sidtt_3;
+ agmhvg8[415]+=f_1*sifipnt_3(119)/sicpvgpnt_3(119)*sidtt_3;
  y1mhl8[118]+=f_1*(kf1-sifipnt_3(119))*(sitmpnt_3(119)-sitlpnt_3(119));
- agmhl8[431]+=f_1*(kf1-sifipnt_3(119))/sicplpnt_3(119)*sidtt_3;
+ agmhl8[433]+=f_1*(kf1-sifipnt_3(119))/sicplpnt_3(119)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10120  Node number: 120 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1442,9 +1442,9 @@
  sitmpnt_3(120)=(sikmcpnt_3(120)*sitmpnt_3(120)+sidtt_3*(f_1*sitfipnt_3(120)+
    f_2*sitambpnt_3(120)))/(sikmcpnt_3(120)+sidtt_3*(f_1+f_2));
  y1mhvg8[119]+=f_1*sifipnt_3(120)*(sitmpnt_3(120)-sitvgpnt_3(120));
- agmhvg8[416]+=f_1*sifipnt_3(120)/sicpvgpnt_3(120)*sidtt_3;
+ agmhvg8[418]+=f_1*sifipnt_3(120)/sicpvgpnt_3(120)*sidtt_3;
  y1mhl8[119]+=f_1*(kf1-sifipnt_3(120))*(sitmpnt_3(120)-sitlpnt_3(120));
- agmhl8[434]+=f_1*(kf1-sifipnt_3(120))/sicplpnt_3(120)*sidtt_3;
+ agmhl8[436]+=f_1*(kf1-sifipnt_3(120))/sicplpnt_3(120)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10121  Node number: 121 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1453,9 +1453,9 @@
  sitmpnt_3(121)=(sikmcpnt_3(121)*sitmpnt_3(121)+sidtt_3*(f_1*sitfipnt_3(121)+
    f_2*sitambpnt_3(121)))/(sikmcpnt_3(121)+sidtt_3*(f_1+f_2));
  y1mhvg8[120]+=f_1*sifipnt_3(121)*(sitmpnt_3(121)-sitvgpnt_3(121));
- agmhvg8[419]+=f_1*sifipnt_3(121)/sicpvgpnt_3(121)*sidtt_3;
+ agmhvg8[421]+=f_1*sifipnt_3(121)/sicpvgpnt_3(121)*sidtt_3;
  y1mhl8[120]+=f_1*(kf1-sifipnt_3(121))*(sitmpnt_3(121)-sitlpnt_3(121));
- agmhl8[437]+=f_1*(kf1-sifipnt_3(121))/sicplpnt_3(121)*sidtt_3;
+ agmhl8[439]+=f_1*(kf1-sifipnt_3(121))/sicplpnt_3(121)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10122  Node number: 122 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1464,9 +1464,9 @@
  sitmpnt_3(122)=(sikmcpnt_3(122)*sitmpnt_3(122)+sidtt_3*(f_1*sitfipnt_3(122)+
    f_2*sitambpnt_3(122)))/(sikmcpnt_3(122)+sidtt_3*(f_1+f_2));
  y1mhvg8[121]+=f_1*sifipnt_3(122)*(sitmpnt_3(122)-sitvgpnt_3(122));
- agmhvg8[421]+=f_1*sifipnt_3(122)/sicpvgpnt_3(122)*sidtt_3;
+ agmhvg8[423]+=f_1*sifipnt_3(122)/sicpvgpnt_3(122)*sidtt_3;
  y1mhl8[121]+=f_1*(kf1-sifipnt_3(122))*(sitmpnt_3(122)-sitlpnt_3(122));
- agmhl8[439]+=f_1*(kf1-sifipnt_3(122))/sicplpnt_3(122)*sidtt_3;
+ agmhl8[441]+=f_1*(kf1-sifipnt_3(122))/sicplpnt_3(122)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10123  Node number: 123 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1475,9 +1475,9 @@
  sitmpnt_3(123)=(sikmcpnt_3(123)*sitmpnt_3(123)+sidtt_3*(f_1*sitfipnt_3(123)+
    f_2*sitambpnt_3(123)))/(sikmcpnt_3(123)+sidtt_3*(f_1+f_2));
  y1mhvg8[122]+=f_1*sifipnt_3(123)*(sitmpnt_3(123)-sitvgpnt_3(123));
- agmhvg8[426]+=f_1*sifipnt_3(123)/sicpvgpnt_3(123)*sidtt_3;
+ agmhvg8[428]+=f_1*sifipnt_3(123)/sicpvgpnt_3(123)*sidtt_3;
  y1mhl8[122]+=f_1*(kf1-sifipnt_3(123))*(sitmpnt_3(123)-sitlpnt_3(123));
- agmhl8[444]+=f_1*(kf1-sifipnt_3(123))/sicplpnt_3(123)*sidtt_3;
+ agmhl8[446]+=f_1*(kf1-sifipnt_3(123))/sicplpnt_3(123)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10124  Node number: 124 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1486,9 +1486,9 @@
  sitmpnt_3(124)=(sikmcpnt_3(124)*sitmpnt_3(124)+sidtt_3*(f_1*sitfipnt_3(124)+
    f_2*sitambpnt_3(124)))/(sikmcpnt_3(124)+sidtt_3*(f_1+f_2));
  y1mhvg8[123]+=f_1*sifipnt_3(124)*(sitmpnt_3(124)-sitvgpnt_3(124));
- agmhvg8[432]+=f_1*sifipnt_3(124)/sicpvgpnt_3(124)*sidtt_3;
+ agmhvg8[434]+=f_1*sifipnt_3(124)/sicpvgpnt_3(124)*sidtt_3;
  y1mhl8[123]+=f_1*(kf1-sifipnt_3(124))*(sitmpnt_3(124)-sitlpnt_3(124));
- agmhl8[450]+=f_1*(kf1-sifipnt_3(124))/sicplpnt_3(124)*sidtt_3;
+ agmhl8[452]+=f_1*(kf1-sifipnt_3(124))/sicplpnt_3(124)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10125  Node number: 125 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1497,9 +1497,9 @@
  sitmpnt_3(125)=(sikmcpnt_3(125)*sitmpnt_3(125)+sidtt_3*(f_1*sitfipnt_3(125)+
    f_2*sitambpnt_3(125)))/(sikmcpnt_3(125)+sidtt_3*(f_1+f_2));
  y1mhvg8[124]+=f_1*sifipnt_3(125)*(sitmpnt_3(125)-sitvgpnt_3(125));
- agmhvg8[435]+=f_1*sifipnt_3(125)/sicpvgpnt_3(125)*sidtt_3;
+ agmhvg8[437]+=f_1*sifipnt_3(125)/sicpvgpnt_3(125)*sidtt_3;
  y1mhl8[124]+=f_1*(kf1-sifipnt_3(125))*(sitmpnt_3(125)-sitlpnt_3(125));
- agmhl8[453]+=f_1*(kf1-sifipnt_3(125))/sicplpnt_3(125)*sidtt_3;
+ agmhl8[455]+=f_1*(kf1-sifipnt_3(125))/sicplpnt_3(125)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10126  Node number: 126 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1508,9 +1508,9 @@
  sitmpnt_3(126)=(sikmcpnt_3(126)*sitmpnt_3(126)+sidtt_3*(f_1*sitfipnt_3(126)+
    f_2*sitambpnt_3(126)))/(sikmcpnt_3(126)+sidtt_3*(f_1+f_2));
  y1mhvg8[125]+=f_1*sifipnt_3(126)*(sitmpnt_3(126)-sitvgpnt_3(126));
- agmhvg8[437]+=f_1*sifipnt_3(126)/sicpvgpnt_3(126)*sidtt_3;
+ agmhvg8[439]+=f_1*sifipnt_3(126)/sicpvgpnt_3(126)*sidtt_3;
  y1mhl8[125]+=f_1*(kf1-sifipnt_3(126))*(sitmpnt_3(126)-sitlpnt_3(126));
- agmhl8[455]+=f_1*(kf1-sifipnt_3(126))/sicplpnt_3(126)*sidtt_3;
+ agmhl8[457]+=f_1*(kf1-sifipnt_3(126))/sicplpnt_3(126)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10127  Node number: 127 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1519,9 +1519,9 @@
  sitmpnt_3(127)=(sikmcpnt_3(127)*sitmpnt_3(127)+sidtt_3*(f_1*sitfipnt_3(127)+
    f_2*sitambpnt_3(127)))/(sikmcpnt_3(127)+sidtt_3*(f_1+f_2));
  y1mhvg8[126]+=f_1*sifipnt_3(127)*(sitmpnt_3(127)-sitvgpnt_3(127));
- agmhvg8[440]+=f_1*sifipnt_3(127)/sicpvgpnt_3(127)*sidtt_3;
+ agmhvg8[442]+=f_1*sifipnt_3(127)/sicpvgpnt_3(127)*sidtt_3;
  y1mhl8[126]+=f_1*(kf1-sifipnt_3(127))*(sitmpnt_3(127)-sitlpnt_3(127));
- agmhl8[459]+=f_1*(kf1-sifipnt_3(127))/sicplpnt_3(127)*sidtt_3;
+ agmhl8[461]+=f_1*(kf1-sifipnt_3(127))/sicplpnt_3(127)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10128  Node number: 128 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1530,9 +1530,9 @@
  sitmpnt_3(128)=(sikmcpnt_3(128)*sitmpnt_3(128)+sidtt_3*(f_1*sitfipnt_3(128)+
    f_2*sitambpnt_3(128)))/(sikmcpnt_3(128)+sidtt_3*(f_1+f_2));
  y1mhvg8[127]+=f_1*sifipnt_3(128)*(sitmpnt_3(128)-sitvgpnt_3(128));
- agmhvg8[443]+=f_1*sifipnt_3(128)/sicpvgpnt_3(128)*sidtt_3;
+ agmhvg8[445]+=f_1*sifipnt_3(128)/sicpvgpnt_3(128)*sidtt_3;
  y1mhl8[127]+=f_1*(kf1-sifipnt_3(128))*(sitmpnt_3(128)-sitlpnt_3(128));
- agmhl8[462]+=f_1*(kf1-sifipnt_3(128))/sicplpnt_3(128)*sidtt_3;
+ agmhl8[464]+=f_1*(kf1-sifipnt_3(128))/sicplpnt_3(128)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10129  Node number: 129 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1541,9 +1541,9 @@
  sitmpnt_3(129)=(sikmcpnt_3(129)*sitmpnt_3(129)+sidtt_3*(f_1*sitfipnt_3(129)+
    f_2*sitambpnt_3(129)))/(sikmcpnt_3(129)+sidtt_3*(f_1+f_2));
  y1mhvg8[128]+=f_1*sifipnt_3(129)*(sitmpnt_3(129)-sitvgpnt_3(129));
- agmhvg8[448]+=f_1*sifipnt_3(129)/sicpvgpnt_3(129)*sidtt_3;
+ agmhvg8[450]+=f_1*sifipnt_3(129)/sicpvgpnt_3(129)*sidtt_3;
  y1mhl8[128]+=f_1*(kf1-sifipnt_3(129))*(sitmpnt_3(129)-sitlpnt_3(129));
- agmhl8[467]+=f_1*(kf1-sifipnt_3(129))/sicplpnt_3(129)*sidtt_3;
+ agmhl8[469]+=f_1*(kf1-sifipnt_3(129))/sicplpnt_3(129)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10130  Node number: 130 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1552,9 +1552,9 @@
  sitmpnt_3(130)=(sikmcpnt_3(130)*sitmpnt_3(130)+sidtt_3*(f_1*sitfipnt_3(130)+
    f_2*sitambpnt_3(130)))/(sikmcpnt_3(130)+sidtt_3*(f_1+f_2));
  y1mhvg8[129]+=f_1*sifipnt_3(130)*(sitmpnt_3(130)-sitvgpnt_3(130));
- agmhvg8[451]+=f_1*sifipnt_3(130)/sicpvgpnt_3(130)*sidtt_3;
+ agmhvg8[453]+=f_1*sifipnt_3(130)/sicpvgpnt_3(130)*sidtt_3;
  y1mhl8[129]+=f_1*(kf1-sifipnt_3(130))*(sitmpnt_3(130)-sitlpnt_3(130));
- agmhl8[470]+=f_1*(kf1-sifipnt_3(130))/sicplpnt_3(130)*sidtt_3;
+ agmhl8[472]+=f_1*(kf1-sifipnt_3(130))/sicplpnt_3(130)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10131  Node number: 131 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1563,9 +1563,9 @@
  sitmpnt_3(131)=(sikmcpnt_3(131)*sitmpnt_3(131)+sidtt_3*(f_1*sitfipnt_3(131)+
    f_2*sitambpnt_3(131)))/(sikmcpnt_3(131)+sidtt_3*(f_1+f_2));
  y1mhvg8[130]+=f_1*sifipnt_3(131)*(sitmpnt_3(131)-sitvgpnt_3(131));
- agmhvg8[455]+=f_1*sifipnt_3(131)/sicpvgpnt_3(131)*sidtt_3;
+ agmhvg8[457]+=f_1*sifipnt_3(131)/sicpvgpnt_3(131)*sidtt_3;
  y1mhl8[130]+=f_1*(kf1-sifipnt_3(131))*(sitmpnt_3(131)-sitlpnt_3(131));
- agmhl8[474]+=f_1*(kf1-sifipnt_3(131))/sicplpnt_3(131)*sidtt_3;
+ agmhl8[476]+=f_1*(kf1-sifipnt_3(131))/sicplpnt_3(131)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10132  Node number: 132 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1574,9 +1574,9 @@
  sitmpnt_3(132)=(sikmcpnt_3(132)*sitmpnt_3(132)+sidtt_3*(f_1*sitfipnt_3(132)+
    f_2*sitambpnt_3(132)))/(sikmcpnt_3(132)+sidtt_3*(f_1+f_2));
  y1mhvg8[131]+=f_1*sifipnt_3(132)*(sitmpnt_3(132)-sitvgpnt_3(132));
- agmhvg8[460]+=f_1*sifipnt_3(132)/sicpvgpnt_3(132)*sidtt_3;
+ agmhvg8[462]+=f_1*sifipnt_3(132)/sicpvgpnt_3(132)*sidtt_3;
  y1mhl8[131]+=f_1*(kf1-sifipnt_3(132))*(sitmpnt_3(132)-sitlpnt_3(132));
- agmhl8[480]+=f_1*(kf1-sifipnt_3(132))/sicplpnt_3(132)*sidtt_3;
+ agmhl8[482]+=f_1*(kf1-sifipnt_3(132))/sicplpnt_3(132)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10133  Node number: 133 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1585,9 +1585,9 @@
  sitmpnt_3(133)=(sikmcpnt_3(133)*sitmpnt_3(133)+sidtt_3*(f_1*sitfipnt_3(133)+
    f_2*sitambpnt_3(133)))/(sikmcpnt_3(133)+sidtt_3*(f_1+f_2));
  y1mhvg8[132]+=f_1*sifipnt_3(133)*(sitmpnt_3(133)-sitvgpnt_3(133));
- agmhvg8[465]+=f_1*sifipnt_3(133)/sicpvgpnt_3(133)*sidtt_3;
+ agmhvg8[467]+=f_1*sifipnt_3(133)/sicpvgpnt_3(133)*sidtt_3;
  y1mhl8[132]+=f_1*(kf1-sifipnt_3(133))*(sitmpnt_3(133)-sitlpnt_3(133));
- agmhl8[485]+=f_1*(kf1-sifipnt_3(133))/sicplpnt_3(133)*sidtt_3;
+ agmhl8[487]+=f_1*(kf1-sifipnt_3(133))/sicplpnt_3(133)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10134  Node number: 134 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1596,9 +1596,9 @@
  sitmpnt_3(134)=(sikmcpnt_3(134)*sitmpnt_3(134)+sidtt_3*(f_1*sitfipnt_3(134)+
    f_2*sitambpnt_3(134)))/(sikmcpnt_3(134)+sidtt_3*(f_1+f_2));
  y1mhvg8[133]+=f_1*sifipnt_3(134)*(sitmpnt_3(134)-sitvgpnt_3(134));
- agmhvg8[470]+=f_1*sifipnt_3(134)/sicpvgpnt_3(134)*sidtt_3;
+ agmhvg8[472]+=f_1*sifipnt_3(134)/sicpvgpnt_3(134)*sidtt_3;
  y1mhl8[133]+=f_1*(kf1-sifipnt_3(134))*(sitmpnt_3(134)-sitlpnt_3(134));
- agmhl8[490]+=f_1*(kf1-sifipnt_3(134))/sicplpnt_3(134)*sidtt_3;
+ agmhl8[492]+=f_1*(kf1-sifipnt_3(134))/sicplpnt_3(134)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10135  Node number: 135 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1607,9 +1607,9 @@
  sitmpnt_3(135)=(sikmcpnt_3(135)*sitmpnt_3(135)+sidtt_3*(f_1*sitfipnt_3(135)+
    f_2*sitambpnt_3(135)))/(sikmcpnt_3(135)+sidtt_3*(f_1+f_2));
  y1mhvg8[134]+=f_1*sifipnt_3(135)*(sitmpnt_3(135)-sitvgpnt_3(135));
- agmhvg8[473]+=f_1*sifipnt_3(135)/sicpvgpnt_3(135)*sidtt_3;
+ agmhvg8[475]+=f_1*sifipnt_3(135)/sicpvgpnt_3(135)*sidtt_3;
  y1mhl8[134]+=f_1*(kf1-sifipnt_3(135))*(sitmpnt_3(135)-sitlpnt_3(135));
- agmhl8[493]+=f_1*(kf1-sifipnt_3(135))/sicplpnt_3(135)*sidtt_3;
+ agmhl8[495]+=f_1*(kf1-sifipnt_3(135))/sicplpnt_3(135)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10136  Node number: 136 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1618,9 +1618,9 @@
  sitmpnt_3(136)=(sikmcpnt_3(136)*sitmpnt_3(136)+sidtt_3*(f_1*sitfipnt_3(136)+
    f_2*sitambpnt_3(136)))/(sikmcpnt_3(136)+sidtt_3*(f_1+f_2));
  y1mhvg8[135]+=f_1*sifipnt_3(136)*(sitmpnt_3(136)-sitvgpnt_3(136));
- agmhvg8[478]+=f_1*sifipnt_3(136)/sicpvgpnt_3(136)*sidtt_3;
+ agmhvg8[480]+=f_1*sifipnt_3(136)/sicpvgpnt_3(136)*sidtt_3;
  y1mhl8[135]+=f_1*(kf1-sifipnt_3(136))*(sitmpnt_3(136)-sitlpnt_3(136));
- agmhl8[498]+=f_1*(kf1-sifipnt_3(136))/sicplpnt_3(136)*sidtt_3;
+ agmhl8[500]+=f_1*(kf1-sifipnt_3(136))/sicplpnt_3(136)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10137  Node number: 137 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1629,9 +1629,9 @@
  sitmpnt_3(137)=(sikmcpnt_3(137)*sitmpnt_3(137)+sidtt_3*(f_1*sitfipnt_3(137)+
    f_2*sitambpnt_3(137)))/(sikmcpnt_3(137)+sidtt_3*(f_1+f_2));
  y1mhvg8[136]+=f_1*sifipnt_3(137)*(sitmpnt_3(137)-sitvgpnt_3(137));
- agmhvg8[481]+=f_1*sifipnt_3(137)/sicpvgpnt_3(137)*sidtt_3;
+ agmhvg8[483]+=f_1*sifipnt_3(137)/sicpvgpnt_3(137)*sidtt_3;
  y1mhl8[136]+=f_1*(kf1-sifipnt_3(137))*(sitmpnt_3(137)-sitlpnt_3(137));
- agmhl8[501]+=f_1*(kf1-sifipnt_3(137))/sicplpnt_3(137)*sidtt_3;
+ agmhl8[503]+=f_1*(kf1-sifipnt_3(137))/sicplpnt_3(137)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10138  Node number: 138 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1640,9 +1640,9 @@
  sitmpnt_3(138)=(sikmcpnt_3(138)*sitmpnt_3(138)+sidtt_3*(f_1*sitfipnt_3(138)+
    f_2*sitambpnt_3(138)))/(sikmcpnt_3(138)+sidtt_3*(f_1+f_2));
  y1mhvg8[137]+=f_1*sifipnt_3(138)*(sitmpnt_3(138)-sitvgpnt_3(138));
- agmhvg8[483]+=f_1*sifipnt_3(138)/sicpvgpnt_3(138)*sidtt_3;
+ agmhvg8[485]+=f_1*sifipnt_3(138)/sicpvgpnt_3(138)*sidtt_3;
  y1mhl8[137]+=f_1*(kf1-sifipnt_3(138))*(sitmpnt_3(138)-sitlpnt_3(138));
- agmhl8[503]+=f_1*(kf1-sifipnt_3(138))/sicplpnt_3(138)*sidtt_3;
+ agmhl8[505]+=f_1*(kf1-sifipnt_3(138))/sicplpnt_3(138)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10139  Node number: 139 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1651,9 +1651,9 @@
  sitmpnt_3(139)=(sikmcpnt_3(139)*sitmpnt_3(139)+sidtt_3*(f_1*sitfipnt_3(139)+
    f_2*sitambpnt_3(139)))/(sikmcpnt_3(139)+sidtt_3*(f_1+f_2));
  y1mhvg8[138]+=f_1*sifipnt_3(139)*(sitmpnt_3(139)-sitvgpnt_3(139));
- agmhvg8[486]+=f_1*sifipnt_3(139)/sicpvgpnt_3(139)*sidtt_3;
+ agmhvg8[488]+=f_1*sifipnt_3(139)/sicpvgpnt_3(139)*sidtt_3;
  y1mhl8[138]+=f_1*(kf1-sifipnt_3(139))*(sitmpnt_3(139)-sitlpnt_3(139));
- agmhl8[506]+=f_1*(kf1-sifipnt_3(139))/sicplpnt_3(139)*sidtt_3;
+ agmhl8[508]+=f_1*(kf1-sifipnt_3(139))/sicplpnt_3(139)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10140  Node number: 140 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1662,9 +1662,9 @@
  sitmpnt_3(140)=(sikmcpnt_3(140)*sitmpnt_3(140)+sidtt_3*(f_1*sitfipnt_3(140)+
    f_2*sitambpnt_3(140)))/(sikmcpnt_3(140)+sidtt_3*(f_1+f_2));
  y1mhvg8[139]+=f_1*sifipnt_3(140)*(sitmpnt_3(140)-sitvgpnt_3(140));
- agmhvg8[490]+=f_1*sifipnt_3(140)/sicpvgpnt_3(140)*sidtt_3;
+ agmhvg8[492]+=f_1*sifipnt_3(140)/sicpvgpnt_3(140)*sidtt_3;
  y1mhl8[139]+=f_1*(kf1-sifipnt_3(140))*(sitmpnt_3(140)-sitlpnt_3(140));
- agmhl8[510]+=f_1*(kf1-sifipnt_3(140))/sicplpnt_3(140)*sidtt_3;
+ agmhl8[512]+=f_1*(kf1-sifipnt_3(140))/sicplpnt_3(140)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10141  Node number: 141 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1673,9 +1673,9 @@
  sitmpnt_3(141)=(sikmcpnt_3(141)*sitmpnt_3(141)+sidtt_3*(f_1*sitfipnt_3(141)+
    f_2*sitambpnt_3(141)))/(sikmcpnt_3(141)+sidtt_3*(f_1+f_2));
  y1mhvg8[140]+=f_1*sifipnt_3(141)*(sitmpnt_3(141)-sitvgpnt_3(141));
- agmhvg8[494]+=f_1*sifipnt_3(141)/sicpvgpnt_3(141)*sidtt_3;
+ agmhvg8[496]+=f_1*sifipnt_3(141)/sicpvgpnt_3(141)*sidtt_3;
  y1mhl8[140]+=f_1*(kf1-sifipnt_3(141))*(sitmpnt_3(141)-sitlpnt_3(141));
- agmhl8[514]+=f_1*(kf1-sifipnt_3(141))/sicplpnt_3(141)*sidtt_3;
+ agmhl8[516]+=f_1*(kf1-sifipnt_3(141))/sicplpnt_3(141)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10142  Node number: 142 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1684,9 +1684,9 @@
  sitmpnt_3(142)=(sikmcpnt_3(142)*sitmpnt_3(142)+sidtt_3*(f_1*sitfipnt_3(142)+
    f_2*sitambpnt_3(142)))/(sikmcpnt_3(142)+sidtt_3*(f_1+f_2));
  y1mhvg8[141]+=f_1*sifipnt_3(142)*(sitmpnt_3(142)-sitvgpnt_3(142));
- agmhvg8[499]+=f_1*sifipnt_3(142)/sicpvgpnt_3(142)*sidtt_3;
+ agmhvg8[501]+=f_1*sifipnt_3(142)/sicpvgpnt_3(142)*sidtt_3;
  y1mhl8[141]+=f_1*(kf1-sifipnt_3(142))*(sitmpnt_3(142)-sitlpnt_3(142));
- agmhl8[519]+=f_1*(kf1-sifipnt_3(142))/sicplpnt_3(142)*sidtt_3;
+ agmhl8[521]+=f_1*(kf1-sifipnt_3(142))/sicplpnt_3(142)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10143  Node number: 143 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1695,9 +1695,9 @@
  sitmpnt_3(143)=(sikmcpnt_3(143)*sitmpnt_3(143)+sidtt_3*(f_1*sitfipnt_3(143)+
    f_2*sitambpnt_3(143)))/(sikmcpnt_3(143)+sidtt_3*(f_1+f_2));
  y1mhvg8[142]+=f_1*sifipnt_3(143)*(sitmpnt_3(143)-sitvgpnt_3(143));
- agmhvg8[503]+=f_1*sifipnt_3(143)/sicpvgpnt_3(143)*sidtt_3;
+ agmhvg8[505]+=f_1*sifipnt_3(143)/sicpvgpnt_3(143)*sidtt_3;
  y1mhl8[142]+=f_1*(kf1-sifipnt_3(143))*(sitmpnt_3(143)-sitlpnt_3(143));
- agmhl8[523]+=f_1*(kf1-sifipnt_3(143))/sicplpnt_3(143)*sidtt_3;
+ agmhl8[525]+=f_1*(kf1-sifipnt_3(143))/sicplpnt_3(143)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10144  Node number: 144 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1706,9 +1706,9 @@
  sitmpnt_3(144)=(sikmcpnt_3(144)*sitmpnt_3(144)+sidtt_3*(f_1*sitfipnt_3(144)+
    f_2*sitambpnt_3(144)))/(sikmcpnt_3(144)+sidtt_3*(f_1+f_2));
  y1mhvg8[143]+=f_1*sifipnt_3(144)*(sitmpnt_3(144)-sitvgpnt_3(144));
- agmhvg8[507]+=f_1*sifipnt_3(144)/sicpvgpnt_3(144)*sidtt_3;
+ agmhvg8[509]+=f_1*sifipnt_3(144)/sicpvgpnt_3(144)*sidtt_3;
  y1mhl8[143]+=f_1*(kf1-sifipnt_3(144))*(sitmpnt_3(144)-sitlpnt_3(144));
- agmhl8[527]+=f_1*(kf1-sifipnt_3(144))/sicplpnt_3(144)*sidtt_3;
+ agmhl8[529]+=f_1*(kf1-sifipnt_3(144))/sicplpnt_3(144)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10145  Node number: 145 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1717,9 +1717,9 @@
  sitmpnt_3(145)=(sikmcpnt_3(145)*sitmpnt_3(145)+sidtt_3*(f_1*sitfipnt_3(145)+
    f_2*sitambpnt_3(145)))/(sikmcpnt_3(145)+sidtt_3*(f_1+f_2));
  y1mhvg8[144]+=f_1*sifipnt_3(145)*(sitmpnt_3(145)-sitvgpnt_3(145));
- agmhvg8[510]+=f_1*sifipnt_3(145)/sicpvgpnt_3(145)*sidtt_3;
+ agmhvg8[512]+=f_1*sifipnt_3(145)/sicpvgpnt_3(145)*sidtt_3;
  y1mhl8[144]+=f_1*(kf1-sifipnt_3(145))*(sitmpnt_3(145)-sitlpnt_3(145));
- agmhl8[530]+=f_1*(kf1-sifipnt_3(145))/sicplpnt_3(145)*sidtt_3;
+ agmhl8[532]+=f_1*(kf1-sifipnt_3(145))/sicplpnt_3(145)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10146  Node number: 146 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1728,9 +1728,9 @@
  sitmpnt_3(146)=(sikmcpnt_3(146)*sitmpnt_3(146)+sidtt_3*(f_1*sitfipnt_3(146)+
    f_2*sitambpnt_3(146)))/(sikmcpnt_3(146)+sidtt_3*(f_1+f_2));
  y1mhvg8[145]+=f_1*sifipnt_3(146)*(sitmpnt_3(146)-sitvgpnt_3(146));
- agmhvg8[512]+=f_1*sifipnt_3(146)/sicpvgpnt_3(146)*sidtt_3;
+ agmhvg8[514]+=f_1*sifipnt_3(146)/sicpvgpnt_3(146)*sidtt_3;
  y1mhl8[145]+=f_1*(kf1-sifipnt_3(146))*(sitmpnt_3(146)-sitlpnt_3(146));
- agmhl8[532]+=f_1*(kf1-sifipnt_3(146))/sicplpnt_3(146)*sidtt_3;
+ agmhl8[534]+=f_1*(kf1-sifipnt_3(146))/sicplpnt_3(146)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10147  Node number: 147 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1739,9 +1739,9 @@
  sitmpnt_3(147)=(sikmcpnt_3(147)*sitmpnt_3(147)+sidtt_3*(f_1*sitfipnt_3(147)+
    f_2*sitambpnt_3(147)))/(sikmcpnt_3(147)+sidtt_3*(f_1+f_2));
  y1mhvg8[146]+=f_1*sifipnt_3(147)*(sitmpnt_3(147)-sitvgpnt_3(147));
- agmhvg8[514]+=f_1*sifipnt_3(147)/sicpvgpnt_3(147)*sidtt_3;
+ agmhvg8[516]+=f_1*sifipnt_3(147)/sicpvgpnt_3(147)*sidtt_3;
  y1mhl8[146]+=f_1*(kf1-sifipnt_3(147))*(sitmpnt_3(147)-sitlpnt_3(147));
- agmhl8[534]+=f_1*(kf1-sifipnt_3(147))/sicplpnt_3(147)*sidtt_3;
+ agmhl8[536]+=f_1*(kf1-sifipnt_3(147))/sicplpnt_3(147)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10148  Node number: 148 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1750,9 +1750,9 @@
  sitmpnt_3(148)=(sikmcpnt_3(148)*sitmpnt_3(148)+sidtt_3*(f_1*sitfipnt_3(148)+
    f_2*sitambpnt_3(148)))/(sikmcpnt_3(148)+sidtt_3*(f_1+f_2));
  y1mhvg8[147]+=f_1*sifipnt_3(148)*(sitmpnt_3(148)-sitvgpnt_3(148));
- agmhvg8[516]+=f_1*sifipnt_3(148)/sicpvgpnt_3(148)*sidtt_3;
+ agmhvg8[518]+=f_1*sifipnt_3(148)/sicpvgpnt_3(148)*sidtt_3;
  y1mhl8[147]+=f_1*(kf1-sifipnt_3(148))*(sitmpnt_3(148)-sitlpnt_3(148));
- agmhl8[536]+=f_1*(kf1-sifipnt_3(148))/sicplpnt_3(148)*sidtt_3;
+ agmhl8[538]+=f_1*(kf1-sifipnt_3(148))/sicplpnt_3(148)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10149  Node number: 149 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1761,9 +1761,9 @@
  sitmpnt_3(149)=(sikmcpnt_3(149)*sitmpnt_3(149)+sidtt_3*(f_1*sitfipnt_3(149)+
    f_2*sitambpnt_3(149)))/(sikmcpnt_3(149)+sidtt_3*(f_1+f_2));
  y1mhvg8[148]+=f_1*sifipnt_3(149)*(sitmpnt_3(149)-sitvgpnt_3(149));
- agmhvg8[522]+=f_1*sifipnt_3(149)/sicpvgpnt_3(149)*sidtt_3;
+ agmhvg8[524]+=f_1*sifipnt_3(149)/sicpvgpnt_3(149)*sidtt_3;
  y1mhl8[148]+=f_1*(kf1-sifipnt_3(149))*(sitmpnt_3(149)-sitlpnt_3(149));
- agmhl8[542]+=f_1*(kf1-sifipnt_3(149))/sicplpnt_3(149)*sidtt_3;
+ agmhl8[544]+=f_1*(kf1-sifipnt_3(149))/sicplpnt_3(149)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10150  Node number: 150 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1772,9 +1772,9 @@
  sitmpnt_3(150)=(sikmcpnt_3(150)*sitmpnt_3(150)+sidtt_3*(f_1*sitfipnt_3(150)+
    f_2*sitambpnt_3(150)))/(sikmcpnt_3(150)+sidtt_3*(f_1+f_2));
  y1mhvg8[149]+=f_1*sifipnt_3(150)*(sitmpnt_3(150)-sitvgpnt_3(150));
- agmhvg8[526]+=f_1*sifipnt_3(150)/sicpvgpnt_3(150)*sidtt_3;
+ agmhvg8[528]+=f_1*sifipnt_3(150)/sicpvgpnt_3(150)*sidtt_3;
  y1mhl8[149]+=f_1*(kf1-sifipnt_3(150))*(sitmpnt_3(150)-sitlpnt_3(150));
- agmhl8[546]+=f_1*(kf1-sifipnt_3(150))/sicplpnt_3(150)*sidtt_3;
+ agmhl8[548]+=f_1*(kf1-sifipnt_3(150))/sicplpnt_3(150)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10151  Node number: 151 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1783,9 +1783,9 @@
  sitmpnt_3(151)=(sikmcpnt_3(151)*sitmpnt_3(151)+sidtt_3*(f_1*sitfipnt_3(151)+
    f_2*sitambpnt_3(151)))/(sikmcpnt_3(151)+sidtt_3*(f_1+f_2));
  y1mhvg8[150]+=f_1*sifipnt_3(151)*(sitmpnt_3(151)-sitvgpnt_3(151));
- agmhvg8[531]+=f_1*sifipnt_3(151)/sicpvgpnt_3(151)*sidtt_3;
+ agmhvg8[533]+=f_1*sifipnt_3(151)/sicpvgpnt_3(151)*sidtt_3;
  y1mhl8[150]+=f_1*(kf1-sifipnt_3(151))*(sitmpnt_3(151)-sitlpnt_3(151));
- agmhl8[551]+=f_1*(kf1-sifipnt_3(151))/sicplpnt_3(151)*sidtt_3;
+ agmhl8[553]+=f_1*(kf1-sifipnt_3(151))/sicplpnt_3(151)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10152  Node number: 152 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1794,9 +1794,9 @@
  sitmpnt_3(152)=(sikmcpnt_3(152)*sitmpnt_3(152)+sidtt_3*(f_1*sitfipnt_3(152)+
    f_2*sitambpnt_3(152)))/(sikmcpnt_3(152)+sidtt_3*(f_1+f_2));
  y1mhvg8[151]+=f_1*sifipnt_3(152)*(sitmpnt_3(152)-sitvgpnt_3(152));
- agmhvg8[533]+=f_1*sifipnt_3(152)/sicpvgpnt_3(152)*sidtt_3;
+ agmhvg8[535]+=f_1*sifipnt_3(152)/sicpvgpnt_3(152)*sidtt_3;
  y1mhl8[151]+=f_1*(kf1-sifipnt_3(152))*(sitmpnt_3(152)-sitlpnt_3(152));
- agmhl8[553]+=f_1*(kf1-sifipnt_3(152))/sicplpnt_3(152)*sidtt_3;
+ agmhl8[555]+=f_1*(kf1-sifipnt_3(152))/sicplpnt_3(152)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10153  Node number: 153 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1805,9 +1805,9 @@
  sitmpnt_3(153)=(sikmcpnt_3(153)*sitmpnt_3(153)+sidtt_3*(f_1*sitfipnt_3(153)+
    f_2*sitambpnt_3(153)))/(sikmcpnt_3(153)+sidtt_3*(f_1+f_2));
  y1mhvg8[152]+=f_1*sifipnt_3(153)*(sitmpnt_3(153)-sitvgpnt_3(153));
- agmhvg8[535]+=f_1*sifipnt_3(153)/sicpvgpnt_3(153)*sidtt_3;
+ agmhvg8[537]+=f_1*sifipnt_3(153)/sicpvgpnt_3(153)*sidtt_3;
  y1mhl8[152]+=f_1*(kf1-sifipnt_3(153))*(sitmpnt_3(153)-sitlpnt_3(153));
- agmhl8[555]+=f_1*(kf1-sifipnt_3(153))/sicplpnt_3(153)*sidtt_3;
+ agmhl8[557]+=f_1*(kf1-sifipnt_3(153))/sicplpnt_3(153)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10154  Node number: 154 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
@@ -1816,9 +1816,9 @@
  sitmpnt_3(154)=(sikmcpnt_3(154)*sitmpnt_3(154)+sidtt_3*(f_1*sitfipnt_3(154)+
    f_2*sitambpnt_3(154)))/(sikmcpnt_3(154)+sidtt_3*(f_1+f_2));
  y1mhvg8[153]+=f_1*sifipnt_3(154)*(sitmpnt_3(154)-sitvgpnt_3(154));
- agmhvg8[537]+=f_1*sifipnt_3(154)/sicpvgpnt_3(154)*sidtt_3;
+ agmhvg8[539]+=f_1*sifipnt_3(154)/sicpvgpnt_3(154)*sidtt_3;
  y1mhl8[153]+=f_1*(kf1-sifipnt_3(154))*(sitmpnt_3(154)-sitlpnt_3(154));
- agmhl8[557]+=f_1*(kf1-sifipnt_3(154))/sicplpnt_3(154)*sidtt_3;
+ agmhl8[559]+=f_1*(kf1-sifipnt_3(154))/sicplpnt_3(154)*sidtt_3;
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10155  Node number: 155 (heat to the wall)
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/

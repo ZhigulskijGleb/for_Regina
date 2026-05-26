@@ -167,10 +167,6 @@
 /*global siicx0th40s202 */
 /*global sitx0th40s203 */
 /*global siicx0th40s203 */
-/*global sitx0td14s001 */
-/*global siicx0td14s001 */
-/*global sitx0td14s002 */
-/*global siicx0td14s002 */
 /*global sitx0tj41s201 */
 /*global siicx0tj41s201 */
 /*global sitx0tj41s202 */
@@ -653,14 +649,6 @@
 /*global sivax0th40s203 */
 /*global sivmx0th40s203 */
 /*global gcvmx0th40s203 */
-/*global gcvx0td14s001  */
-/*global sivax0td14s001 */
-/*global sivmx0td14s001 */
-/*global gcvmx0td14s001 */
-/*global gcvx0td14s002  */
-/*global sivax0td14s002 */
-/*global sivmx0td14s002 */
-/*global gcvmx0td14s002 */
 /*global gcvx0tj41s201  */
 /*global sivax0tj41s201 */
 /*global sivmx0tj41s201 */
@@ -1050,8 +1038,8 @@
   *  Equation: 10246   One valve on the line p-p:     175
   *  Equation: 10247   One valve on the line p-p:     176
   *  Equation: 10248   No valve on the line p-p:      177
-  *  Equation: 10249   One valve on the line p-p:     178
-  *  Equation: 10250   One valve on the line p-p:     179
+  *  Equation: 10249   No valve on the line p-p:      178
+  *  Equation: 10250   No valve on the line p-p:      179
   *  Equation: 10251   One valve on the line p-p:     180
   *  Equation: 10252   One valve on the line p-p:     181
   *  Equation: 10253   One valve on the line p-p:     182
@@ -1406,12 +1394,6 @@
  gcvx0th40s203=fmax(kf0,fmin(kf1,gcvx0th40s203+sidtt_3/
    (sitx0th40s203+kf1)*(float)siicx0th40s203));
  sivax0th40s203 = gcvx0th40s203; // Type: 0
- gcvx0td14s001=fmax(kf0,fmin(kf1,gcvx0td14s001+sidtt_3/
-   (sitx0td14s001+kf1)*(float)siicx0td14s001));
- sivax0td14s001 = gcvx0td14s001; // Type: 0
- gcvx0td14s002=fmax(kf0,fmin(kf1,gcvx0td14s002+sidtt_3/
-   (sitx0td14s002+kf1)*(float)siicx0td14s002));
- sivax0td14s002 = gcvx0td14s002; // Type: 0
  gcvx0tj41s201=fmax(kf0,fmin(kf1,gcvx0tj41s201+sidtt_3/
    (sitx0tj41s201+kf1)*(float)siicx0tj41s201));
  sivax0tj41s201 = gcvx0tj41s201; // Type: 0
@@ -2376,13 +2358,11 @@
   *  Equation: 10248   No valve on the line p-p:      177
   */
  /*
-  *  Equation: 10249   One valve on the line p-p:     178
+  *  Equation: 10249   No valve on the line p-p:      178
   */
- sivlvpp_3(178)=fmin(kf1,sivax0td14s001+gcvmx0td14s001+sivmx0td14s001);
  /*
-  *  Equation: 10250   One valve on the line p-p:     179
+  *  Equation: 10250   No valve on the line p-p:      179
   */
- sivlvpp_3(179)=fmin(kf1,sivax0td14s002+gcvmx0td14s002+sivmx0td14s002);
  /*
   *  Equation: 10251   One valve on the line p-p:     180
   */

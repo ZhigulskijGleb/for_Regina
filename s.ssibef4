@@ -1,0 +1,23 @@
+      segment ssibef4
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cc      Title:        User program before CMS task                    cc
+cc      Engineer:         Kalish S                                cc
+cc      System:           si                                 cc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+       if ((gcnx0td14d002.gt.0.).or.(gcnx0td14d001.gt.0.)) then
+       sivlvpp_4(50)=0.0
+       sivlvpp_4(46)=0.0
+       else 
+         if ((gcvx0td14s002.gt.0.05).and.(gcvx0td15s004.gt.0.05)) then
+         sivlvpp_4(50)=1.0
+         else
+         sivlvpp_4(50)=0.001
+         end if
+         if ((gcvx0td14s001.gt.0.05).and.(gcvx0td15s002.gt.0.05)) then
+         sivlvpp_4(46)=1.0
+         else
+         sivlvpp_4(46)=0.001
+         end if
+       end if
+      return
+      end

@@ -141,14 +141,13 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
  cc  Equation : 10001       Line node - bc: 1 active
  cc  Equation : 10002       Line node - bc: 2 active
  cc  Equation : 10003       Line node - bc: 3 active
- cc  Equation : 10004       Line node - bc: 4 active
- cc  Equation : 10005       Line node - bc: 5 active
- cc  Equation : 10006       Line node - bc: 7 active
- cc  Equation : 10007       Line node - bc: 9 active
- cc  Equation : 10008       Line node - bc: 10 active
- cc  Equation : 10009       Line node - bc: 11 active
- cc  Equation : 10010       Line node - bc: 12 active
- cc  Equation : 10011       Line node - bc: 14 active
+ cc  Equation : 10004       Line node - bc: 5 active
+ cc  Equation : 10005       Line node - bc: 7 active
+ cc  Equation : 10006       Line node - bc: 9 active
+ cc  Equation : 10007       Line node - bc: 10 active
+ cc  Equation : 10008       Line node - bc: 11 active
+ cc  Equation : 10009       Line node - bc: 12 active
+ cc  Equation : 10010       Line node - bc: 14 active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  double f_1,f_2,f_3,f_4,f_54,f_39,f_38,f_81,f_83,f_69,f_70,f_71,f_61,f_pp;
  static double kf0=0.0,kf1=1.0,eps=1.0e-8;
@@ -169,7 +168,7 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(1),&chfipnt_1(83),&chy28delpnt_1(83),&chvpnt_1(83),&siwsoundpnt_4(1,2),
    &chwsoundpnt_1(83,2),&sidpbpl_4(1),&chdpbpl_1(3));
- ysypbp5c(0,28,2,486,0,72,0,484,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(0,28,2,490,0,72,0,488,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc Equation : 10002 Line: 2, node: 3, bc: 2, alien: line# 9, node# 18, task sa_2
@@ -188,48 +187,29 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(3),&safipnt_2(18),&say28delpnt_2(18),&savpnt_2(18),&siwsoundpnt_4(3,2),
    &sawsoundpnt_2(18,2),&sidpbpl_4(2),&sadpbpl_2(9));
- ysypbp5c(1,28,12,496,2,74,10,494,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(1,28,12,500,2,74,10,498,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10003 Line: 3, node: 8, bc: 3, alien: line# 35, node# 156, task si_3
+ cc Equation : 10003 Line: 3, node: 44, bc: 3, alien: line# 34, node# 154, task si_3
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(3)=chkpi4*sidipbc_4(3)*sidipbc_4(3);
- yspflowp1c(&sipbc_4(3),&sifipnt_3(156),&sixfpnt_3(156),&sidlpnt_3(156),&sidvgpnt_3(156),&siznode_3(156),
-  &siypbc_3(35),&sikdpbc_3(35),&sifipbc_3(35),&sidpbc_3(35),&sipflowpb_4(3,2),&sipflowpbv_4(3,2));
- sizpbc_4(3)=sizpnt_4(8)+siypbc_4(3)-sizbc_4(3)-siypbc_3(35);
- yspflowp1c(&sippnt_4(8),&sifipnt_4(8),&sixfpnt_4(8),&sidlpnt_4(8),&sidvgpnt_4(8),&siznode_4(8),
+ yspflowp1c(&sipbc_4(3),&sifipnt_3(154),&sixfpnt_3(154),&sidlpnt_3(154),&sidvgpnt_3(154),&siznode_3(154),
+  &siypbc_3(34),&sikdpbc_3(34),&sifipbc_3(34),&sidpbc_3(34),&sipflowpb_4(3,2),&sipflowpbv_4(3,2));
+ sizpbc_4(3)=sizpnt_4(44)+siypbc_4(3)-sizbc_4(3)-siypbc_3(34);
+ yspflowp1c(&sippnt_4(44),&sifipnt_4(44),&sixfpnt_4(44),&sidlpnt_4(44),&sidvgpnt_4(44),&siznode_4(44),
   &siypbc_4(3),&sikdpbc_4(3),&sifipbc_4(3),&sidpbc_4(3),&sipflowpb_4(3,1),&sipflowpbv_4(3,1));
  f_54=sivlvpbc_4(3)*sivlvpbc_4(3)*siksipbc_4(3)*siksipbc_4(3);
- yspbfngc(2,28,&sipflowpbv_4(1,1),&f_54,&sipflowpb_4(1,1),&sidvgpnt_p_3(156),&sidlpnt_p_3(156),
-   &sidvgpnt_4(8),&sidvgpnt_3(156),&sidlpnt_4(8),&sidlpnt_3(156),&sidpbc_4(3),&sidpbc_3(35),
-   &sifipbc_4(3),&sifipbc_3(35),&sizpbc_4(3),&sispbc_4(3),&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),
+ yspbfngc(2,28,&sipflowpbv_4(1,1),&f_54,&sipflowpb_4(1,1),&sidvgpnt_p_3(154),&sidlpnt_p_3(154),
+   &sidvgpnt_4(44),&sidvgpnt_3(154),&sidlpnt_4(44),&sidlpnt_3(154),&sidpbc_4(3),&sidpbc_3(34),
+   &sifipbc_4(3),&sifipbc_3(34),&sizpbc_4(3),&sispbc_4(3),&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
-   &sifipnt_4(8),&sifipnt_3(156),&siy28delpnt_3(156),&sivpnt_3(156),&siwsoundpnt_4(8,2),
-   &siwsoundpnt_3(156,2),&sidpbpl_4(3),&sidpbpl_3(35));
- ysypbp5c(2,28,44,528,7,79,42,526,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+   &sifipnt_4(44),&sifipnt_3(154),&siy28delpnt_3(154),&sivpnt_3(154),&siwsoundpnt_4(44,2),
+   &siwsoundpnt_3(154,2),&sidpbpl_4(3),&sidpbpl_3(34));
+ ysypbp5c(2,28,279,767,43,115,276,764,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10004 Line: 4, node: 9, bc: 4, alien: line# 34, node# 155, task si_3
- cc    Current line is active
- cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- sispbc_4(4)=chkpi4*sidipbc_4(4)*sidipbc_4(4);
- yspflowp1c(&sipbc_4(4),&sifipnt_3(155),&sixfpnt_3(155),&sidlpnt_3(155),&sidvgpnt_3(155),&siznode_3(155),
-  &siypbc_3(34),&sikdpbc_3(34),&sifipbc_3(34),&sidpbc_3(34),&sipflowpb_4(4,2),&sipflowpbv_4(4,2));
- sizpbc_4(4)=sizpnt_4(9)+siypbc_4(4)-sizbc_4(4)-siypbc_3(34);
- yspflowp1c(&sippnt_4(9),&sifipnt_4(9),&sixfpnt_4(9),&sidlpnt_4(9),&sidvgpnt_4(9),&siznode_4(9),
-  &siypbc_4(4),&sikdpbc_4(4),&sifipbc_4(4),&sidpbc_4(4),&sipflowpb_4(4,1),&sipflowpbv_4(4,1));
- f_54=sivlvpbc_4(4)*sivlvpbc_4(4)*siksipbc_4(4)*siksipbc_4(4);
- yspbfngc(3,28,&sipflowpbv_4(1,1),&f_54,&sipflowpb_4(1,1),&sidvgpnt_p_3(155),&sidlpnt_p_3(155),
-   &sidvgpnt_4(9),&sidvgpnt_3(155),&sidlpnt_4(9),&sidlpnt_3(155),&sidpbc_4(4),&sidpbc_3(34),
-   &sifipbc_4(4),&sifipbc_3(34),&sizpbc_4(4),&sispbc_4(4),&sidtt_4,&sipartpb_4(1,1),&sifpbc_4(1,1),
-   &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
-   &sifipnt_4(9),&sifipnt_3(155),&siy28delpnt_3(155),&sivpnt_3(155),&siwsoundpnt_4(9,2),
-   &siwsoundpnt_3(155,2),&sidpbpl_4(4),&sidpbpl_3(34));
- ysypbp5c(3,28,48,532,8,80,46,530,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
-  &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
- /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10005 Line: 5, node: 15, bc: 5, alien: line# 17, node# 113, task si_2
+ cc Equation : 10004 Line: 5, node: 15, bc: 5, alien: line# 17, node# 113, task si_2
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(5)=chkpi4*sidipbc_4(5)*sidipbc_4(5);
@@ -245,10 +225,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(15),&sifipnt_2(113),&siy28delpnt_2(113),&sivpnt_2(113),&siwsoundpnt_4(15,2),
    &siwsoundpnt_2(113,2),&sidpbpl_4(5),&sidpbpl_2(17));
- ysypbp5c(4,28,89,573,14,86,86,570,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(4,28,101,589,14,86,98,586,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10006 Line: 7, node: 27, bc: 8, alien: line# 4, node# 84, task ch_1
+ cc Equation : 10005 Line: 7, node: 27, bc: 8, alien: line# 4, node# 84, task ch_1
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(7)=chkpi4*sidipbc_4(7)*sidipbc_4(7);
@@ -264,10 +244,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(27),&chfipnt_1(84),&chy28delpnt_1(84),&chvpnt_1(84),&siwsoundpnt_4(27,2),
    &chwsoundpnt_1(84,2),&sidpbpl_4(7),&chdpbpl_1(4));
- ysypbp5c(6,28,167,651,26,98,165,649,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(6,28,179,667,26,98,177,665,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10007 Line: 9, node: 30, bc: 10, alien: line# 38, node# 159, task si_3
+ cc Equation : 10006 Line: 9, node: 30, bc: 10, alien: line# 38, node# 159, task si_3
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(9)=chkpi4*sidipbc_4(9)*sidipbc_4(9);
@@ -283,10 +263,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(30),&sifipnt_3(159),&siy28delpnt_3(159),&sivpnt_3(159),&siwsoundpnt_4(30,2),
    &siwsoundpnt_3(159,2),&sidpbpl_4(9),&sidpbpl_3(38));
- ysypbp5c(8,28,189,673,29,101,187,671,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(8,28,201,689,29,101,199,687,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10008 Line: 10, node: 31, bc: 11, alien: line# 43, node# 164, task si_3
+ cc Equation : 10007 Line: 10, node: 31, bc: 11, alien: line# 43, node# 164, task si_3
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(10)=chkpi4*sidipbc_4(10)*sidipbc_4(10);
@@ -302,10 +282,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(31),&sifipnt_3(164),&siy28delpnt_3(164),&sivpnt_3(164),&siwsoundpnt_4(31,2),
    &siwsoundpnt_3(164,2),&sidpbpl_4(10),&sidpbpl_3(43));
- ysypbp5c(9,28,193,677,30,102,191,675,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(9,28,205,693,30,102,203,691,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10009 Line: 11, node: 32, bc: 12, alien: line# 41, node# 162, task si_3
+ cc Equation : 10008 Line: 11, node: 32, bc: 12, alien: line# 41, node# 162, task si_3
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(11)=chkpi4*sidipbc_4(11)*sidipbc_4(11);
@@ -321,10 +301,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(32),&sifipnt_3(162),&siy28delpnt_3(162),&sivpnt_3(162),&siwsoundpnt_4(32,2),
    &siwsoundpnt_3(162,2),&sidpbpl_4(11),&sidpbpl_3(41));
- ysypbp5c(10,28,197,681,31,103,195,679,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(10,28,209,697,31,103,207,695,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10010 Line: 12, node: 33, bc: 13, alien: line# 51, node# 183, task si_3
+ cc Equation : 10009 Line: 12, node: 33, bc: 13, alien: line# 51, node# 183, task si_3
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(12)=chkpi4*sidipbc_4(12)*sidipbc_4(12);
@@ -340,10 +320,10 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(33),&sifipnt_3(183),&siy28delpnt_3(183),&sivpnt_3(183),&siwsoundpnt_4(33,2),
    &siwsoundpnt_3(183,2),&sidpbpl_4(12),&sidpbpl_3(51));
- ysypbp5c(11,28,201,685,32,104,199,683,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(11,28,213,701,32,104,211,699,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
- cc Equation : 10011 Line: 14, node: 35, bc: 16, alien: line# 12, node# 16, task sa_2
+ cc Equation : 10010 Line: 14, node: 35, bc: 16, alien: line# 12, node# 16, task sa_2
  cc    Current line is active
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
  sispbc_4(14)=chkpi4*sidipbc_4(14)*sidipbc_4(14);
@@ -359,7 +339,7 @@ static void yspbfngc(int,int,double *,double *ksipp,double *pflow,
    &sifbcp_4(1,1),&sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidfbcp_fi_4(1,1),&sislippt_4,
    &sifipnt_4(35),&safipnt_2(16),&say28delpnt_2(16),&savpnt_2(16),&siwsoundpnt_4(35,2),
    &sawsoundpnt_2(16,2),&sidpbpl_4(14),&sadpbpl_2(12));
- ysypbp5c(13,28,215,699,34,106,213,697,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
+ ysypbp5c(13,28,227,715,34,106,225,713,y1m8,agm8,&sifpbc_4(1,1),&sifbcp_4(1,1),
   &sidfpbc_4(1,1),&sidfbcp_4(1,1),&sidfpbc_fi_4(1,1),&sidtt_4,&kf1);
 }
 //****************************************************

@@ -70,9 +70,9 @@ static void ysfvolc(int,int,double *,double *,double *,double *,double *,
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10001       Tank: 1  Type: 0
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- agmg8[241]+=simvgvol_4(1)+kepsi5*sidvgvol_4(1)*sivvol_4(1);
- agmhl8[247]+=simlvol_4(1)+kepsi5*sidlvol_4(1)*sivvol_4(1);
- agmhl8[263]+=simlvolne_4(1)+kepsi5*sidlvolne_4(1)*sivvol_4(1);
+ agmg8[243]+=simvgvol_4(1)+kepsi5*sidvgvol_4(1)*sivvol_4(1);
+ agmhl8[249]+=simlvol_4(1)+kepsi5*sidlvol_4(1)*sivvol_4(1);
+ agmhl8[265]+=simlvolne_4(1)+kepsi5*sidlvolne_4(1)*sivvol_4(1);
  f_1=sisvolne_4(1)*(kf1-sifilvolne_4(1))*sifilvolne_4(1);
  f_2=kf1-sicsxlvolne_4(1);
  f_3=simlvol_4(1)*(kf1-sicsxlvol_4(1));
@@ -90,14 +90,14 @@ static void ysfvolc(int,int,double *,double *,double *,double *,double *,
  f_16=sidvgvol_p_4(1)*sivvol_4(1)*sifivol_4(1);
  f_3=kf0; if(sifvol_4(1,8)>kf0) f_3=sidfvol_4(1,8);
  f_4=sidfvol_4(1,7); if(sifvol_4(1,9)>kf0) f_4+=sidfvol_4(1,9);
- siy28delvol_4(1)=agm8[473]/(agm8[473]+f_16+eps);
- agm8[473]+=f_16+f_3+f_4;
- agm8[475]+=sivvol_4(1)*sidvgvol_4(1)+sidfvol_4(1,12)+sidfvol_4(1,10);
- agm8[957]+=sidlvol_p_4(1)*sivvol_4(1)*(kf1-sifivol_4(1)-sifilvolne_4(1))-f_4;
- agm8[959]+=-sivvol_4(1)*sidlvol_4(1)-sidfvol_4(1,12)-sidfvol_4(1,10);
- agm8[960]+=-sivvol_4(1)*sidlvol_4(1);
- agm8[971]+=sivvol_4(1)*sifilvolne_4(1)*sidlvolne_p_4(1)-f_3;
- agm8[974]+=sivvol_4(1)*sidlvolne_4(1)+sidfvol_4(1,11);
+ siy28delvol_4(1)=agm8[477]/(agm8[477]+f_16+eps);
+ agm8[477]+=f_16+f_3+f_4;
+ agm8[479]+=sivvol_4(1)*sidvgvol_4(1)+sidfvol_4(1,12)+sidfvol_4(1,10);
+ agm8[965]+=sidlvol_p_4(1)*sivvol_4(1)*(kf1-sifivol_4(1)-sifilvolne_4(1))-f_4;
+ agm8[967]+=-sivvol_4(1)*sidlvol_4(1)-sidfvol_4(1,12)-sidfvol_4(1,10);
+ agm8[968]+=-sivvol_4(1)*sidlvol_4(1);
+ agm8[979]+=sivvol_4(1)*sifilvolne_4(1)*sidlvolne_p_4(1)-f_3;
+ agm8[982]+=sivvol_4(1)*sidlvolne_4(1)+sidfvol_4(1,11);
  f_5=fmax(kf0,sifvol_4(1,8));
  f_2=kf0;
  f_2=sifvol_4(1,7)+sifvol_4(1,5)-fmax(kf0,sifvol_4(1,9))-f_2;
@@ -112,9 +112,9 @@ static void ysfvolc(int,int,double *,double *,double *,double *,double *,
  /*cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
  cc  Equation : 10002       Tank: 2  Type: 0
  cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc*/
- agmg8[247]+=simvgvol_4(2)+kepsi5*sidvgvol_4(2)*sivvol_4(2);
- agmhl8[255]+=simlvol_4(2)+kepsi5*sidlvol_4(2)*sivvol_4(2);
- agmhl8[271]+=simlvolne_4(2)+kepsi5*sidlvolne_4(2)*sivvol_4(2);
+ agmg8[249]+=simvgvol_4(2)+kepsi5*sidvgvol_4(2)*sivvol_4(2);
+ agmhl8[257]+=simlvol_4(2)+kepsi5*sidlvol_4(2)*sivvol_4(2);
+ agmhl8[273]+=simlvolne_4(2)+kepsi5*sidlvolne_4(2)*sivvol_4(2);
  f_1=sisvolne_4(2)*(kf1-sifilvolne_4(2))*sifilvolne_4(2);
  f_2=kf1-sicsxlvolne_4(2);
  f_3=simlvol_4(2)*(kf1-sicsxlvol_4(2));
@@ -132,14 +132,14 @@ static void ysfvolc(int,int,double *,double *,double *,double *,double *,
  f_16=sidvgvol_p_4(2)*sivvol_4(2)*sifivol_4(2);
  f_3=kf0; if(sifvol_4(2,8)>kf0) f_3=sidfvol_4(2,8);
  f_4=sidfvol_4(2,7); if(sifvol_4(2,9)>kf0) f_4+=sidfvol_4(2,9);
- siy28delvol_4(2)=agm8[481]/(agm8[481]+f_16+eps);
- agm8[481]+=f_16+f_3+f_4;
- agm8[482]+=sivvol_4(2)*sidvgvol_4(2)+sidfvol_4(2,12)+sidfvol_4(2,10);
- agm8[965]+=sidlvol_p_4(2)*sivvol_4(2)*(kf1-sifivol_4(2)-sifilvolne_4(2))-f_4;
- agm8[966]+=-sivvol_4(2)*sidlvol_4(2)-sidfvol_4(2,12)-sidfvol_4(2,10);
- agm8[967]+=-sivvol_4(2)*sidlvol_4(2);
- agm8[979]+=sivvol_4(2)*sifilvolne_4(2)*sidlvolne_p_4(2)-f_3;
- agm8[981]+=sivvol_4(2)*sidlvolne_4(2)+sidfvol_4(2,11);
+ siy28delvol_4(2)=agm8[485]/(agm8[485]+f_16+eps);
+ agm8[485]+=f_16+f_3+f_4;
+ agm8[486]+=sivvol_4(2)*sidvgvol_4(2)+sidfvol_4(2,12)+sidfvol_4(2,10);
+ agm8[973]+=sidlvol_p_4(2)*sivvol_4(2)*(kf1-sifivol_4(2)-sifilvolne_4(2))-f_4;
+ agm8[974]+=-sivvol_4(2)*sidlvol_4(2)-sidfvol_4(2,12)-sidfvol_4(2,10);
+ agm8[975]+=-sivvol_4(2)*sidlvol_4(2);
+ agm8[987]+=sivvol_4(2)*sifilvolne_4(2)*sidlvolne_p_4(2)-f_3;
+ agm8[989]+=sivvol_4(2)*sidlvolne_4(2)+sidfvol_4(2,11);
  f_5=fmax(kf0,sifvol_4(2,8));
  f_2=kf0;
  f_2=sifvol_4(2,7)+sifvol_4(2,5)-fmax(kf0,sifvol_4(2,9))-f_2;
